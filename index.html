@@ -359,8 +359,10 @@ h2{font-weight:900}
               <div class="row"><span>스크롤</span><div class="track"><div class="fill on" style="width:59.9%"></div></div><b>59.9%</b></div>
               <div class="row"><span>상담 신청</span><div class="track"><div class="fill on" style="width:11%"></div></div><b>11.0%</b></div>
             </div>
-            <div class="barlab cmp-note">GA4 탐색 · 활성 사용자 기준(page_view 1,600 → scroll 959 → generate_lead 176) · 시뮬레이션 데이터. 설계한 확률(스크롤 60%, 상담 약 10%)과 비슷하게 집계돼 측정 구조가 정상 동작하는 것을 확인했어요.</div></div>
-          <div class="step"><h5>LEARNING</h5><p>유입 채널(traffic_source)이 99% (not set)으로 잡혔어요. 맞춤 측정기준은 등록한 뒤 들어온 데이터에만 적용되기 때문이에요. "측정기준 등록 → 전송" 순서와 (not set) 제외 필터를 정리했고, 다음 단계는 Looker Studio에서 채널별 상담 전환율을 비교하는 것이에요.</p></div>
+            <div class="barlab cmp-note">GA4 탐색 · 활성 사용자 기준(page_view 1,600 → scroll 959 → generate_lead 176) · 시뮬레이션 데이터. 설계한 확률(스크롤 60%, 상담 약 10%)과 비슷하게 집계돼 측정 구조가 정상 동작하는 것을 확인했어요.</div>
+            <figure style="margin:14px 0 0"><img src="img/hanadon_looker.jpg" alt="하나돈까스 웹사이트 전환 분석 Looker Studio 대시보드: 방문 1,600, 스크롤 959, 상담 신청 176, 스크롤률 59.94%, 상담 전환율 11.00%, 이벤트별 활성 사용자 표와 막대 차트 (시뮬레이션 데이터)" loading="lazy" style="display:block;width:100%;max-width:561px;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff">
+              <figcaption class="barlab cmp-note">Looker Studio 대시보드 · 시뮬레이션 데이터</figcaption></figure></div>
+          <div class="step"><h5>LEARNING</h5><p>사용자 정의 측정기준(traffic_source, device_category)을 데이터를 보낸 뒤에 등록해서, 대부분이 (not set)으로 잡혔어요. 측정기준은 등록한 시점부터만 적용되고, 이미 들어온 데이터에는 소급되지 않는다는 걸 확인했어요. 다음에는 측정기준을 먼저 등록하고 데이터를 보낸 뒤, 채널별 상담 전환율을 비교할 계획이에요.</p></div>
         </div></details>
       </div>
     </article>
