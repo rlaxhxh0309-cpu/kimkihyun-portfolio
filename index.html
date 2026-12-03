@@ -295,6 +295,13 @@ h2{font-weight:900}
 .totop:hover{filter:brightness(.92)}
 .totop:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 @media(max-width:760px){.totop{right:16px;bottom:16px;width:44px;height:44px}}
+/* 첫 화면 구분: 소개 영역(흰색)과 요약 영역(회색 띠)을 나눠요 */
+.hero{padding-bottom:64px}
+.hero-sum{background:var(--alt);border-top:1px solid var(--line);padding:40px 0 52px}
+.hero-sum .feat{margin-top:0;max-width:none}
+.hero-sum .stats{margin-top:0}
+.sum-k{display:block;font-size:13px;font-weight:800;color:var(--soft);margin:32px 0 10px}
+.hero-sum .toc{margin-top:32px}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -311,7 +318,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <h1>숫자로 문제를 찾고,<br><em>콘텐츠로 키웁니다.</em></h1>
   <p class="lead">채널 데이터를 직접 세어보고, 가설을 세우고, 시안까지 직접 만들어 보여주는 그로스 마케터 지망생 김기현입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
+</div>
+
+<div class="hero-sum"><div class="wrap">
   <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
+  <span class="sum-k">숫자로 보는 작업</span>
   <div class="stats">
     <div class="stat"><b>63개</b><small>SNS 게시물 직접 분류·진단</small></div>
     <div class="stat"><b>26p</b><small>프랜차이즈 대표 제안서</small></div>
@@ -319,7 +330,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <div class="stat"><b>3개</b><small>Apps Script 자동화 구현</small></div>
   </div>
   <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><span class="toc-k">프로젝트 바로가기</span><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>01-1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>02</b>타투 패션 플랫폼</a><a class="cat-auto" href="#p-chatbot"><b>03</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>04</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>05</b>VoC 일일 보고서</a></div></div>
-</div>
+</div></div>
 
 <section id="explore"><div class="wrap">
   <div class="label">ROLE FIT</div>
