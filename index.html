@@ -306,6 +306,19 @@ h2{font-weight:900}
 #approach .pr{background:var(--alt);border:1px solid var(--line-strong);border-left:4px solid var(--acc);padding:24px 26px}
 #approach .pr .n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--acc-soft);font-size:13px}
 #approach .pr h3{margin:12px 0 8px}
+/* 03 자동화 묶음은 보조 역량으로 작게: 표지 이미지를 숨기고 제목·글자를 줄여요 (내용은 그대로) */
+.pgroup.cat-auto{margin-top:64px}
+.pgroup.cat-auto .pgh{border-bottom-width:1px;padding-bottom:12px}
+.pgroup.cat-auto .pgn{font-size:32px}
+.pgroup.cat-auto .pgh h3{font-size:21px}
+.pgk{display:inline-block;font-size:12px;font-weight:800;color:var(--ct);background:var(--cs);padding:2px 10px;border-radius:999px;margin-bottom:4px}
+.pgroup.cat-auto .cover{display:none}
+.pgroup.cat-auto .pc{border-top:3px solid var(--c)}
+.pgroup.cat-auto .pcb{padding:18px 20px 20px}
+.pgroup.cat-auto .pc h3{font-size:18px}
+.pgroup.cat-auto .pinfo dd{font-size:14px}
+.toc-k2{margin-top:16px}
+.toc-sub a{font-size:13px;padding:6px 12px}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -333,7 +346,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <div class="stat"><b>2편</b><small>마스코트 바이럴 쇼츠 제작</small></div>
     <div class="stat"><b>3개</b><small>Apps Script 자동화 구현</small></div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><span class="toc-k">프로젝트 바로가기</span><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>01-1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>02</b>타투 패션 플랫폼</a><a class="cat-auto" href="#p-chatbot"><b>03</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>04</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>05</b>VoC 일일 보고서</a></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><span class="toc-k">메인 프로젝트</span><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>01-1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>02</b>타투 패션 플랫폼</a></div><span class="toc-k toc-k2">보조 역량 · 업무 자동화</span><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>03</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>04</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>05</b>VoC 일일 보고서</a></div></div>
 </div></div>
 
 <section id="explore"><div class="wrap">
@@ -508,7 +521,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     </div>
   </div>
   <div class="pgroup cat-auto">
-    <div class="pgh"><span class="pgn">03</span><div><h3>데이터 자동화</h3><p>구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p></div></div>
+    <div class="pgh"><span class="pgn">03</span><div><span class="pgk">보조 역량</span><h3>업무 자동화</h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p></div></div>
     <div class="pgrid three">
     <article class="pc cat-auto" id="p-chatbot" data-cat="auto">
       <div class="cover"><img src="img/chatbot1.jpg" alt="쇼핑몰 AI 상담 챗봇 대표 화면" style="object-position:center top"></div>
