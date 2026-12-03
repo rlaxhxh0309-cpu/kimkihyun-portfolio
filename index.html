@@ -264,6 +264,15 @@ h2{font-weight:900}
 #p-tattoo .pinfo{max-width:880px}
 #p-tattoo .steps{grid-template-columns:repeat(2,1fr)}
 @media(max-width:820px){#p-tattoo .steps{grid-template-columns:1fr}#p-tattoo .pcb{padding:22px 20px 24px}}
+/* 첫 화면 대표 사례 한 줄 */
+.feat{display:flex;align-items:center;gap:14px;margin-top:28px;max-width:880px;padding:16px 20px;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none}
+.feat:hover{border-color:var(--acc)}
+.feat-k{flex:none;font-size:13px;font-weight:800;color:var(--acc)}
+.feat-t{flex:1;font-size:15px;line-height:1.6;font-weight:600}
+.feat-go{flex:none;font-size:14px;font-weight:800;color:var(--acc)}
+@media(max-width:760px){.feat{flex-direction:column;align-items:flex-start;gap:6px}}
+/* 카드 기본 화면은 무엇을·결과·키워드만, 핵심·범위·현황은 자세히 보기 안으로 */
+.pinfo-more{margin:6px 0 18px}
 </style>
 </head>
 <body>
@@ -278,6 +287,7 @@ h2{font-weight:900}
   <h1>숫자로 문제를 찾고,<br><em>콘텐츠로 키웁니다.</em></h1>
   <p class="lead">채널 데이터를 직접 세어보고, 가설을 세우고, 시안까지 직접 만들어 보여주는 그로스 마케터 지망생 김기현입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
+  <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
   <div class="stats">
     <div class="stat"><b>63개</b><small>SNS 게시물 직접 분류·진단</small></div>
     <div class="stat"><b>26p</b><small>프랜차이즈 대표 제안서</small></div>
@@ -312,11 +322,14 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>섞여 있던 SNS를 채널별 목적 하나로 정리하고, 마스코트 '하돈' 바이럴 쇼츠까지 만들었어요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">점주 대상 게시물이 9%·7%뿐이라는 진단과 함께, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</dd></div>
-          <div><dt>핵심</dt><dd>점주 대상 게시물 9%·7%를 직접 찾아내 채널별 역할 분리를 제안하고, 쇼츠 2편으로 실행 가능성을 보여줌</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>채널 진단</span><span>콘텐츠 기획</span><span>쇼츠 제작</span></dd></div>
         </dl>
         <div class="plinks2"><a href="https://youtube.com/shorts/D57hUAm1k58" target="_blank" rel="noopener">쇼츠 보기 ↗</a><a href="https://youtube.com/shorts/_D3GprZ15BI" target="_blank" rel="noopener">부산 사투리 버전 ↗</a></div>
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>핵심</dt><dd>점주 대상 게시물 9%·7%를 직접 찾아내 채널별 역할 분리를 제안하고, 쇼츠 2편으로 실행 가능성을 보여줌</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>PROBLEM</h5><p>목표는 40~50대 부산 연고 예비 점주 모집. 그런데 SNS는 누구를 위한 채널인지 알 수 없었어요.</p>
             <p class="barlab" style="margin-top:8px">인스타 팔로워 <b>278</b> · 유튜브 구독자 <b>117</b> · 최근 점주 모집 쇼츠 <b>245회</b></p></div>
           <div class="step"><h5>DATA</h5><p>게시물 63개(인스타 35 · 유튜브 28)를 직접 분류했어요.</p>
@@ -342,11 +355,14 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>하나돈까스 본사 의뢰를 받아 강사님과 협업했어요. 예비 점주가 '비교 → 확신 → 상담'으로 넘어가도록 가맹 안내 랜딩의 퍼널을 설계하고, 적용 전에 GA4 측정 구조부터 만들었어요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">GA4 측정 구조를 만들고, 시뮬레이션 데이터가 설계한 확률대로 집계되는 것을 확인했어요.</dd></div>
-          <div><dt>핵심</dt><dd>공정위 공시 데이터로 메시지 근거를 분석하고, 방문 → 스크롤 → 상담 신청 퍼널을 GA4 시뮬레이션 데이터로 검증</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>퍼널 설계</span><span>공시 데이터 분석</span><span>GA4</span><span>Looker Studio</span></dd></div>
         </dl>
         <div class="plinks2"><a href="hanadon-landing.html">랜딩페이지 전체 보기 →</a></div>
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>핵심</dt><dd>공정위 공시 데이터로 메시지 근거를 분석하고, 방문 → 스크롤 → 상담 신청 퍼널을 GA4 시뮬레이션 데이터로 검증</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>ROLE</h5><p>하나돈까스 본사에서 의뢰받은 실제 과제예요. 강사님의 도움을 받아 진행했고, 저는 퍼널 설계와 분석을 맡았어요.</p></div>
           <div class="step"><h5>PROBLEM</h5><p>목표는 가맹 상담 신청이에요. 예비 점주는 여러 브랜드의 창업비·매출·폐점률을 비교한 뒤에야 연락해요. 근거 없는 숫자는 오히려 이탈을 만들어요.</p></div>
           <div class="step"><h5>ANALYSIS</h5><p>공정위 가맹정보를 직접 비교해 메시지 근거를 만들었어요.</p>
@@ -383,10 +399,13 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>아직 브랜드를 비교 중인 예비 창업자를 무료 창업교육으로 먼저 만나는 앞단 리드 퍼널을 컨셉으로 설계했어요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">신청 단계, 이벤트 5종, 개인정보 기준까지 정의한 컨셉안을 만들었어요.</dd></div>
-          <div><dt>핵심</dt><dd>신청을 단계로 나누고 단계마다 이벤트를 정의해, 어디서 이탈하는지 측정할 수 있게 설계</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>리드 퍼널</span><span>이벤트 설계</span><span>Amplitude</span><span>신청 UX</span></dd></div>
         </dl>
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>핵심</dt><dd>신청을 단계로 나누고 단계마다 이벤트를 정의해, 어디서 이탈하는지 측정할 수 있게 설계</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>PROBLEM</h5><p>가맹 상담은 문턱이 높아요. 아직 비교 단계에 있는 예비 창업자를 먼저 만나고, 희망자만 가맹 상담으로 잇는 앞단 퍼널이 필요했어요. 가맹 계약 의무는 두지 않았어요.</p></div>
           <div class="step"><h5>FLOW</h5><p>연락처보다 질문을 먼저 물어 문턱을 낮췄어요. 응답은 선정과 후속 상담의 세그먼트로 써요.</p>
             <div class="flow2"><span>1단계 · 참여 목적 4문항</span><i>→</i><span>2단계 · 연락처·동의</span><i>→</i><span>전화 심사</span><i>→</i><span>선정·참석</span></div></div>
@@ -412,12 +431,15 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>스타일별로 업소를 찾고, 국가 자격 보유 업소만 보여주는 플랫폼을 직접 만들고 있어요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">고객·업주 양쪽 흐름이 동작하는 웹 서비스를 배포했어요. 지금은 샘플 데이터로 검증 중이에요.</dd></div>
-          <div><dt>핵심</dt><dd>자격 보유 업소만 보여주는 신뢰 차별화 + Amplitude로 이탈 구간 추적</dd></div>
-          <div><dt>범위</dt><dd>고객(검색 → 문의·채팅 → 예약 → 리뷰)과 업주(업체 등록 → 자격 승인 → 문의·예약 관리) 양쪽 흐름을 모두 만들었어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>서비스 기획</span><span>양면 시장</span><span>Next.js · Supabase</span><span>Amplitude</span></dd></div>
         </dl>
         <div class="plinks2"><a href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>핵심</dt><dd>자격 보유 업소만 보여주는 신뢰 차별화 + Amplitude로 이탈 구간 추적</dd></div>
+          <div><dt>범위</dt><dd>고객(검색 → 문의·채팅 → 예약 → 리뷰)과 업주(업체 등록 → 자격 승인 → 문의·예약 관리) 양쪽 흐름을 모두 만들었어요.</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>INSIGHT</h5><p>합법화로 시장이 열리면 손님은 "내 스타일을 잘하는 곳"과 "믿을 수 있는 곳"을 찾게 돼요.</p></div>
           <div class="step"><h5>POSITIONING</h5><p>국가 자격을 보유한 업소만 입점시켜 신뢰를 차별점으로 삼았어요.</p></div>
           <div class="step"><h5>SUPPLY FIRST</h5><p>양면 플랫폼은 공급이 먼저. 오픈카톡으로 2027년 자격 시험 전에 업소를 미리 확보할 계획이에요.</p></div>
@@ -456,11 +478,14 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>구글 시트 FAQ로 즉시 답하고, 처음 보는 질문은 AI가 답하는 상담 챗봇이에요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">FAQ 즉시 답변, AI 답변, 상담원 연결까지 동작하는 챗봇을 완성했어요.</dd></div>
-          <div><dt>핵심</dt><dd>자주 묻는 질문은 즉시, 처음 보는 질문은 AI가 답하고 위험한 문의는 상담원으로 자동 연결</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>Apps Script</span><span>Claude API</span><span>고객 응대</span></dd></div>
         </dl>
         
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>핵심</dt><dd>자주 묻는 질문은 즉시, 처음 보는 질문은 AI가 답하고 위험한 문의는 상담원으로 자동 연결</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>STEP 1 · FAQ 챗봇</h5><p>시트의 질문·키워드·답변으로 키워드 매칭. 화면 안에서 바로 찾아 서버를 거치지 않고 즉시 답해요.</p></div>
           <div class="step"><h5>STEP 2 · AI 챗봇</h5><p>FAQ에 없는 질문만 Claude(빠른 Haiku 모델)에 보내고, 쇼핑몰 정보·FAQ에 없는 내용은 지어내지 않도록 규칙을 걸었어요.</p></div>
           <div class="step"><h5>운영 편의</h5><p>시트에서 '챗봇모드' 값만 FAQ ↔ AI로 바꾸면 재배포 없이 전환돼요. 시트를 고치면 캐시가 바로 비워져 답변이 즉시 바뀌어요.</p></div>
@@ -478,11 +503,14 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>인기 급상승 차트를 시간당 조회수로 다시 정렬해 매일 트렌드 리포트를 받아요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">인기 급상승 TOP 100을 매일 정리해 PDF·PPTX·슬라이드 리포트를 메일로 받도록 자동화했어요.</dd></div>
-          <div><dt>핵심</dt><dd>누적이 아닌 시간당 조회수로 지금 뜨는 콘텐츠를 잡아 기획에 바로 활용</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>Google Sheets</span><span>Apps Script</span><span>트렌드 분석</span></dd></div>
         </dl>
         
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>핵심</dt><dd>누적이 아닌 시간당 조회수로 지금 뜨는 콘텐츠를 잡아 기획에 바로 활용</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>PROBLEM</h5><p>쇼츠·밈 기획은 유행 속도가 생명인데, 매일 차트를 직접 훑어보는 건 시간이 많이 들어요.</p></div>
           <div class="step"><h5>DATA</h5><p>인기 급상승 TOP 100을 구글 시트에 모으고, 조회수를 업로드 후 경과 시간으로 나눠 '시간당 조회수'를 계산해요.</p></div>
           <div class="step"><h5>OUTPUT</h5><p>핵심 트렌드 5개 · 추천 콘텐츠 5개 · 시간당 조회수 TOP 10 표를 정리하고, Apps Script가 매일 PDF·PPTX·구글 슬라이드로 만들어 메일로 보내요.</p></div>
@@ -498,12 +526,15 @@ h2{font-weight:900}
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>고객 의견을 AI로 분류하고 반복 불만과 개선 액션을 매일 보고서로 받아요.</dd></div>
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">샘플 데이터로 분류 → 원인 묶기 → 보고서 메일 발송까지 전체 흐름을 검증했어요.</dd></div>
-          <div><dt>현황</dt><dd>샘플 데이터로 전체 흐름을 검증했어요. 실제 고객 데이터 연결은 아직 진행하지 않았어요.</dd></div>
-          <div><dt>핵심</dt><dd>불만을 건수가 아닌 반복 원인으로 묶어 우선순위 개선 액션으로 연결</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>AI 분류</span><span>Apps Script</span><span>VoC</span></dd></div>
         </dl>
         
-        <details><summary>자세히 보기</summary><div class="steps">
+        <details><summary>자세히 보기</summary>
+        <dl class="pinfo pinfo-more">
+          <div><dt>현황</dt><dd>샘플 데이터로 전체 흐름을 검증했어요. 실제 고객 데이터 연결은 아직 진행하지 않았어요.</dd></div>
+          <div><dt>핵심</dt><dd>불만을 건수가 아닌 반복 원인으로 묶어 우선순위 개선 액션으로 연결</dd></div>
+        </dl>
+        <div class="steps">
           <div class="step"><h5>PROBLEM</h5><p>고객 의견이 하루 수십 건씩 쌓이면 무엇부터 고쳐야 할지 판단하기 어려워요.</p></div>
           <div class="step"><h5>DATA</h5><p>샘플로 만든 고객 의견을 구글 시트에 모으고, AI가 감정(부정·중립·긍정)·유형(배송·포장·품질·CS 등)·긴급도를 자동으로 분류해요.</p></div>
           <div class="step"><h5>INSIGHT</h5><p>건수만 세지 않고 같은 원인끼리 묶어 반복 불만 TOP 3를 뽑아요.</p></div>
