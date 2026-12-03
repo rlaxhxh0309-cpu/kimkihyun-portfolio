@@ -302,6 +302,10 @@ h2{font-weight:900}
 .hero-sum .stats{margin-top:0}
 .sum-k{display:block;font-size:13px;font-weight:800;color:var(--soft);margin:32px 0 10px}
 .hero-sum .toc{margin-top:32px}
+/* 일하는 방식 카드: 흰 바탕 위에서도 칸이 구분되도록 회색 바탕과 분홍 왼쪽 선 */
+#approach .pr{background:var(--alt);border:1px solid var(--line-strong);border-left:4px solid var(--acc);padding:24px 26px}
+#approach .pr .n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--acc-soft);font-size:13px}
+#approach .pr h3{margin:12px 0 8px}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
