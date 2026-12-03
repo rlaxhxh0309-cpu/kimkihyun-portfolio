@@ -238,8 +238,8 @@ h2{font-weight:900}
 #p-hanadon.wide .cover,#p-franchise .cover,#p-academy .cover{width:100%;min-height:0;align-self:stretch;border-right:none;border-bottom:1px solid var(--line)}
 #p-hanadon.wide .pcb,#p-franchise .pcb,#p-academy .pcb{border-left:none;padding:28px 32px 32px}
 #p-franchise .cover,#p-academy .cover{aspect-ratio:16/9 !important}
-#p-franchise .cover img{transition:transform .3s}
-#p-franchise .cover:hover img{transform:scale(1.015)}
+#p-franchise .cover img,#p-academy .cover img{transition:transform .3s}
+#p-franchise .cover:hover img,#p-academy .cover:hover img{transform:scale(1.015)}
 #p-hanadon.wide .pinfo,#p-franchise .pinfo,#p-academy .pinfo{max-width:880px}
 #p-hanadon.wide .steps,#p-franchise .steps,#p-academy .steps{grid-template-columns:repeat(2,1fr)}
 @media(min-width:821px){#p-hanadon.wide .cover.shorts{padding:32px;gap:32px}#p-hanadon.wide .cover.shorts img{height:500px}}
@@ -445,7 +445,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
       </div>
     </article>
     <article class="pc cat-mkt" id="p-academy" data-cat="mkt">
-      <div class="cover"><img src="img/hanadon_academy.jpg" alt="내일창업 LAB 첫 화면: 실전 프랜차이즈 창업교육, 2027년 제1기 교육 안내" style="object-position:left top"></div>
+      <a class="cover" href="naeil-lab.html" title="내일창업 LAB 페이지 열기"><img src="img/hanadon_academy.jpg" alt="내일창업 LAB 첫 화면: 실전 프랜차이즈 창업교육, 2027년 제1기 교육 안내 (누르면 페이지로 이동)" style="object-position:left top"></a>
       <div class="pcb">
         <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 01-3</b>퍼널 설계·측정</span><span class="badge dev">하나돈까스 제안 · 컨셉</span></div>
         <h3>내일창업 LAB — 교육 신청 리드 퍼널</h3></div>
@@ -454,6 +454,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
           <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">신청 단계, 이벤트 5종, 개인정보 기준까지 정의한 컨셉안을 만들었어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>리드 퍼널</span><span>이벤트 설계</span><span>Amplitude</span><span>신청 UX</span></dd></div>
         </dl>
+        <div class="plinks2"><a href="naeil-lab.html">페이지 직접 보기 →</a></div>
         <details><summary>자세히 보기</summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>신청을 단계로 나누고 단계마다 이벤트를 정의해, 어디서 이탈하는지 측정할 수 있게 설계</dd></div>
