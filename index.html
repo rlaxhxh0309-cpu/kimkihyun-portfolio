@@ -289,6 +289,12 @@ h2{font-weight:900}
 .toc-l a:hover{border-color:var(--c);background:var(--cs)}
 /* 바로가기로 이동할 때 상단 메뉴에 가려지지 않게 */
 .pc{scroll-margin-top:76px}
+/* 맨 위로 버튼: 아래로 내리면 오른쪽 아래에 나타나요 */
+.totop{position:fixed;right:24px;bottom:24px;z-index:30;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--acc);color:#fff;font-size:20px;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(25,26,32,.18);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{filter:brightness(.92)}
+.totop:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+@media(max-width:760px){.totop{right:16px;bottom:16px;width:44px;height:44px}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -653,5 +659,8 @@ showPath(0);
   /* 바로가기로 이동할 때는 카드를 먼저 제자리에 두어, 도착 위치가 어긋나지 않게 해요 */
   document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#p-"]');if(!a)return;var t=document.querySelector(a.getAttribute('href'));if(t&&t.classList.contains('reveal')){t.classList.add('now','in');io.unobserve(t)}});
 })();</script>
+<a class="totop" href="#top" aria-label="맨 위로 이동">↑</a>
+<script>/* 첫 화면 높이만큼 내려가면 맨 위로 버튼을 보여 줘요 */
+(function(){var b=document.querySelector('.totop');function f(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});})();</script>
 </body>
 </html>
