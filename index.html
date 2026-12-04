@@ -328,14 +328,17 @@ h2{font-weight:900}
 }
 .hv{position:absolute;display:block;background:#fff;border:6px solid #fff;border-radius:16px;box-shadow:0 18px 40px -14px rgba(25,26,32,.35);overflow:hidden;text-decoration:none;transition:transform .3s ease,box-shadow .3s ease}
 .hv img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top;border-radius:10px}
-.hv span{position:absolute;left:10px;bottom:10px;padding:5px 10px;border-radius:999px;background:rgba(25,26,32,.82);color:#fff;font-size:12px;font-weight:700}
-.hv-a{width:78%;aspect-ratio:16/10;left:0;top:4%;transform:rotate(-5deg)}
-.hv-b{width:70%;aspect-ratio:16/10;right:0;top:46%;transform:rotate(4deg)}
-.hv-c{width:34%;aspect-ratio:9/16;left:44%;top:14%;transform:rotate(-1.5deg);z-index:2}
+.hv-l{position:absolute;left:0;right:0;bottom:0;display:block;padding:9px 12px 10px;background:#fff;border-top:1px solid var(--line)}
+.hv-l b{display:flex;align-items:center;gap:6px;color:var(--ink);font-size:14px;font-weight:800;letter-spacing:-.01em}
+.hv-l i{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:var(--acc);padding:2px 7px;border-radius:999px}
+.hv-l em{display:block;margin-top:2px;font-style:normal;font-size:12px;font-weight:600;color:var(--soft)}
+.hv-a{width:57%;aspect-ratio:16/11;right:0;top:0;transform:rotate(3deg)}
+.hv-b{width:56%;aspect-ratio:16/11;right:3%;top:50%;transform:rotate(-3deg)}
+.hv-c{width:43%;aspect-ratio:9/16;left:0;top:3%;transform:rotate(-2deg);z-index:2;box-shadow:0 26px 50px -14px rgba(25,26,32,.45)}
 .hv:hover,.hv:focus-visible{z-index:3;box-shadow:0 24px 50px -14px rgba(25,26,32,.45)}
-.hv-a:hover,.hv-a:focus-visible{transform:rotate(-5deg) translateY(-6px)}
-.hv-b:hover,.hv-b:focus-visible{transform:rotate(4deg) translateY(-6px)}
-.hv-c:hover,.hv-c:focus-visible{transform:rotate(-1.5deg) translateY(-6px)}
+.hv-a:hover,.hv-a:focus-visible{transform:rotate(3deg) translateY(-6px)}
+.hv-b:hover,.hv-b:focus-visible{transform:rotate(-3deg) translateY(-6px)}
+.hv-c:hover,.hv-c:focus-visible{transform:rotate(-2deg) translateY(-6px)}
 @media(prefers-reduced-motion:reduce){.hv{transition:none}}
 /* 헤더: 로고 표시, 메뉴 글자 진하게, 연락하기는 버튼으로, 지금 보는 영역 밑줄 */
 header.nav .wrap{height:64px}
@@ -365,12 +368,12 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 <div class="wrap hero">
   <div class="eyebrow">GROWTH MARKETER</div>
   <h1>숫자로 문제를 찾고,<br><em>콘텐츠로 키웁니다.</em></h1>
-  <p class="lead">채널 데이터를 직접 세어보고, 가설을 세우고, 시안까지 직접 만들어 보여주는 그로스 마케터 지망생 김기현입니다.</p>
+  <p class="lead">채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 김기현입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
   <div class="hero-visual" aria-label="대표 작업물">
-    <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span>01-2 가맹 랜딩 퍼널</span></a>
-    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span>02 타투 패션</span></a>
-    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span>01-1 하돈 쇼츠</span></a>
+    <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span class="hv-l"><b><i>01-2</i>가맹 랜딩 퍼널</b><em>퍼널 설계 · GA4 측정</em></span></a>
+    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span class="hv-l"><b><i>02</i>타투 패션 플랫폼</b><em>직접 기획 · 개발</em></span></a>
+    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b><i>01-1</i>하돈 쇼츠</b><em>SNS 분석 · 쇼츠 제작</em></span></a>
   </div>
 </div>
 
