@@ -374,6 +374,12 @@ header.nav nav a.nav-cta.on::after{display:none}
 .ab-dl dt{font-size:13px;font-weight:800;color:var(--ink)}
 .ab-dl dd{margin:0;font-size:14px;color:var(--body)}
 @media(max-width:560px){.ab-vs{grid-template-columns:1fr}}
+/* ABOUT 아래 인증 */
+.cert{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:22px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+section:nth-of-type(even) .cert{background:#fff}
+.cert-k{font-size:12px;font-weight:800;color:var(--acc);background:var(--acc-soft);padding:3px 10px;border-radius:999px}
+.cert b{font-size:15px;color:var(--ink)}
+.cert-m{font-size:13px;color:var(--soft)}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -690,6 +696,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <div class="acard" id="acard"></div>
   <div class="prog"><span id="pnum">01 / 04 단계</span><span id="ppct">Start · 비전공 출발</span></div>
   <div class="progbar"><i id="pbar" style="width:25%"></i></div>
+  <div class="cert"><span class="cert-k">인증</span><b>Google Ads 측정 인증</b><span class="cert-m">Google Skillshop · 2026.10</span></div>
 </div></section>
 
 <section id="contact"><div class="wrap">
