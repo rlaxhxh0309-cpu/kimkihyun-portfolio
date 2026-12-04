@@ -382,6 +382,13 @@ section:nth-of-type(even) .cert{background:#fff}
 .cert-m{font-size:13px;color:var(--soft)}
 .cert-go{margin-left:auto;font-size:14px;font-weight:700;color:var(--acc);text-decoration:none}
 .cert-go:hover{text-decoration:underline}
+/* 01-2 BEFORE → AFTER 표 */
+.ba-t{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:13.5px}
+.ba-t th,.ba-t td{padding:8px 10px;border-top:1px solid var(--line);text-align:left;vertical-align:top;color:var(--body)}
+.ba-t th{font-size:12px;color:var(--soft);font-weight:700;border-top:none}
+.ba-t td:first-child{font-weight:800;color:var(--ink);width:24%}
+.ba-t th:nth-child(2),.ba-t td:nth-child(2){width:30%;color:var(--soft)}
+@media(max-width:560px){.ba-t{font-size:12.5px}.ba-t th:nth-child(2),.ba-t td:nth-child(2){width:auto}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -499,7 +506,19 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
           <div class="step"><h5>FUNNEL</h5><p>섹션 순서를 퍼널 단계에 맞췄어요.</p>
             <div class="flow2"><span>인지 · 2026 특전 10곳</span><i>→</i><span>비교 · 매출·폐점률·경쟁 브랜드 창업비</span><i>→</i><span>확신 · 손익 구조·제외 비용·공장 견학</span><i>→</i><span>행동 · 예산 계산기·상담 신청</span></div></div>
           <div class="step"><h5>CONVERSION</h5><p>의도 수준이 다른 전환 지점을 나눴어요. 바로 전화(높은 의도), 상담 신청, 무료 비교 리포트(낮은 문턱), 견학 신청이에요. 예산 계산기에서 계산한 예산 구간은 상담 신청에 함께 전달되게 했어요.</p></div>
-          <div class="step"><h5>MEASURE · 시뮬레이션</h5><p>실제 페이지 적용 전이라, GA4 측정 프로토콜로 방문자 800명분 더미 데이터를 직접 설계해 보냈어요. 실제 하나돈까스 데이터와 섞이지 않게 속성을 따로 만들었어요.</p>
+          <div class="step"><h5>BEFORE → AFTER</h5><p>원래 페이지를 항목별로 나눠 보고, 새 페이지에서 바꾼 것을 정리했어요.</p>
+            <table class="ba-t">
+              <tr><th></th><th>원래 페이지</th><th>새 페이지</th></tr>
+              <tr><td>첫 화면 말</td><td>"27년 전통"</td><td>"2026년, 딱 10곳만" + 개점 지원 1,100만 원</td></tr>
+              <tr><td>공식 숫자</td><td>첫 화면에 없음</td><td>선착순 10곳 · 연매출 4.40억 · 폐점률 절반 이하 · 27년</td></tr>
+              <tr><td>비용</td><td>그림 한 장</td><td>글자 표 + 포함되지 않는 항목 표시</td></tr>
+              <tr><td>연락 방법</td><td>맨 끝 폼 하나</td><td>전화 · 상담 · 견학 · 비교 자료 · 챗봇</td></tr>
+              <tr><td>신청서</td><td>네 칸</td><td>세 칸 (이름 · 연락처 · 희망 지역)</td></tr>
+              <tr><td>휴대폰 신청까지</td><td>26화면</td><td>1화면 (첫 화면에서 바로 신청)</td></tr>
+            </table>
+            <div class="barlab cmp-note">자료 · 공정거래위원회 가맹정보 2017~2026년 공시 · hanadon.co.kr 캡처(2026.11.24) · 구조 측정 기준 · 가정 설계안</div>
+          </div>
+<div class="step"><h5>MEASURE · 시뮬레이션</h5><p>실제 페이지 적용 전이라, GA4 측정 프로토콜로 방문자 800명분 더미 데이터를 직접 설계해 보냈어요. 실제 하나돈까스 데이터와 섞이지 않게 속성을 따로 만들었어요.</p>
             <div class="cmp">
               <div class="row"><span>방문</span><div class="track"><div class="fill on" style="width:100%"></div></div><b>100%</b></div>
               <div class="row"><span>스크롤</span><div class="track"><div class="fill on" style="width:59.9%"></div></div><b>59.9%</b></div>
