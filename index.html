@@ -319,6 +319,25 @@ h2{font-weight:900}
 .pgroup.cat-auto .pinfo dd{font-size:14px}
 .toc-k2{margin-top:16px}
 .toc-sub a{font-size:13px;padding:6px 12px}
+/* 첫 화면 오른쪽: 대표 작업물 이미지 3장을 겹쳐 보여 줘요 (넓은 화면에서만) */
+.hero-visual{display:none}
+@media(min-width:960px){
+ .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:auto auto auto 1fr;column-gap:32px;align-items:start}
+ .hero>*{grid-column:1}
+ .hero h1{font-size:clamp(40px,4.6vw,56px)}
+ .hero-visual{display:block;grid-column:2;grid-row:1/span 4;position:relative;min-height:440px;align-self:center}
+}
+.hv{position:absolute;display:block;background:#fff;border:6px solid #fff;border-radius:16px;box-shadow:0 18px 40px -14px rgba(25,26,32,.35);overflow:hidden;text-decoration:none;transition:transform .3s ease,box-shadow .3s ease}
+.hv img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top;border-radius:10px}
+.hv span{position:absolute;left:10px;bottom:10px;padding:5px 10px;border-radius:999px;background:rgba(25,26,32,.82);color:#fff;font-size:12px;font-weight:700}
+.hv-a{width:78%;aspect-ratio:16/10;left:0;top:4%;transform:rotate(-5deg)}
+.hv-b{width:70%;aspect-ratio:16/10;right:0;top:46%;transform:rotate(4deg)}
+.hv-c{width:34%;aspect-ratio:9/16;left:44%;top:14%;transform:rotate(-1.5deg);z-index:2}
+.hv:hover,.hv:focus-visible{z-index:3;box-shadow:0 24px 50px -14px rgba(25,26,32,.45)}
+.hv-a:hover,.hv-a:focus-visible{transform:rotate(-5deg) translateY(-6px)}
+.hv-b:hover,.hv-b:focus-visible{transform:rotate(4deg) translateY(-6px)}
+.hv-c:hover,.hv-c:focus-visible{transform:rotate(-1.5deg) translateY(-6px)}
+@media(prefers-reduced-motion:reduce){.hv{transition:none}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -335,6 +354,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <h1>숫자로 문제를 찾고,<br><em>콘텐츠로 키웁니다.</em></h1>
   <p class="lead">채널 데이터를 직접 세어보고, 가설을 세우고, 시안까지 직접 만들어 보여주는 그로스 마케터 지망생 김기현입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
+  <div class="hero-visual" aria-label="대표 작업물">
+    <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span>01-2 가맹 랜딩 퍼널</span></a>
+    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span>02 타투 패션</span></a>
+    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span>01-1 하돈 쇼츠</span></a>
+  </div>
 </div>
 
 <div class="hero-sum"><div class="wrap">
@@ -618,7 +642,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="sub">비전공으로 시작해, 학원에서 데이터와 마케팅을 배우며 직접 만들고 있어요.</p>
   <div class="path" role="tablist" id="path"></div>
   <div class="acard" id="acard"></div>
-  <div class="prog"><span id="pnum">01 / 04</span><span id="ppct">진행률 25%</span></div>
+  <div class="prog"><span id="pnum">01 / 04 단계</span><span id="ppct">Start · 비전공 출발</span></div>
   <div class="progbar"><i id="pbar" style="width:25%"></i></div>
 </div></section>
 
@@ -671,8 +695,8 @@ function showPath(i){
   [...path.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
   const p=PATH[i];
   acard.innerHTML=`<h3>${p.h}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-  document.getElementById('pnum').textContent=`0${i+1} / 04`;
-  document.getElementById('ppct').textContent=`진행률 ${(i+1)*25}%`;
+  document.getElementById('pnum').textContent=`0${i+1} / 04 단계`;
+  document.getElementById('ppct').textContent=`${p.t} · ${p.s}`;
   document.getElementById('pbar').style.width=`${(i+1)*25}%`;
 }
 PATH.forEach((p,i)=>{const b=document.createElement('button');b.role='tab';b.innerHTML=`${p.t}<small>${p.s}</small>`;b.onclick=()=>showPath(i);path.appendChild(b)});
