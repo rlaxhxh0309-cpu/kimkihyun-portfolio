@@ -338,14 +338,28 @@ h2{font-weight:900}
 .hv-b:hover,.hv-b:focus-visible{transform:rotate(4deg) translateY(-6px)}
 .hv-c:hover,.hv-c:focus-visible{transform:rotate(-1.5deg) translateY(-6px)}
 @media(prefers-reduced-motion:reduce){.hv{transition:none}}
+/* 헤더: 로고 표시, 메뉴 글자 진하게, 연락하기는 버튼으로, 지금 보는 영역 밑줄 */
+header.nav .wrap{height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:17px}
+.brand-mark{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:var(--acc);color:#fff;font-style:normal;font-size:15px;font-weight:900;font-family:"Plus Jakarta Sans",sans-serif}
+.brand span{margin-left:0;padding:3px 9px;border-radius:999px;background:var(--chip);font-size:12px;font-weight:700;color:var(--soft)}
+header.nav nav{display:flex;align-items:center;gap:4px}
+header.nav nav a{margin-left:0;padding:8px 12px;border-radius:999px;color:var(--body);font-size:14.5px;font-weight:700;position:relative}
+header.nav nav a:hover{color:var(--ink);background:var(--chip)}
+header.nav nav a.on{color:var(--ink)}
+header.nav nav a.on::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:2px;border-radius:2px;background:var(--acc)}
+header.nav nav a.nav-cta{margin-left:8px;background:var(--acc);color:#fff;padding:9px 16px}
+header.nav nav a.nav-cta:hover{background:var(--acc);filter:brightness(.93);color:#fff}
+header.nav nav a.nav-cta.on::after{display:none}
+@media(max-width:640px){header.nav .wrap{height:58px}.brand span{display:none}header.nav nav a.nav-opt{display:none}header.nav nav a{font-size:13.5px;padding:7px 10px}header.nav nav a.nav-cta{padding:8px 13px}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
 </head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="#top">김기현<span>/ Portfolio</span></a>
-  <nav><a href="#work">프로젝트</a><a href="#approach">일하는 방식</a><a href="#about">소개</a><a href="#contact">연락</a></nav>
+  <a class="brand" href="#top"><i class="brand-mark" aria-hidden="true">K</i>김기현<span>Portfolio</span></a>
+  <nav aria-label="주 메뉴"><a href="#work">프로젝트</a><a href="#approach" class="nav-opt">일하는 방식</a><a href="#about" class="nav-opt">소개</a><a href="#contact" class="nav-cta">연락하기</a></nav>
 </div></header>
 
 <main id="top">
@@ -715,5 +729,11 @@ showPath(0);
 <a class="totop" href="#top" aria-label="맨 위로 이동">↑</a>
 <script>/* 첫 화면 높이만큼 내려가면 맨 위로 버튼을 보여 줘요 */
 (function(){var b=document.querySelector('.totop');function f(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});})();</script>
+<script>/* 지금 보고 있는 영역의 메뉴에 밑줄을 표시해요 */
+(function(){if(!('IntersectionObserver' in window))return;var links=[].slice.call(document.querySelectorAll('header.nav nav a'));
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
+  ['work','approach','about','contact'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  var hero=document.querySelector('.hero');if(hero)new IntersectionObserver(function(es){if(es[0].isIntersecting)links.forEach(function(a){a.classList.remove('on')})},{rootMargin:'-45% 0px -50% 0px'}).observe(hero);
+})();</script>
 </body>
 </html>
