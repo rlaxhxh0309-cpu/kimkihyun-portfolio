@@ -340,6 +340,12 @@ h2{font-weight:900}
 .hv-b:hover,.hv-b:focus-visible{transform:rotate(-3deg) translateY(-6px)}
 .hv-c:hover,.hv-c:focus-visible{transform:rotate(-2deg) translateY(-6px)}
 @media(prefers-reduced-motion:reduce){.hv{transition:none}}
+/* 좁은 화면: 버튼 아래에 같은 배치로 작게 보여 줘요 */
+@media(max-width:959px){
+ .hero-visual{display:block;position:relative;width:100%;max-width:520px;aspect-ratio:1/.9;margin:36px auto 8px}
+ .hv{border-width:4px;border-radius:12px}.hv img{border-radius:8px}
+ .hv-l{padding:6px 8px 7px}.hv-l b{font-size:12px;gap:4px}.hv-l i{font-size:10px;padding:1px 6px}.hv-l em{font-size:10.5px;margin-top:1px}
+}
 /* 헤더: 로고 표시, 메뉴 글자 진하게, 연락하기는 버튼으로, 지금 보는 영역 밑줄 */
 header.nav .wrap{height:64px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-size:17px}
