@@ -1258,6 +1258,16 @@ html body #about .cert-k{border-radius:0 !important}
 html body #acard [class*="no"],html body #acard b:first-child{border-radius:0 !important}
 html body .contact .ch-no{background:none !important;color:#fff !important;width:auto !important;height:auto !important;border:0 !important}
 html body .contact .btn{border-radius:2px !important}
+/* 파트 머리: 주제색 띠 유지 (에디토리얼 톤) */
+html body .chead,html body .hero-sum .chead,html body section .chead{background:var(--ch) !important;border-top:0 !important;border-radius:4px !important;padding:30px 40px 28px !important}
+html body .chead h2,html body section .chead h2,html body .hero-sum .chead h2,html body #approach .chead h2{color:#fff !important;-webkit-text-fill-color:#fff !important}
+html body .chead h2::after{display:none !important}
+html body .chead .ch-no{color:#fff !important;opacity:.9}
+html body .chead .ch-en,html body #approach .chead .ch-en{color:rgba(255,255,255,.75) !important;-webkit-text-fill-color:rgba(255,255,255,.75) !important}
+html body .chead p,html body .chead .ch-d,html body .chead .chead-sub,html body #approach .chead-sub{color:rgba(255,255,255,.88) !important;-webkit-text-fill-color:rgba(255,255,255,.88) !important}
+html body .contact .chead,html body #contact .chead{background:transparent !important;padding:0 !important}
+@media(max-width:760px){html body .chead,html body .hero-sum .chead,html body section .chead{padding:22px 20px 20px !important}}
+html body .hero-sum .feat{border-radius:4px !important;box-shadow:none !important}html body .hero-sum .feat .feat-go{border-radius:2px !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
