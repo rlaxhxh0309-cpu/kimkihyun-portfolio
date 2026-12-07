@@ -1053,6 +1053,9 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
  #explore .plinks a{display:flex !important;justify-content:space-between;width:100%;box-sizing:border-box}
 }
 @media(max-width:560px){.pc .plinks2{gap:8px !important}.pc .plinks2 a{padding:8px 12px !important;font-size:13.5px !important}}
+.pc .pinfo>div.pres{box-sizing:border-box;align-content:start}
+.pc .pinfo>div{align-content:start !important}
+.pc .pinfo dd.ptags{align-content:flex-start;align-items:flex-start !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1554,6 +1557,21 @@ document.querySelectorAll('#path button').forEach(function(b,i){if(S[i])b.insert
 document.querySelectorAll('.cert-k').forEach(function(k){pre(k,ic('award'))});
 /* 연락 버튼 */
 document.querySelectorAll('.contact .btn').forEach(function(a){pre(a,ic(a.href.indexOf('mailto')===0?'mail':'code'))});
+})();</script>
+<script>/* 나란히 놓인 카드(3.3)의 제목·무엇을·결과·키워드 줄 높이를 맞춰, 같은 항목이 같은 높이에서 시작하게 해요 */
+(function(){
+ function rows(card){var r=[card.querySelector('.phd')];card.querySelectorAll('.pcb>.pinfo>div').forEach(function(d){r.push(d)});return r}
+ function eq(){
+  document.querySelectorAll('.pgroup').forEach(function(g){
+   var cards=[].slice.call(g.querySelectorAll('.pc'));if(cards.length<2)return;
+   var sets=cards.map(rows);sets.forEach(function(r){r.forEach(function(e){if(e)e.style.minHeight=''})});
+   var line={};cards.forEach(function(c,i){var t=Math.round(c.getBoundingClientRect().top);(line[t]=line[t]||[]).push(i)});
+   Object.keys(line).forEach(function(k){var idx=line[k];if(idx.length<2)return;
+    for(var j=0;j<sets[idx[0]].length;j++){var m=0;idx.forEach(function(i){var e=sets[i][j];if(e)m=Math.max(m,e.getBoundingClientRect().height)});
+     idx.forEach(function(i){var e=sets[i][j];if(e)e.style.minHeight=m+'px'})}});
+  });
+ }
+ eq();window.addEventListener('load',eq);window.addEventListener('resize',eq);if(document.fonts)document.fonts.ready.then(eq);
 })();</script>
 <a class="totop" href="#top" aria-label="맨 위로 이동">↑</a>
 <script>/* 첫 화면 높이만큼 내려가면 맨 위로 버튼을 보여 줘요 */
