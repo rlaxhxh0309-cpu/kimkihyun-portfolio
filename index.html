@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://kimkihyun-portfolio.vercel.app/">
 <meta property="og:image" content="https://kimkihyun-portfolio.vercel.app/img/hanadon_franchise.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
   --bg:#FFFFFF; --alt:#F7F8F9; --ink:#191A20; --soft:#5F6470; --body:#2E323A; --line:#EFEFF1; --line-strong:#E4E6EA; --card:#FFFFFF;
@@ -1275,6 +1275,41 @@ html body .hero-sum .stat b{font-variant-numeric:tabular-nums}
 .tc-pv.on{opacity:1}
 .tc-pv img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
 @media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.tc-pv{display:none !important}}
+
+/* ===== 가독성 층: 글꼴 Pretendard · 최소 글자 크기 · 진한 글자색 ===== */
+:root,html body{--body:#26272B !important;--soft:#55565E !important;--ed-soft:#55565E !important;--ed-sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif !important;--ed-mono:var(--ed-sans) !important}
+html body,html body *:not(svg):not(svg *){font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif !important}
+html body{letter-spacing:-.012em !important;-webkit-font-smoothing:antialiased;word-break:keep-all}
+/* 본문 */
+html body main .step p,html body main .step li,html body main dd,html body main li,html body main .pc p{font-size:17px !important;line-height:1.75 !important;color:#26272B !important}
+html body main .pcb>.pinfo>div.pres dd{font-size:17.5px !important;color:#141414 !important}
+html body main p.sum-d,html body .chead p,html body .chead .ch-d{font-size:17px !important;line-height:1.7 !important}
+html body .hero p.lead{font-size:20px !important;line-height:1.7 !important;color:#26272B !important}
+html body .hero-sum .feat-t{font-size:17px !important;line-height:1.6 !important}
+html body #approach .pr p{font-size:17px !important;line-height:1.75 !important;color:#26272B !important}
+html body #approach .pr h3{font-size:22px !important}
+/* 표·보조 글 */
+html body main td{font-size:15.5px !important;line-height:1.6 !important;color:#26272B !important}
+html body main th{font-size:14.5px !important;color:#55565E !important}
+html body main .barlab,html body main .row span,html body main .row b,html body main .flow2 span{font-size:14.5px !important;line-height:1.5 !important}
+html body main .barlab,html body main .row span{color:#55565E !important}
+html body .hero-sum .stat small{font-size:15.5px !important;line-height:1.6 !important;color:#3A3B41 !important}
+html body .toc-l a.tc .tc-t small{font-size:15px !important;color:#55565E !important}
+html body .toc-l a.tc .tc-t b{font-size:18.5px !important}
+html body main .pc .step>h5,html body main .step>h5{font-size:14.5px !important;letter-spacing:.02em !important}
+html body main .pcb>.pinfo .ptags span,html body main .ptags span{font-size:14px !important}
+html body main .badge,html body main .ptags span,html body main .chip,html body main .ab-sim,html body main .cert-m{font-size:14px !important}
+html body .hero-sum .stat .st-src{font-size:13px !important;letter-spacing:.02em !important}
+html body .chead .ch-en{font-size:13px !important}
+html body .hv .hv-l em{font-size:13px !important}
+@media(max-width:760px){
+ html body main .step p,html body main .step li,html body main dd,html body main li,html body main .pc p,html body #approach .pr p,html body main p.sum-d,html body .chead p{font-size:16px !important}
+ html body .hero p.lead{font-size:17px !important}
+ html body main td{font-size:14.5px !important}
+ html body main th,html body main .barlab,html body main .row span,html body main .row b,html body main .flow2 span{font-size:13.5px !important}
+ html body .hero-sum .stat small,html body .toc-l a.tc .tc-t small{font-size:14.5px !important}
+ html body .hv .hv-l em{font-size:12px !important}
+}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
