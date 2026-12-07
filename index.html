@@ -1268,6 +1268,13 @@ html body .chead p,html body .chead .ch-d,html body .chead .chead-sub,html body 
 html body .contact .chead,html body #contact .chead{background:transparent !important;padding:0 !important}
 @media(max-width:760px){html body .chead,html body .hero-sum .chead,html body section .chead{padding:22px 20px 20px !important}}
 html body .hero-sum .feat{border-radius:4px !important;box-shadow:none !important}html body .hero-sum .feat .feat-go{border-radius:2px !important}
+
+/* 숫자 카운트업 · 목록 미리보기 */
+html body .hero-sum .stat b{font-variant-numeric:tabular-nums}
+.tc-pv{position:fixed;left:0;top:0;z-index:60;width:300px;height:196px;pointer-events:none;background:#fff;border:1px solid #141414;border-radius:4px;overflow:hidden;opacity:0;transform:translate3d(0,0,0) scale(.96);transition:opacity .18s ease,transform .18s ease;box-shadow:0 12px 32px rgba(20,20,20,.16)}
+.tc-pv.on{opacity:1}
+.tc-pv img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.tc-pv{display:none !important}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1783,5 +1790,30 @@ document.querySelectorAll('.pc details').forEach(function(d){
   ['mywork','explore','work','approach','about','contact'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
   var hero=document.querySelector('.hero');if(hero)new IntersectionObserver(function(es){if(es[0].isIntersecting)links.forEach(function(a){a.classList.remove('on')})},{rootMargin:'-45% 0px -50% 0px'}).observe(hero);
 })();</script>
+<script>
+(function(){var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm||!('IntersectionObserver' in window))return;
+ var bs=[].slice.call(document.querySelectorAll('.hero-sum .stat b'));
+ bs.forEach(function(b){var t=b.textContent;if(!/\d/.test(t))return;b.setAttribute('data-final',t);b.setAttribute('aria-label',t);
+  var z=t.replace(/\d+(?:\.\d+)?/g,function(x){return (0).toFixed((x.split('.')[1]||'').length)});if(b.getBoundingClientRect().top>innerHeight)b.textContent=z;
+  addEventListener('beforeprint',function(){b.textContent=t});
+  var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();
+   var parts=t.split(/(\d+(?:\.\d+)?)/),t0=null,D=1100;
+   function f(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/D),e=1-Math.pow(1-k,3);
+    b.textContent=parts.map(function(x,i){if(i%2===0)return x;var dp=(x.split('.')[1]||'').length;return (parseFloat(x)*e).toFixed(dp)}).join('');
+    if(k<1)requestAnimationFrame(f);else b.textContent=t}
+   requestAnimationFrame(f)},{threshold:.6});io.observe(b)})
+})();
+(function(){if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ var M={'#p-hanadon':'img/hadon_std.jpg','#p-franchise':'img/hv_franchise.jpg','#p-tattoo':'img/hv_tattoo.jpg','#p-chatbot':'img/chatbot1.jpg','#p-trend':'img/yt_trend2.jpg','#p-voc':'img/voc1.jpg'};
+ var pv=document.createElement('div');pv.className='tc-pv';pv.setAttribute('aria-hidden','true');var im=new Image();im.alt='';pv.appendChild(im);document.body.appendChild(pv);
+ var x=0,y=0,cx=0,cy=0,on=false,raf=0;
+ function loop(){cx+=(x-cx)*.22;cy+=(y-cy)*.22;var L=Math.min(cx+22,innerWidth-316),T=Math.min(cy+22,innerHeight-212);pv.style.transform='translate3d('+L+'px,'+T+'px,0)'+(on?'':' scale(.96)');if(on||Math.abs(x-cx)>.5)raf=requestAnimationFrame(loop);else raf=0}
+ [].slice.call(document.querySelectorAll('.toc-l a.tc')).forEach(function(a){var src=M[a.getAttribute('href')];if(!src)return;
+  var pre=new Image();a.addEventListener('pointerenter',function(e){pre.src=src;im.src=src;x=cx=e.clientX;y=cy=e.clientY;on=true;pv.classList.add('on');if(!raf)raf=requestAnimationFrame(loop)});
+  a.addEventListener('pointermove',function(e){x=e.clientX;y=e.clientY;if(!raf)raf=requestAnimationFrame(loop)});
+  a.addEventListener('pointerleave',function(){on=false;pv.classList.remove('on')})});
+ addEventListener('scroll',function(){if(on){on=false;pv.classList.remove('on')}},{passive:true});
+})();
+</script>
 </body>
 </html>
