@@ -1113,6 +1113,21 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 @media(min-width:900px){#explore .panel{display:grid !important;grid-template-columns:1fr 1.05fr !important;grid-template-areas:"rl ill" "rr ill";grid-template-rows:auto 1fr;column-gap:40px !important;row-gap:20px !important;align-items:start}
 #explore .panel .rl{grid-area:rl}#explore .panel .rr{grid-area:rr}#explore .panel .rl-ill{grid-area:ill;align-self:center}}
 @media(max-width:899px){#explore .panel .rl-ill{margin:4px 0 4px}}
+/* 상자: 위쪽 굵은 색 줄 대신 은은한 그림자 + 번호 칩 */
+html body .hero-sum,html body #explore,html body #work,html body #approach,html body #about{border-top:0 !important}
+html body .sblock,html body .pgroup,html body #explore .panel,html body #approach .principles{border:1px solid color-mix(in srgb,var(--ch) 13%,#fff) !important;border-radius:20px !important;background:#fff !important;box-shadow:0 1px 2px rgba(16,24,40,.04),0 14px 36px -20px color-mix(in srgb,var(--ch) 45%,transparent) !important}
+html body .pgroup.cat-auto .pc{border-top:1px solid var(--tint)}
+html body .sno{display:inline-flex !important;flex:0 0 auto !important;align-items:center;width:auto !important;padding:5px 11px !important;margin:0 12px 0 0 !important;border-radius:8px !important;background:color-mix(in srgb,var(--ch) 11%,#fff) !important;font-size:13px !important;letter-spacing:.02em;line-height:1 !important;vertical-align:middle}
+html body .pgroup .sno{background:color-mix(in srgb,var(--c) 11%,#fff) !important}
+html body .sno::before,html body .sno::after{display:none !important}
+.sum-k,.toc-k,.pgh h3,.sub-h,#explore .rl h3,#approach .pr h3{display:flex !important;align-items:center !important;flex-wrap:nowrap !important}
+
+/* 01 카드 그림 */
+html body .hero-sum .stat .w-ill,html body .toc-l a.tc .w-ill{display:block;width:100%;height:auto;aspect-ratio:300/140;border-radius:12px;margin:0 0 14px;background:#FFF4F0}
+html body .hero-sum .stat .ico-tile,html body .toc-l a.tc .ico-tile{display:none !important}
+html body .toc-l a.tc .tc-go{top:auto !important;bottom:18px !important;right:18px !important}
+html body .toc-l a.tc .tc-t{padding-right:22px}
+@media(max-width:560px){html body .toc-l,html body .toc-l.toc-sub{grid-template-columns:1fr !important;gap:12px !important}html body .toc-l a.tc{padding:14px 16px 16px !important}html body .toc-l a.tc .w-ill{margin-bottom:12px}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1549,8 +1564,10 @@ function pre(el,html){if(el&&!el.querySelector(':scope>.ic'))el.insertAdjacentHT
 [['.hero-sum','brief'],['#explore','compass'],['#work','layers'],['#approach','route'],['#about','cap'],['#contact','send']].forEach(function(x){
   var h=document.querySelector(x[0]+' .chead')||document.querySelector(x[0]+' .contact');if(h&&!h.querySelector('.ch-art'))h.insertAdjacentHTML('beforeend','<span class="ch-art" aria-hidden="true">'+ic(x[1])+'</span>')});
 /* 1.1 숫자 */
-['search','video','scale','pointer'].forEach(function(n,i){var s=document.querySelectorAll('.hero-sum .stat')[i];if(s)s.insertBefore(tile(n),s.firstChild)});
-document.querySelectorAll('.toc-l a[data-ic]').forEach(function(a){a.insertBefore(tile(a.getAttribute('data-ic')),a.firstChild)});
+function wimg(f){var m=document.createElement('img');m.className='w-ill';m.src='img/ill/'+f+'.svg';m.alt='';m.width=300;m.height=140;m.decoding='async';return m}
+document.querySelectorAll('.hero-sum .stat').forEach(function(s,i){if(i<4)s.insertBefore(wimg('w_s'+(i+1)),s.firstChild)});
+var WM={'#p-hanadon':'w_m1','#p-franchise':'w_m2','#p-tattoo':'w_m3','#p-chatbot':'w_c1','#p-trend':'w_c2','#p-voc':'w_c3'};
+document.querySelectorAll('.toc-l a[data-ic]').forEach(function(a){var f=WM[a.getAttribute('href')];if(f)a.insertBefore(wimg(f),a.firstChild)});
 var f=document.querySelector('.feat-k');pre(f,ic('star'));
 /* 4.x 원칙 */
 ['chart','file','target','eye'].forEach(function(n,i){var s=document.querySelectorAll('#approach .pr')[i];if(s)s.insertBefore(tile(n,'big'),s.firstChild)});
