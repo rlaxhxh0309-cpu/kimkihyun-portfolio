@@ -34,6 +34,16 @@ h1{margin:0 0 6px;font-size:clamp(24px,3.2vw,32px);font-weight:900;letter-spacin
 .end{text-align:center;color:var(--soft);font-size:14px;margin-top:20px}
 .end a{font-weight:700;color:var(--acc);text-decoration:none}
 @media(max-width:640px){.bar .in{padding:8px 16px}.intro{padding:20px 16px 16px}.stage{padding:0 16px 48px}.ttl{font-size:15px}}
+.abdemo{max-width:1328px;margin:0 auto 16px;padding:0 24px}
+.abdemo .box{background:var(--card);border:1px dashed var(--pink);border-radius:14px;padding:16px 20px}
+.abdemo .tag{font-size:12px;font-weight:700;color:var(--pink);margin:0 0 8px}
+.abdemo ul{margin:0 0 10px;padding-left:18px;font-size:15px;color:var(--ink)}
+.abdemo li{margin:4px 0}
+.abdemo a{font-weight:700;color:var(--acc);font-size:14px}
+.abdemo .sub{margin:8px 0 0;font-size:12px;color:var(--soft)}
+.abdemo[hidden]{display:none}
+#abBadge{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--chip,#F4F5F7);color:var(--soft)}
+@media(max-width:640px){.abdemo{padding:0 16px}}
 </style>
 </head>
 <body>
@@ -47,9 +57,22 @@ h1{margin:0 0 6px;font-size:clamp(24px,3.2vw,32px);font-weight:900;letter-spacin
 </div></div>
 
 <div class="intro">
-  <div class="badges"><span>하나돈까스 의뢰 · 강사 협업</span><span class="b">적용 전 버전</span></div>
+  <div class="badges"><span>하나돈까스 의뢰 · 강사 협업</span><span class="b">적용 전 버전</span><span id="abBadge">A/B 데모 · 그룹 확인 중</span></div>
   <h1>하나돈까스 가맹 안내 랜딩페이지 전체 화면</h1>
   <p class="note">포트폴리오용 전체 화면 캡처예요. 이미지라서 상담 신청이나 전화 연결은 되지 않아요. 화면에 떠 있는 버튼(하단 상담 바, 챗봇·전화 버튼)과 첫 방문 팝업은 캡처에서 뺐어요.</p>
+</div>
+
+<div class="abdemo" data-ab-show="B">
+  <div class="box">
+    <p class="tag">A/B 데모 · B안 · 실제 방문 데이터가 아니라 설계안을 보여 주는 화면이에요</p>
+    <ul>
+      <li>가맹점 연매출 4.40억 (2025년, 보통 브랜드 2.94억)</li>
+      <li>폐점률 8년 평균 6.1% (업계 15.2%)</li>
+      <li>중도 해지 0건</li>
+    </ul>
+    <a href="#desktop" data-ab-goal="proof_click">공시 비교 자료 보기 ↓</a>
+    <p class="sub">출처: 공정거래위원회 가맹정보 2017~2026년 공시 (포트폴리오 설계안에 쓴 수치예요)</p>
+  </div>
 </div>
 
 <div class="stage">
@@ -76,7 +99,13 @@ h1{margin:0 0 6px;font-size:clamp(24px,3.2vw,32px);font-weight:900;letter-spacin
   <p class="end"><a href="index.html#p-franchise" id="back2">← 포트폴리오로 돌아가기</a></p>
 </div>
 
+<script src="ab-test.js"></script>
 <script>
+ABTest.init({ name: 'franchise_hero_demo', split: 0.5, gaId: '' });
+(function(){
+  var badge = document.getElementById('abBadge');
+  if (badge) badge.textContent = 'A/B 데모 · 그룹 ' + ABTest.variant + ' (실제 결과 아님)';
+})();
 (function(){
   var btns=document.querySelectorAll('.seg button');
   function show(v){
