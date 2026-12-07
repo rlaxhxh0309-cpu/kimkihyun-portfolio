@@ -1069,6 +1069,7 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 @media(max-width:640px){#mywork,main>section[id]{--navh:59px}}
 @media(max-width:1100px) and (min-width:641px){header.nav nav a{padding:8px 9px !important;font-size:14px !important}}
 .toc-l a::after{content:"→";margin-left:-2px;color:var(--ch);font-weight:800}
+.hero-sum .stat small{word-break:keep-all}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1098,12 +1099,13 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 </div></div><div class="wrap">
   <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
   <div class="sblock">
-  <h3 class="sum-k"><span class="sno">1.1</span>숫자로 보는 작업</h3><p class="sum-d">직접 분석하고 만든 결과물의 규모예요.</p>
+  <h3 class="sum-k"><span class="sno">1.1</span>숫자로 찾은 문제</h3><p class="sum-d">직접 분석해 찾은, 제안의 근거가 된 숫자예요.</p>
   <div class="stats">
-    <div class="stat"><b>63개</b><small>SNS 게시물 직접 분류·진단</small></div>
-    <div class="stat"><b>26p</b><small>프랜차이즈 대표 제안서</small></div>
-    <div class="stat"><b>2편</b><small>마스코트 바이럴 쇼츠 제작</small></div>
-    <div class="stat"><b>3개</b><small>Apps Script 자동화 구현</small></div>
+    <div class="stat"><b>9%·7%</b><small>SNS 중 점주 대상 게시물 비율 (인스타·유튜브)</small></div>
+    <div class="stat"><b>절반 이하</b><small>채널 평균보다 낮은 점주 쇼츠 조회수 (1,070회)</small></div>
+    <div class="stat"><b>6.1%</b><small>하나돈까스 폐점률 (업계 평균 15.2%)</small></div>
+    <div class="stat"><b>26→1화면</b><small>휴대폰 상담 신청까지 거치는 화면 수</small></div>
+  </div>
   </div>
   </div>
   <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon">하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise">가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy">교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo">타투 패션 플랫폼</a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot">AI 상담 챗봇</a><a class="cat-auto" href="#p-trend">유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc">VoC 일일 보고서</a></div></div></div>
@@ -1551,7 +1553,7 @@ function pre(el,html){if(el&&!el.querySelector(':scope>.ic'))el.insertAdjacentHT
 [['.hero-sum','brief'],['#explore','compass'],['#work','layers'],['#approach','route'],['#about','cap'],['#contact','send']].forEach(function(x){
   var h=document.querySelector(x[0]+' .chead')||document.querySelector(x[0]+' .contact');if(h&&!h.querySelector('.ch-art'))h.insertAdjacentHTML('beforeend','<span class="ch-art" aria-hidden="true">'+ic(x[1])+'</span>')});
 /* 1.1 숫자 */
-['grid','file','play','zap'].forEach(function(n,i){var s=document.querySelectorAll('.hero-sum .stat')[i];if(s)s.insertBefore(tile(n),s.firstChild)});
+['search','video','scale','pointer'].forEach(function(n,i){var s=document.querySelectorAll('.hero-sum .stat')[i];if(s)s.insertBefore(tile(n),s.firstChild)});
 var f=document.querySelector('.feat-k');pre(f,ic('star'));
 /* 4.x 원칙 */
 ['chart','file','target','eye'].forEach(function(n,i){var s=document.querySelectorAll('#approach .pr')[i];if(s)s.insertBefore(tile(n,'big'),s.firstChild)});
