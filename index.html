@@ -1369,6 +1369,22 @@ html.pm-lock,html.pm-lock body{overflow:hidden !important}
  dialog.pm .pm-b{padding:16px 16px 28px}
  dialog.pm .pm-b .steps{column-count:1}
 }
+
+/* 05 tools list */
+html body #about .tl5{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid rgba(20,20,20,.14)}
+html body #about .tl5 li{display:grid;grid-template-columns:230px 1fr auto;gap:8px 28px;align-items:baseline;padding:18px 2px;border-bottom:1px solid rgba(20,20,20,.1)}
+html body #about .tl5-t{font-size:16.5px;font-weight:800;color:var(--ch,#4D406C);letter-spacing:-.02em;line-height:1.45}
+html body #about .tl5 p{margin:0;font-size:16.5px;line-height:1.65;color:#26272B}
+html body #about .tl5 p b{color:#141414}
+html body #about .tl5-l{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+html body #about .tl5-l a,html body #about .tl5-s{font-size:13.5px;font-weight:700;padding:4px 10px;border-radius:2px;white-space:nowrap;text-decoration:none}
+html body #about .tl5-l a{color:var(--ch,#4D406C);border:1px solid color-mix(in srgb,var(--ch,#4D406C) 35%,transparent)}
+html body #about .tl5-l a:hover{background:var(--ch,#4D406C);color:#fff}
+html body #about .tl5-s{color:#55565E;border:1px dashed rgba(20,20,20,.22)}
+@media(max-width:820px){html body #about .tl5 li{grid-template-columns:1fr;gap:6px;padding:16px 0}html body #about .tl5-t{font-size:16px}html body #about .tl5 p{font-size:15.5px}html body #about .tl5-l{justify-content:flex-start;margin-top:4px}}
+/* real measurement tag */
+html body .pc .real-m{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:#1D5A57;padding:2px 8px;border-radius:2px;margin:0 4px 0 2px;vertical-align:2px;letter-spacing:0}
+html body .hv picture{display:block;width:100%;height:100%}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1386,8 +1402,8 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="lead">채널 데이터를 직접 분석해 가설을 세우고, 퍼널과 A/B 실험을 설계해 전환을 끌어올리는 그로스 마케터 <strong class="name">김기현</strong>입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
   <div class="hero-visual" aria-label="대표 작업물">
-    <a class="hv hv-a" href="#p-franchise"><img src="img/hv_franchise.jpg" alt="가맹 랜딩 퍼널 차트: 방문 9,317 → 연락 시작 1,222 → 상담 신청 154 → 상담 연결 86 → 정보공개서 17, 60일 가정 데이터" width="1336" height="916"><span class="hv-l"><b>가맹 안내 랜딩</b> <em>퍼널 분석 · A/B 실험 설계</em></span></a>
-    <a class="hv hv-b" href="#p-tattoo"><img src="img/hv_tattoo.jpg" alt="타투 패션 예약 전환 퍼널 차트: 검색 56,810 → 업체 보기 42,146 → 예약 요청 19,668 → 예약 완료 14,939, Amplitude 샘플 데이터 90일" width="1336" height="916"><span class="hv-l"><b>타투 패션 플랫폼</b> <em>고객 여정 · 예약 전환</em></span></a>
+    <a class="hv hv-a" href="#p-franchise"><picture><source media="(max-width:760px)" srcset="img/hv_franchise_m.jpg"><img src="img/hv_franchise.jpg" alt="가맹 랜딩 퍼널 차트: 방문 9,317 → 연락 시작 1,222 → 상담 신청 154 → 상담 연결 86 → 정보공개서 17, 60일 가정 데이터" width="1336" height="916"></picture><span class="hv-l"><b>가맹 안내 랜딩</b> <em>퍼널 분석 · A/B 실험 설계</em></span></a>
+    <a class="hv hv-b" href="#p-tattoo"><picture><source media="(max-width:760px)" srcset="img/hv_tattoo_m.jpg"><img src="img/hv_tattoo.jpg" alt="타투 패션 예약 전환 퍼널 차트: 검색 56,810 → 업체 보기 42,146 → 예약 요청 19,668 → 예약 완료 14,939, Amplitude 샘플 데이터 90일" width="1336" height="916"></picture><span class="hv-l"><b>타투 패션 플랫폼</b> <em>고객 여정 · 예약 전환</em></span></a>
     <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b>하돈 쇼츠</b> <em>SNS 분석 · 쇼츠 제작</em></span></a>
   </div>
 </div>
@@ -1560,7 +1576,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>타투 패션 — 스타일별 타투 업소 플랫폼</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>손님이 "내 스타일을 잘하고 믿을 수 있는 곳"을 찾아 예약까지 가는 여정을 설계하고, 서비스로 직접 만들었어요.</dd></div>
-          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">검색 → 문의 → 예약 → 리뷰로 이어지는 전환 흐름을 배포하고, 이탈 구간을 잴 수 있게 측정을 심었어요. 지금은 샘플 데이터로 검증 중이에요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">검색 → 문의 → 예약 → 리뷰 흐름을 배포하고 측정을 심었어요. <span class="real-m">Amplitude 실측 · 최근 30일</span> 홈 방문 18명 중 15명이 절반까지 봤지만, 75% 지점에선 4명으로 줄었어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>고객 여정</span><span>예약 전환</span><span>신뢰 설계</span><span>Amplitude</span></dd></div>
         </dl>
         <div class="plinks2"><a href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
@@ -1576,13 +1592,14 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 <div class="step"><h5>CONVERSION · 예약 전환</h5><p>가격을 몰라 망설이는 이탈을 줄이려고 정찰 가격을 먼저 보여주고, 예약표에서 빈 칸을 골라 문의하면 예약까지 이어지게 했어요.</p>
             <div class="flow2"><span>타투이스트 고르기</span><i>→</i><span>예약표에서 빈 칸 고르기</span><i>→</i><span>이 시간으로 문의</span><i>→</i><span>입금 금액 요청</span><i>→</i><span>입금 확인 후 예약 완료</span></div>
             <div class="barlab cmp-note">결제와 예약금 에스크로는 이번 범위에서 빼고 다음 과제로 남겼어요.</div></div>
-          <div class="step"><h5>MEASURE</h5><p>Amplitude로 스크롤 깊이 이벤트(25·50·75·100%)를 심어, 방문자가 페이지를 어디까지 보는지 잴 수 있는 구조를 만들었어요. 지금은 방문자가 6명뿐이라 결론을 내리지 않고, 표본이 쌓이면 이탈 구간을 판단할 계획이에요.</p>
+          <div class="step"><h5>MEASURE</h5><p>Amplitude로 스크롤 깊이 이벤트(25·50·75·100%)를 심어, 방문자가 홈 화면을 어디까지 보는지 재고 있어요. 최근 30일 홈 방문 18명 중 15명이 절반까지 내려왔지만 75% 지점에선 4명으로 줄었어요. 가장 많이 빠지는 곳은 화면 중간 이후라, 표본이 더 쌓이면 이 구간부터 살펴볼 계획이에요.</p>
             <div class="cmp">
-              <div class="row"><span>25% 지점</span><div class="track"><div class="fill on" style="width:100%"></div></div><b>6명</b></div>
-              <div class="row"><span>50% 지점</span><div class="track"><div class="fill on" style="width:83%"></div></div><b>5명</b></div>
-              <div class="row"><span>끝(100%)</span><div class="track"><div class="fill on" style="width:50%"></div></div><b>3명</b></div>
+              <div class="row"><span>홈 방문</span><div class="track"><div class="fill" style="width:100%"></div></div><b>18명</b></div>
+              <div class="row"><span>50% 지점</span><div class="track"><div class="fill" style="width:83.3%"></div></div><b>15명</b></div>
+              <div class="row"><span>75% 지점</span><div class="track"><div class="fill on" style="width:22.2%"></div></div><b>4명</b></div>
+              <div class="row"><span>끝(100%)</span><div class="track"><div class="fill" style="width:22.2%"></div></div><b>4명</b></div>
             </div>
-            <div class="barlab cmp-note">Amplitude · Scroll Depth Reached 이벤트 · 홈 화면 · 최근 30일 · 표본 6명이라 참고용</div></div>
+            <div class="barlab cmp-note">Amplitude 실측 · Scroll Depth Reached · 홈 화면 · 2026.11.07~12.07 · 표본 18명이라 참고용</div></div>
           <div class="step"><h5>BUILD · 검증과 다음 과제</h5><p>기획·명세를 쓰고 Claude Code로 Next.js + Supabase 웹을 만들었어요. 실제 업소를 받기 전이라 샘플 업체 10곳·타투이스트 20명으로 전체 흐름을 검증했고, 화면에 '샘플' 배지를 붙여 구분했어요. 다음은 예약금 에스크로 결제와 실제 업소 입점이에요.</p>
             <figure style="margin:14px 0 0"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면: 시술 부위·스타일·일정·지역 조건 검색, 예약 흐름과 실시간 견적 카드, 스타일 카테고리" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff">
               <figcaption class="barlab cmp-note">홈 화면 · 조건 검색과 스타일 카테고리 (샘플 데이터 포함)</figcaption></figure></div>
@@ -1675,7 +1692,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="chead-sub">프로젝트를 하며 실제로 지킨 원칙이에요.</p>
 </div></div><div class="wrap">
   <div class="principles">
-    <div class="pr"><img class="pr-ill" src="img/ill/p41.svg" alt="인스타·유튜브 게시물을 직접 분류해 점주 대상 9%·7%를 찾아낸 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.1</span>숫자부터 센다</h3><p>"중구난방 같다"는 느낌 대신 게시물 63개를 직접 분류해 점주 대상이 9% · 7%라는 걸 확인했어요.</p></div>
+    <div class="pr"><img class="pr-ill" src="img/ill/p41.svg" alt="창업 영상 댓글 2,647개를 주제별로 분류해 공감이 많은 걱정 순서를 찾아낸 그림: 본사 신뢰 18,485, 점주의 실제 이야기 17,779, 남는 돈 9,706" width="400" height="180" loading="lazy"><h3><span class="sno">4.1</span>숫자부터 센다</h3><p>"이런 걸 궁금해하겠지"라는 짐작 대신, 유튜브 창업 영상 76개의 댓글 2,647개를 주제별로 직접 분류해 공감이 가장 많은 걱정(본사 신뢰 18,485)부터 답하도록 콘텐츠 순서를 정했어요.</p></div>
     <div class="pr"><img class="pr-ill" src="img/ill/p42.svg" alt="수치마다 공시 출처와 기준일을 달고, 근거 없는 안은 뺀 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.2</span>근거 없는 제안은 하지 않는다</h3><p>제안서의 모든 수치에 출처와 기준일을 달고, 데이터가 없던 외주안은 스스로 뺐어요.</p></div>
     <div class="pr"><img class="pr-ill" src="img/ill/p43.svg" alt="유튜브는 브랜드 이미지, 인스타그램은 점주 모집, 밴드 광고는 40~50대 도달로 채널 목적을 하나씩 나눈 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.3</span>채널마다 목적은 하나</h3><p>한 채널에 여러 타깃을 섞지 않고, 목표에서 거꾸로 채널 역할을 나눠요.</p></div>
     <div class="pr"><img class="pr-ill" src="img/ill/p44.svg" alt="쇼츠 시안과 랜딩 화면 시안을 직접 만든 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.4</span>말보다 시안을 먼저 보여준다</h3><p>기획서로 끝내지 않고 AI 도구로 쇼츠와 서비스 화면을 직접 만들어 보여줘요.</p></div>
@@ -1687,11 +1704,15 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="chead-sub">데이터와 마케팅을 배우고, 배운 것을 실제 프로젝트로 바로 만들어 보고 있어요.</p>
 </div></div><div class="wrap">
   <div class="sblock">
-  <h3 class="sub-h"><span class="sno">5.1</span>성장 과정</h3>
-  <div class="path" role="tablist" id="path"></div>
-  <div class="acard" id="acard"></div>
-  <div class="prog"><span id="pnum">01 / 04 단계</span><span id="ppct">Start · 새로운 출발</span></div>
-  <div class="progbar"><i id="pbar" style="width:25%"></i></div>
+  <h3 class="sub-h"><span class="sno">5.1</span>다루는 도구</h3>
+  <ul class="tl5">
+    <li><b class="tl5-t">Amplitude</b><p>가맹 랜딩의 신청 <b>전</b> 행동 21가지를 기록해 5단계 퍼널을 설계하고, 타투 패션 홈 화면의 스크롤 깊이를 실측했어요.</p><span class="tl5-l"><a href="#p-franchise">가맹 랜딩 퍼널</a><a href="#p-tattoo">타투 패션</a></span></li>
+    <li><b class="tl5-t">GA4 · Looker Studio</b><p>신청 <b>뒤</b> 상담 성사율을 주별 대시보드로 만들고, A/B 실험 이벤트(ab_exposure · proof_click)를 설계했어요.</p><span class="tl5-l"><a href="#p-franchise">가맹 랜딩 퍼널</a></span></li>
+    <li><b class="tl5-t">네이버 검색광고 API · YouTube Data API</b><p>브랜드 검색량을 확인하고, 창업 영상 76개의 댓글 2,647개를 모아 걱정 순위를 냈어요.</p><span class="tl5-l"><a href="#p-hanadon">하나돈까스</a></span></li>
+    <li><b class="tl5-t">Google Sheets · Apps Script</b><p>상담 챗봇, 트렌드 리포트, VoC 분류를 시트 하나로 돌아가게 자동화했어요.</p><span class="tl5-l"><a href="#p-chatbot">AI 챗봇</a><a href="#p-trend">트렌드 리포트</a><a href="#p-voc">VoC</a></span></li>
+    <li><b class="tl5-t">Claude API · Claude Code</b><p>Claude API로 상담 챗봇 답변을 만들고, Claude Code로 Next.js + Supabase 웹 서비스를 개발했어요.</p><span class="tl5-l"><a href="#p-chatbot">AI 챗봇</a><a href="#p-tattoo">타투 패션</a></span></li>
+    <li><b class="tl5-t">Python · pandas</b><p>데이터 전처리와 시각화, 머신러닝 분류·회귀 모델을 AICE 대비로 공부하고 있어요.</p><span class="tl5-l"><span class="tl5-s">학습 중</span></span></li>
+  </ul>
   </div>
   <div class="sblock">
   <h3 class="sub-h sub-h2"><span class="sno">5.2</span>자격 · 인증</h3>
@@ -1738,23 +1759,7 @@ ROLES.forEach((r,i)=>{const b=document.createElement('button');b.className='tab'
 showRole(0);
 ROLES.forEach((r,i)=>{const im=new Image();im.src=`img/ill/r${i+1}.svg`});
 
-const PATH=[
-  {t:"Start",s:"새로운 출발",h:"01 · 마케팅에 도전",l:["마케팅과 데이터 분석을 체계적으로 배우기 위해 새로운 도전을 시작했어요.","부족한 역량을 스스로 학습하고 실제 마케팅 프로젝트에 적용하기 시작했어요."]},
-  {t:"Data",s:"데이터 학습",h:"02 · 데이터 분석 학습",l:["Python·pandas를 활용한 데이터 전처리 및 시각화","머신러닝 분류·회귀 모델 학습 및 AICE 대비 실습"]},
-  {t:"Marketing",s:"교육과정 수강 중",h:"03 · 마케팅 교육과정 (수강 중)",l:["마케팅 교육과정을 통해 브랜드 전략 및 디지털 마케팅 실무 학습","하나돈까스 채널 진단부터 대표 제안서, 바이럴 콘텐츠 시안까지 직접 기획·제작"]},
-  {t:"Growth",s:"그로스",h:"04 · Growth & Build",l:["타투패션 서비스를 직접 기획·구현하며 사용자 경험과 성장 전략 설계","데이터 분석 → 가설 수립 → 실행 → 측정을 통해 지속적인 개선 경험"]}
-];
-const path=document.getElementById('path'), acard=document.getElementById('acard');
-function showPath(i){
-  [...path.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
-  const p=PATH[i];
-  acard.innerHTML=`<img class="a-ill" src="img/ill/a${i+1}.svg" alt="${p.s} 단계 그림" width="320" height="200"><div class="a-txt"><h3><span class="tno">5.1.${i+1}</span>${p.h.replace(/^\d+\s*·\s*/,'')}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
-  document.getElementById('pnum').textContent=`0${i+1} / 04 단계`;
-  document.getElementById('ppct').textContent=`${p.t} · ${p.s}`;
-  document.getElementById('pbar').style.width=`${(i+1)*25}%`;
-}
-PATH.forEach((p,i)=>{const b=document.createElement('button');b.role='tab';b.innerHTML=`${p.t}<small>${p.s}</small>`;b.onclick=()=>showPath(i);path.appendChild(b)});
-showPath(0);
+
 
 </script>
 <script>/* 화면에 들어온 카드와 막대에 in을 붙여 애니메이션을 시작해요 */
