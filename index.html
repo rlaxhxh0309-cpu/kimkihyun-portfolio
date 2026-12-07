@@ -479,6 +479,10 @@ h1 em{background:var(--grad);-webkit-background-clip:text;background-clip:text;c
 /* 커버가 '작업물 캡처'로 읽히도록 이미지 위에 표시를 얹어요 */
 a.cover[title]{position:relative}
 a.cover[title]::after{content:"작업물 화면 · " attr(title) " →";position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(25,26,32,.82);color:#fff;font-size:12px;font-weight:700;letter-spacing:-.01em;pointer-events:none}
+/* ROLE FIT 오른쪽 아래 프로젝트 링크: 목록 아래 가운데 정렬 버튼으로 (4개 탭 모두 같은 틀) */
+.rr .plinks{justify-content:center;flex-wrap:wrap;gap:10px;margin-top:4px;padding-top:16px;border-top:1px solid var(--line)}
+.rr .plinks a{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:var(--acc-soft);color:var(--acc);font-weight:800}
+.rr .plinks a:hover{background:var(--acc);color:#fff}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
