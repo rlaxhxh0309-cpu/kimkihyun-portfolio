@@ -691,6 +691,38 @@ section h2+.sub,.hero-sum .sum-sub,.hero-sum .sum-k,.hero-sum .toc-k,.sub-h2{bor
 #contact .contact{background:none !important;border-radius:0 !important;padding:0 0 88px !important}
 #contact footer{color:rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.12);padding:28px 0 36px}
 @media(max-width:760px){#contact{padding-top:64px !important}#contact .contact{padding-bottom:64px !important}#contact footer{flex-direction:column;gap:6px;align-items:center}}
+/* ===== 소제목 묶음 = 흰 판 =====
+   선으로 나누지 않고 '면'으로 묶어요.
+   섹션 배경(옅은 색) 위에 소제목 하나당 흰 판 하나 → 판 안의 항목은 섹션 색을 옅게 깐 면(테두리 없음) */
+.sblock,.pgroup,#explore .panel,#approach .principles{background:#fff !important;border:none !important;border-radius:28px !important;padding:44px 48px !important;box-shadow:0 1px 2px rgba(16,24,40,.04),0 18px 44px -12px color-mix(in srgb,var(--ch) 22%,transparent) !important}
+.sblock{margin-top:28px !important}
+.hero-sum .feat+.sblock,.hero-sum .toc{margin-top:28px !important}
+.hero-sum .toc .sblock:first-child{margin-top:0 !important}
+.sblock>h3:first-child,.sblock>.toc-k{margin-top:0 !important}
+.hero-sum .toc{background:none !important;border:none !important;padding:0 !important}
+.pgroup{margin-top:32px !important}
+#work .wrap>.pgroup:first-of-type,#work .wrap>.pgroup:nth-child(1){margin-top:0 !important}
+#approach .principles{display:grid !important;gap:16px !important}
+
+/* 판 안 항목: 테두리 대신 옅은 색 면 */
+.hero-sum .stat,.toc-l a,#explore .rl .chip,#explore .rr .checks li,#approach .pr,#about .path button:not([aria-selected=true]),#about .acard,#about .cert{border:none !important;box-shadow:none !important;background:var(--ch-bg) !important}
+.hero-sum .stat{background:color-mix(in srgb,var(--ch) 7%,#fff) !important}
+.toc-l a{background:color-mix(in srgb,var(--c) 9%,#fff) !important}
+#explore .rr .checks li{border-radius:12px;padding:14px 16px 14px 44px !important;margin-bottom:8px;background:color-mix(in srgb,var(--ch) 6%,#fff) !important}
+#explore .rr .checks li::before{left:18px !important}
+#about .path button[aria-selected=true]{border:none !important;background:var(--ch) !important;color:#fff !important}
+#about .path button[aria-selected=true] *{color:#fff !important}
+#about .acard,#about .cert,#approach .pr{background:color-mix(in srgb,var(--ch) 6%,#fff) !important}
+/* 대표 사례: 판과 같은 흰 면 */
+.hero-sum .feat{border:none !important;box-shadow:0 1px 2px rgba(16,24,40,.04),0 18px 44px -12px color-mix(in srgb,var(--ch) 22%,transparent) !important;border-radius:20px !important}
+/* 프로젝트 판: 판은 흰색, 카드는 분류 색 옅은 면 + 구분선 대신 간격 */
+.pgroup{--ch:var(--c)}
+.pgh{border-bottom:none !important;padding-bottom:8px !important}
+.pc,.pc.wide,.pgroup.cat-auto .pc{border:none !important;box-shadow:none !important;background:color-mix(in srgb,var(--c) 5%,#fff) !important}
+.pdone a{border:none !important;background:color-mix(in srgb,var(--c) 9%,#fff) !important}
+@media(max-width:760px){
+ .sblock,.pgroup,#explore .panel,#approach .principles{padding:28px 20px !important;border-radius:22px !important}
+}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -719,6 +751,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="chead-sub">대표 사례와 숫자, 프로젝트 목록을 한눈에 볼 수 있어요.</p>
 </div></div><div class="wrap">
   <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
+  <div class="sblock">
   <h3 class="sum-k"><span class="sno">1.1</span>숫자로 보는 작업</h3><p class="sum-d">직접 분석하고 만든 결과물의 규모예요.</p>
   <div class="stats">
     <div class="stat"><b>63개</b><small>SNS 게시물 직접 분류·진단</small></div>
@@ -726,7 +759,8 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <div class="stat"><b>2편</b><small>마스코트 바이럴 쇼츠 제작</small></div>
     <div class="stat"><b>3개</b><small>Apps Script 자동화 구현</small></div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>3.1.1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>3.1.2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>3.1.3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>3.2.1</b>타투 패션 플랫폼</a></div><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>3.3.1</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>3.3.2</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>3.3.3</b>VoC 일일 보고서</a></div></div>
+  </div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>3.1.1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>3.1.2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>3.1.3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>3.2.1</b>타투 패션 플랫폼</a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>3.3.1</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>3.3.2</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>3.3.3</b>VoC 일일 보고서</a></div></div></div>
 </div></div>
 
 <section id="explore"><div class="chead"><div class="wrap">
@@ -1031,14 +1065,18 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <div class="chead-row"><span class="ch-no">05</span><span class="ch-en">ABOUT</span><h2>비전공자에서 그로스 마케팅으로</h2></div>
   <p class="chead-sub">비전공으로 시작해, 학원에서 데이터와 마케팅을 배우며 직접 만들고 있어요.</p>
 </div></div><div class="wrap">
+  <div class="sblock">
   <h3 class="sub-h"><span class="sno">5.1</span>성장 과정</h3>
   <div class="path" role="tablist" id="path"></div>
   <div class="acard" id="acard"></div>
   <div class="prog"><span id="pnum">01 / 04 단계</span><span id="ppct">Start · 비전공 출발</span></div>
   <div class="progbar"><i id="pbar" style="width:25%"></i></div>
+  </div>
+  <div class="sblock">
   <h3 class="sub-h sub-h2"><span class="sno">5.2</span>자격 · 인증</h3>
   <div class="cert"><span class="cert-k">인증</span><b>Google Ads 측정 인증</b><span class="cert-m">Google Skillshop · 2026.10</span><a class="cert-go" href="https://skillshop.credential.net/cb88d81a-65c8-46c6-9ce4-9d53a2d75c8f" target="_blank" rel="noopener">인증서 확인 →</a></div>
   <div class="cert"><span class="cert-k">인증</span><b>Google 애널리틱스 인증</b><span class="cert-m">Google Skillshop · 2026.12</span><a class="cert-go" href="https://skillshop.credential.net/675fa1d6-520f-4ff5-add9-b68a00631288" target="_blank" rel="noopener">인증서 확인 →</a></div>
+  </div>
 </div></section>
 
 <section id="contact"><div class="wrap">
