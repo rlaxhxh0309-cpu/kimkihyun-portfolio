@@ -501,6 +501,36 @@ a.cover[title]::after{content:"작업물 화면 · " attr(title) " →";position
 .pgroup.cat-auto .pc details:not([open]){margin-bottom:-19px}
 }
 @media(min-width:960px){#p-hanadon.wide .pcb>details:not([open]),#p-franchise .pcb>details:not([open]),#p-academy .pcb>details:not([open]){padding-bottom:1px;margin-bottom:0}}
+/* ===== 글자 위계 (전체 통일) =====
+   대제목 44/30 → 소제목 26/21 → 부제목 19~22/17~20 → 본문 15~17/14~15 (PC/모바일) */
+.hero h1{font-size:60px !important}
+section h2,.hero-sum h2,#contact h2{font-size:44px !important;font-weight:900 !important;line-height:1.22 !important;letter-spacing:-.035em !important}
+.label,.eyebrow{font-size:13px !important}
+section h2+.sub,.hero-sum .sum-sub{font-size:17px !important}
+/* 소제목 */
+.hero-sum .sum-k,.hero-sum .toc-k,.pgh h3,.pgroup.cat-auto .pgh h3,.rl h3,.acard h3{font-size:26px !important;font-weight:800 !important;line-height:1.3 !important;letter-spacing:-.025em !important}
+.hero-sum .sum-k::before,.hero-sum .toc-k::before{height:22px}
+.pgh p,.sum-d{font-size:15px !important}
+/* 그룹 번호: 큰 숫자 대신 소제목 위 작은 배지 */
+.pgh{display:block !important;padding-bottom:18px !important}
+.pgn,.pgroup.cat-auto .pgn{display:inline-flex !important;align-items:center;font-size:13px !important;font-weight:800 !important;line-height:1 !important;letter-spacing:.06em;padding:6px 12px;border-radius:999px;margin:0 0 10px !important;background:var(--cs) !important;-webkit-background-clip:border-box !important;background-clip:border-box !important;color:var(--ct) !important}
+.pgn::before{content:"PART ";white-space:pre}
+.pgk{margin:0 0 0 6px !important;vertical-align:middle}
+/* 부제목 */
+.pc h3,.pgrid.three .pc h3,.pgroup.cat-auto .pc h3{font-size:19px !important;font-weight:800 !important;line-height:1.4 !important}
+#approach .pr h3{font-size:19px !important;font-weight:800 !important}
+.stat b{font-size:22px !important;font-weight:800 !important;line-height:1.3}
+.stat small{font-size:14px !important}
+@media(max-width:760px){
+ .hero h1{font-size:38px !important}
+ section h2,.hero-sum h2,#contact h2{font-size:30px !important}
+ section h2+.sub,.hero-sum .sum-sub{font-size:15px !important}
+ .hero-sum .sum-k,.hero-sum .toc-k,.pgh h3,.pgroup.cat-auto .pgh h3,.rl h3,.acard h3{font-size:21px !important}
+ .hero-sum .sum-k::before,.hero-sum .toc-k::before{height:18px}
+ .pgh p,.sum-d{font-size:14px !important}
+ .pc h3,.pgrid.three .pc h3,.pgroup.cat-auto .pc h3,#approach .pr h3{font-size:17px !important}
+ .stat b{font-size:20px !important}
+}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -897,7 +927,7 @@ const path=document.getElementById('path'), acard=document.getElementById('acard
 function showPath(i){
   [...path.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
   const p=PATH[i];
-  acard.innerHTML=`<h3>${p.h}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  acard.innerHTML=`<h3>${p.h.replace(/^\d+\s*·\s*/,'')}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
   document.getElementById('pnum').textContent=`0${i+1} / 04 단계`;
   document.getElementById('ppct').textContent=`${p.t} · ${p.s}`;
   document.getElementById('pbar').style.width=`${(i+1)*25}%`;
