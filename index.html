@@ -942,6 +942,54 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 .pc details[open]>summary{justify-content:center !important;gap:10px !important;background:var(--cs) !important;border:1px solid color-mix(in srgb,var(--c) 30%,#fff) !important;color:var(--ct) !important;padding:14px 20px !important;font-size:16px !important}
 .pc details[open]>summary .sm-i{margin-left:0 !important;width:26px !important;height:26px !important;background:var(--c) !important;transform:rotate(180deg) !important;display:inline-block !important}
 .pc details[open]>summary:hover{background:color-mix(in srgb,var(--c) 16%,#fff) !important}
+/* ===== 아이콘 ===== */
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+/* 파트 머리띠 오른쪽 그림 */
+.chead,.contact{position:relative}
+.ch-art{position:absolute;right:40px;top:50%;transform:translateY(-50%);width:96px;height:96px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;color:#fff;pointer-events:none}
+.ch-art .ic{width:46px;height:46px;stroke-width:1.6}
+#contact .ch-art{display:none}
+/* 아이콘 타일 */
+.ico-tile{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:color-mix(in srgb,var(--ch) 14%,#fff);color:var(--ch);margin-bottom:12px}
+.ico-tile .ic{width:22px;height:22px}
+.ico-tile.big{width:48px;height:48px;border-radius:12px;background:var(--ch);color:#fff;margin-bottom:14px}
+.ico-tile.big .ic{width:24px;height:24px}
+.hero-sum .stat{display:flex !important;flex-direction:column;align-items:flex-start}
+/* 대표 사례 라벨 */
+.feat-k{display:inline-flex !important;align-items:center;gap:5px}
+.feat-k .ic{width:14px;height:14px;fill:currentColor;stroke:none}
+/* 진행 과정 단계 이름 */
+.step>h5{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.step>h5>.ic{width:26px;height:26px;padding:5px;border-radius:7px;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c);stroke-width:2.2;box-sizing:border-box}
+/* 항목 이름 */
+.pinfo>div{grid-template-columns:84px 1fr !important}
+.pinfo dt{display:flex !important;align-items:center;gap:5px;white-space:nowrap}
+.pinfo dt .ic{width:15px;height:15px}
+.pc .pres dt{display:inline-flex !important;justify-content:center}
+.ab-dl dt{display:flex;align-items:center;gap:5px}
+.ab-dl dt .ic{width:15px;height:15px;color:var(--c)}
+/* 02 탭 · 목록 */
+#tabs .tab{display:inline-flex !important;align-items:center;gap:8px}
+#tabs .tab .ic{width:18px;height:18px}
+#explore .rr .checks li::before{width:20px !important;height:20px !important;top:15px !important;left:14px !important;border-radius:50% !important;background:var(--ch) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat !important}
+/* 05 성장 단계 */
+.pth-i{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:color-mix(in srgb,var(--ch) 14%,#fff);color:var(--ch);margin-bottom:10px}
+.pth-i .ic{width:19px;height:19px}
+#about .path button[aria-selected=true] .pth-i{background:rgba(255,255,255,.22);color:#fff}
+.cert-k{display:inline-flex !important;align-items:center;gap:4px}
+.cert-k .ic{width:13px;height:13px}
+/* 연락 */
+.contact .btn{display:inline-flex !important;align-items:center;gap:8px}
+.contact .btn .ic{width:18px;height:18px}
+@media(max-width:760px){
+ .ch-art{width:56px;height:56px;right:16px;top:22px;transform:none}
+ .ch-art .ic{width:28px;height:28px}
+ .chead-row{padding-right:64px}
+ .pinfo>div{grid-template-columns:1fr !important}
+ .ico-tile.big{width:42px;height:42px}
+ .pth-i{width:30px;height:30px;margin-bottom:8px}
+}
+.pc .step>h5{color:var(--c) !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1362,6 +1410,87 @@ showPath(0);
   document.querySelectorAll('.cmp,.bar').forEach(function(el){io.observe(el)});
   /* 바로가기로 이동할 때는 카드를 먼저 제자리에 두어, 도착 위치가 어긋나지 않게 해요 */
   document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#p-"]');if(!a)return;var t=document.querySelector(a.getAttribute('href'));if(t&&t.classList.contains('reveal')){t.classList.add('now','in');io.unobserve(t)}});
+})();</script>
+<script>/* 아이콘: 한 가지 선 굵기(2px)의 선 아이콘을 파트 색으로 그려 넣어요 */
+(function(){
+var P={
+ grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+ file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',
+ play:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/>',
+ zap:'<path d="M13 2L3 14h9l-1 8 10-12h-9z"/>',
+ alert:'<circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 17h.01"/>',
+ db:'<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/>',
+ compass:'<circle cx="12" cy="12" r="10"/><path d="M16.2 7.8l-2.1 6.3-6.3 2.1 2.1-6.3z"/>',
+ wrench:'<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/>',
+ chart:'<path d="M3 3v18h18"/><path d="M8 16v-4M13 16V8M18 16v-6"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/>',
+ funnel:'<path d="M3 4h18l-7 8.5V18l-4 2v-7.5z"/>',
+ pointer:'<path d="M4 4l7 16 2.5-6.5L20 11z"/>',
+ swap:'<path d="M7 4L3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/>',
+ refresh:'<path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/>',
+ branch:'<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-10.5 6"/>',
+ bulb:'<path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>',
+ route:'<circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H17a3.5 3.5 0 0 0 0-7H7a3.5 3.5 0 0 1 0-7h8.5"/>',
+ activity:'<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+ lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+ flag:'<path d="M5 22V3M5 4h13l-2.5 4.5L18 13H5"/>',
+ target:'<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
+ store:'<path d="M3 9l2-5h14l2 5M3 9h18M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 12v9h14v-9M10 21v-5h4v5"/>',
+ shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/>',
+ cal:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+ sliders:'<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
+ headset:'<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/>',
+ coin:'<circle cx="12" cy="12" r="10"/><path d="M15 9.5A3 3 0 0 0 12 8c-1.7 0-3 .9-3 2s1.3 1.6 3 2 3 .9 3 2-1.3 2-3 2a3 3 0 0 1-3-1.5M12 6v2M12 16v2"/>',
+ link:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
+ msg:'<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>',
+ spark:'<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4"/>',
+ send:'<path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/>',
+ arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',
+ tag:'<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/>',
+ trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
+ star:'<path d="M12 2l3.1 6.3 6.9 1-5 4.8 1.2 6.9L12 17.8 5.8 21 7 14.1 2 9.3l6.9-1z"/>',
+ layers:'<path d="M12 2l10 5-10 5L2 7z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>',
+ gauge:'<path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/>',
+ users:'<circle cx="9" cy="7" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 3.1a4 4 0 0 1 0 7.8M22 21c0-3-1.8-5-4-5.6"/>',
+ scale:'<path d="M12 3v18M6 21h12M3 7h18M6 7l-3 7a3 3 0 0 0 6 0zM18 7l-3 7a3 3 0 0 0 6 0z"/>',
+ cpu:'<rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>',
+ mega:'<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 8.5a5 5 0 0 1 0 7M18 5.5a9 9 0 0 1 0 13"/>',
+ video:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/>',
+ trend:'<path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/>',
+ cap:'<path d="M22 10L12 5 2 10l10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',
+ mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/>',
+ code:'<path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>',
+ award:'<circle cx="12" cy="8" r="6"/><path d="M8.2 13.4L7 22l5-3 5 3-1.2-8.6"/>',
+ brief:'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/>',
+ eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'
+};
+function ic(n,c){return '<svg class="ic'+(c?' '+c:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+P[n]+'</svg>'}
+function tile(n,c){var s=document.createElement('span');s.className='ico-tile'+(c?' '+c:'');s.innerHTML=ic(n);return s}
+function pre(el,html){if(el&&!el.querySelector(':scope>.ic'))el.insertAdjacentHTML('afterbegin',html)}
+/* 파트 머리띠 오른쪽 큰 그림 */
+[['.hero-sum','brief'],['#explore','compass'],['#work','layers'],['#approach','route'],['#about','cap'],['#contact','send']].forEach(function(x){
+  var h=document.querySelector(x[0]+' .chead')||document.querySelector(x[0]+' .contact');if(h&&!h.querySelector('.ch-art'))h.insertAdjacentHTML('beforeend','<span class="ch-art" aria-hidden="true">'+ic(x[1])+'</span>')});
+/* 1.1 숫자 */
+['grid','file','play','zap'].forEach(function(n,i){var s=document.querySelectorAll('.hero-sum .stat')[i];if(s)s.insertBefore(tile(n),s.firstChild)});
+var f=document.querySelector('.feat-k');pre(f,ic('star'));
+/* 4.x 원칙 */
+['chart','file','target','eye'].forEach(function(n,i){var s=document.querySelectorAll('#approach .pr')[i];if(s)s.insertBefore(tile(n,'big'),s.firstChild)});
+/* 진행 과정 단계 이름 */
+var M=[['USER FLOW','route'],['SUPPLY FIRST','store'],['BEFORE','swap'],['A/B','branch'],['전략 수정','refresh'],['운영 편의','sliders'],['상담원','headset'],['비용','coin'],['데이터 연결','link'],['STEP','msg'],['PROBLEM','alert'],['DATA','db'],['MEASURE','chart'],['INSIGHT','bulb'],['BUILD','wrench'],['USE','pointer'],['TRUST','shield'],['STRATEGY','compass'],['STATUS','flag'],['ROLE','user'],['PRIVACY','lock'],['POSITIONING','target'],['OUTPUT','send'],['NEXT','arrow'],['LEARNING','bulb'],['FUNNEL','funnel'],['FLOW','route'],['EVIDENCE','search'],['EVENTS','activity'],['CONVERSION','pointer'],['BOOKING','cal'],['ANALYSIS','search'],['ACTION','zap']];
+document.querySelectorAll('.step>h5').forEach(function(h){var t=h.textContent.trim();for(var i=0;i<M.length;i++){if(t.indexOf(M[i][0])===0){pre(h,ic(M[i][1]));break}}});
+/* 항목 이름 */
+var D={'무엇을':'target','결과':'trophy','키워드':'tag','핵심':'star','범위':'layers','현황':'flag','가설':'bulb','지표':'gauge','표본':'users','기간':'cal','판단':'scale','시뮬레이션':'cpu','측정':'chart'};
+document.querySelectorAll('dt').forEach(function(d){var k=D[d.textContent.trim()];if(k)pre(d,ic(k))});
+/* 02 탭 */
+var T=['chart','mega','video','spark'];
+document.querySelectorAll('#tabs .tab').forEach(function(b,i){var n=b.querySelector('.tno');if(n&&T[i])n.insertAdjacentHTML('afterend',ic(T[i]))});
+/* 05 성장 단계 */
+var S=['flag','db','mega','trend'];
+document.querySelectorAll('#path button').forEach(function(b,i){if(S[i])b.insertAdjacentHTML('afterbegin','<span class="pth-i">'+ic(S[i])+'</span>')});
+document.querySelectorAll('.cert-k').forEach(function(k){pre(k,ic('award'))});
+/* 연락 버튼 */
+document.querySelectorAll('.contact .btn').forEach(function(a){pre(a,ic(a.href.indexOf('mailto')===0?'mail':'code'))});
 })();</script>
 <a class="totop" href="#top" aria-label="맨 위로 이동">↑</a>
 <script>/* 첫 화면 높이만큼 내려가면 맨 위로 버튼을 보여 줘요 */
