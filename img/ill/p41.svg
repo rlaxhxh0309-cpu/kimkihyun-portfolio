@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180"><rect width="400" height="180" rx="14" fill="#F7EEDD"/><rect x="40" y="34" width="250" height="112" rx="12" fill="#FFFFFF" stroke="#E3C28A"/>
-<text x="58" y="60" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="12" font-weight="700" fill="#7A4F12">인스타그램 게시물 35개</text>
-<rect x="58" y="72" width="214" height="16" rx="4" fill="#D9CFC0"/><rect x="58" y="72" width="105" height="16" rx="4" fill="#E3C28A"/><rect x="163" y="72" width="66" height="16" fill="#EBD9B6"/><rect x="58" y="72" width="19" height="16" rx="4" fill="#B7791F"/>
-<text x="58" y="104" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="12" font-weight="700" fill="#7A4F12">유튜브 게시물 28개</text>
-<rect x="58" y="114" width="214" height="16" rx="4" fill="#D9CFC0"/><rect x="58" y="114" width="116" height="16" rx="4" fill="#E3C28A"/><rect x="58" y="114" width="15" height="16" rx="4" fill="#B7791F"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" width="400" height="180"><rect width="400" height="180" rx="14" fill="#F5F0E6"/><rect x="40" y="34" width="250" height="112" rx="12" fill="#FFFFFF" stroke="#D8C7A1"/>
+<text x="58" y="60" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="12" font-weight="700" fill="#57431D">인스타그램 게시물 35개</text>
+<rect x="58" y="72" width="214" height="16" rx="4" fill="#D9CFC0"/><rect x="58" y="72" width="105" height="16" rx="4" fill="#D8C7A1"/><rect x="163" y="72" width="66" height="16" fill="#EBD9B6"/><rect x="58" y="72" width="19" height="16" rx="4" fill="#86672F"/>
+<text x="58" y="104" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="12" font-weight="700" fill="#57431D">유튜브 게시물 28개</text>
+<rect x="58" y="114" width="214" height="16" rx="4" fill="#D9CFC0"/><rect x="58" y="114" width="116" height="16" rx="4" fill="#D8C7A1"/><rect x="58" y="114" width="15" height="16" rx="4" fill="#86672F"/>
 
-<rect x="306" y="63" width="66" height="34" rx="9" fill="#B7791F"/><text x="339" y="86" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">9%</text>
-<rect x="306" y="105" width="66" height="34" rx="9" fill="#B7791F"/><text x="339" y="128" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">7%</text>
-<text x="339" y="52" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="10.5" font-weight="700" fill="#7A4F12" text-anchor="middle">점주 대상</text></svg>
+<rect x="306" y="63" width="66" height="34" rx="9" fill="#86672F"/><text x="339" y="86" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">9%</text>
+<rect x="306" y="105" width="66" height="34" rx="9" fill="#86672F"/><text x="339" y="128" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">7%</text>
+<text x="339" y="52" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="10.5" font-weight="700" fill="#57431D" text-anchor="middle">점주 대상</text></svg>

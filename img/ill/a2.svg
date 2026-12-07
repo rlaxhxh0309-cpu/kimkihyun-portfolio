@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200"><rect width="320" height="200" rx="14" fill="#F3EFFC"/><rect x="62" y="34" width="196" height="122" rx="10" fill="#2B2B2B"/><rect x="70" y="42" width="180" height="106" rx="5" fill="#FFFFFF"/>
-<rect x="40" y="156" width="240" height="12" rx="6" fill="#43268F"/>
-<path d="M84 132V58M84 132h152" stroke="#E4DDF5" stroke-width="2"/>
-<rect x="96" y="104" width="16" height="28" rx="3" fill="#CDBDF3"/><rect x="120" y="90" width="16" height="42" rx="3" fill="#CDBDF3"/><rect x="144" y="78" width="16" height="54" rx="3" fill="#6941C6"/>
-<path d="M172 118l18-16 16 8 24-32" stroke="#6941C6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="230" cy="78" r="5" fill="#6941C6"/>
-<text x="160" y="190" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="15" font-weight="800" fill="#43268F" text-anchor="middle">Python · pandas · 머신러닝</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200"><rect width="320" height="200" rx="14" fill="#F2F0F6"/><rect x="62" y="34" width="196" height="122" rx="10" fill="#2B2B2B"/><rect x="70" y="42" width="180" height="106" rx="5" fill="#FFFFFF"/>
+<rect x="40" y="156" width="240" height="12" rx="6" fill="#342A4C"/>
+<path d="M84 132V58M84 132h152" stroke="#E3DFEB" stroke-width="2"/>
+<rect x="96" y="104" width="16" height="28" rx="3" fill="#C9C2D8"/><rect x="120" y="90" width="16" height="42" rx="3" fill="#C9C2D8"/><rect x="144" y="78" width="16" height="54" rx="3" fill="#4D406C"/>
+<path d="M172 118l18-16 16 8 24-32" stroke="#4D406C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="230" cy="78" r="5" fill="#4D406C"/>
+<text x="160" y="190" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="15" font-weight="800" fill="#342A4C" text-anchor="middle">Python · pandas · 머신러닝</text></svg>

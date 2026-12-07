@@ -1310,6 +1310,39 @@ html body .hv .hv-l em{font-size:13px !important}
  html body .hero-sum .stat small,html body .toc-l a.tc .tc-t small{font-size:14.5px !important}
  html body .hv .hv-l em{font-size:12px !important}
 }
+
+/* ===== 색 정리: 채도를 낮춘 깊은 잉크 색 5가지 (밝기·채도를 한 계열로 맞춤) ===== */
+html body .hero-sum{--ch:#8F3A2C !important}
+html body #explore{--ch:#26456B !important}
+html body #work{--ch:#1D5A57 !important}
+html body #approach{--ch:#8E6B2C !important}
+html body #about{--ch:#4D406C !important}
+html body #contact{--ch:#C0705E !important}
+html body{--acc:#8F3A2C !important;--acc-soft:#F5ECE9 !important}
+html body .cat-mkt{--c:#8F3A2C;--cs:#F5ECE9;--ct:#6E2B20}
+html body .cat-svc{--c:#26456B;--cs:#EBEFF4;--ct:#1B3352}
+html body .cat-auto{--c:#2F6B57;--cs:#EAF1EE;--ct:#225040}
+html body #work .cat-mkt{--c:#1D5A57 !important;--cs:#E8F0EF !important;--ct:#154341 !important}
+html body #work .cat-svc{--c:#2B4A5C !important;--cs:#E9EEF1 !important;--ct:#1E3644 !important}
+html body #work .cat-auto{--c:#3F7A73 !important;--cs:#EBF2F1 !important;--ct:#2D5B55 !important}
+/* 머리띠: 단색 바탕 + 가는 선 + 같은 색 계열의 큰 번호 */
+html body .chead,html body .hero-sum .chead,html body section .chead{position:relative;overflow:hidden;border-radius:2px !important;padding:30px 40px 30px !important}
+html body .chead .chead-row{position:relative;z-index:1}
+html body .chead:not(#contact .chead) .ch-no{position:absolute !important;right:-4px;top:50%;transform:translateY(-50%);font-size:132px !important;font-weight:800 !important;line-height:1 !important;letter-spacing:-.05em !important;color:rgba(255,255,255,.09) !important;pointer-events:none}
+html body .chead .ch-en{display:flex !important;align-items:center;gap:14px;flex-basis:100%;font-size:12.5px !important;font-weight:600 !important;letter-spacing:.2em !important;color:rgba(255,255,255,.72) !important}
+html body .chead .ch-en::after{content:"" !important;display:block !important;flex:1;height:1px;background:rgba(255,255,255,.22)}
+html body .chead h2,html body .hero-sum .chead h2,html body section .chead h2{margin-top:14px !important;font-size:42px !important;font-weight:700 !important;letter-spacing:-.035em !important}
+html body .chead:not(#contact .chead) .chead-row{padding-right:190px !important}
+html body #contact .chead .ch-en::after{display:none !important}
+/* 강조 형광펜도 같은 계열로 */
+html body .hero h1 em{background:linear-gradient(transparent 66%,#EBD3CB 66%,#EBD3CB 92%,transparent 92%) !important}
+@media(max-width:760px){
+ html body .chead,html body .hero-sum .chead,html body section .chead{padding:24px 20px !important}
+html body .chead h2,html body .hero-sum .chead h2,html body section .chead h2{font-size:28px !important}
+ html body .chead:not(#contact .chead) .chead-row{padding-right:0 !important}
+ html body .chead:not(#contact .chead) .ch-no{top:1px;right:0;transform:none;font-size:15px !important;font-weight:700 !important;letter-spacing:.04em !important;color:rgba(255,255,255,.72) !important;line-height:1.2 !important}
+ html body .chead:not(#contact .chead) .ch-en{padding-right:40px !important}
+}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>

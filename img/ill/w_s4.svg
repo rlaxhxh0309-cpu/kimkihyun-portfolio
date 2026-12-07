@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 140" width="300" height="140">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF4F0"/><stop offset="1" stop-color="#FDE3DB"/></linearGradient>
-<filter id="s" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#9A2410" flood-opacity=".16"/></filter></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FAF5F3"/><stop offset="1" stop-color="#F3E7E3"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#5E2219" flood-opacity=".16"/></filter></defs>
 <rect width="300" height="140" rx="14" fill="url(#g)"/><circle cx="270" cy="20" r="44" fill="#fff" opacity=".4"/><circle cx="24" cy="126" r="34" fill="#fff" opacity=".4"/>
 <g filter="url(#s)"><rect x="40" y="20" width="62" height="104" rx="8" fill="#FFFFFF"/></g>
 <rect x="36" y="16" width="70" height="30" rx="7" fill="none" stroke="#1F2937" stroke-width="2.4"/>
 <rect x="50" y="30" width="40" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="39" width="32" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="48" width="44" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="57" width="28" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="66" width="38" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="75" width="34" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="84" width="42" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="93" width="30" height="4" rx="2" fill="#ECE4E1"/><rect x="50" y="102" width="36" height="4" rx="2" fill="#ECE4E1"/>
-<rect x="50" y="110" width="42" height="9" rx="4.5" fill="#D9381E"/>
+<rect x="50" y="110" width="42" height="9" rx="4.5" fill="#8F3A2C"/>
 <path d="M118 30v76" stroke="#7A5C55" stroke-width="2" stroke-dasharray="3 4" stroke-linecap="round"/><path d="M112 100l6 8 6-8" stroke="#7A5C55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="133" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="10" font-weight="900" fill="#7A5C55" text-anchor="middle">버튼까지 26화면</text>
-<path d="M140 68h28" stroke="#D9381E" stroke-width="3" stroke-linecap="round"/><path d="M162 60l9 8-9 8" stroke="#D9381E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140 68h28" stroke="#8F3A2C" stroke-width="3" stroke-linecap="round"/><path d="M162 60l9 8-9 8" stroke="#8F3A2C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <g filter="url(#s)"><rect x="196" y="18" width="56" height="98" rx="10" fill="#1F2937"/></g><rect x="201" y="26" width="46" height="82" rx="6" fill="#FFFFFF"/>
-<rect x="206" y="34" width="30" height="6" rx="3" fill="#9A2410"/><rect x="206" y="45" width="34" height="4" rx="2" fill="#ECE4E1"/><rect x="206" y="53" width="26" height="4" rx="2" fill="#ECE4E1"/>
-<rect x="206" y="64" width="36" height="11" rx="5.5" fill="#D9381E"/><rect x="206" y="80" width="36" height="9" rx="4.5" fill="#FBD9D0"/>
+<rect x="206" y="34" width="30" height="6" rx="3" fill="#5E2219"/><rect x="206" y="45" width="34" height="4" rx="2" fill="#ECE4E1"/><rect x="206" y="53" width="26" height="4" rx="2" fill="#ECE4E1"/>
+<rect x="206" y="64" width="36" height="11" rx="5.5" fill="#8F3A2C"/><rect x="206" y="80" width="36" height="9" rx="4.5" fill="#EEDDD7"/>
 <rect x="206" y="94" width="36" height="5" rx="2.5" fill="#ECE4E1"/>
-<text x="224" y="133" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="10" font-weight="900" fill="#D9381E" text-anchor="middle">첫 화면에 버튼</text></svg>
+<text x="224" y="133" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="10" font-weight="900" fill="#8F3A2C" text-anchor="middle">첫 화면에 버튼</text></svg>
