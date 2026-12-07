@@ -536,7 +536,7 @@ section h2+.sub,.hero-sum .sum-sub{font-size:17px !important}
    L1 대제목 01 (색 사각 배지 + 44px) → L2 소제목 1.1 (번호 알약 + 24px) → L3 부제목 3.1.2 (흰 카드 + 19px) */
 .hero-sum{--ch:#E11D5C;--ch-soft:#FFE3EC;--ch-bg:#FFF5F8}
 #explore{--ch:#4338CA;--ch-soft:#E3E1FF;--ch-bg:#F4F3FF}
-#work{--ch:#334155;--ch-soft:#E2E8F0;--ch-bg:#F2F5F9}
+#work{--ch:#0369A1;--ch-soft:#DDF0FC;--ch-bg:#F1F8FD}
 #approach{--ch:#0F766E;--ch-soft:#CCF1EA;--ch-bg:#EFFAF7}
 #about{--ch:#C2410C;--ch-soft:#FFE4D1;--ch-bg:#FFF7EF}
 #contact{--ch:#FF5C8A;--ch-soft:rgba(255,92,138,.18)}
@@ -630,6 +630,17 @@ header.nav nav a.on i{color:var(--acc)}
 #approach .pr p{margin-left:52px}
 #work .sub+.pgroup{margin-top:0 !important}
 @media(max-width:760px){.sno{width:38px}#approach .pr h3 .sno{width:38px}#approach .pr p{margin-left:0}}
+/* ===== 섹션 통일 규칙 =====
+   1) 대제목(h2)은 섹션 라벨과 같은 섹션 색
+   2) 굵은 선(4px)은 섹션 경계 한 곳에만. 카드·구분선은 모두 1px, 섹션 색을 옅게 */
+section h2,.hero-sum h2,.hero-sum .sum-title{color:var(--ch) !important;background:none !important;-webkit-text-fill-color:currentColor !important}
+#contact h2{color:#FF8AAB !important}
+
+.hero-sum,#explore,#work,#approach,#about{--ch-line:color-mix(in srgb,var(--ch) 22%,transparent)}
+.hero-sum .feat,.hero-sum .stat,#explore .panel,#explore .tab:not([aria-selected=true]),#approach .pr,#about .acard,#about .cert,#about .path button:not([aria-selected=true]){border:1px solid var(--ch-line) !important}
+.pc,.pc.wide,.pgroup.cat-auto .pc{border:1px solid color-mix(in srgb,var(--c) 28%,transparent) !important}
+.pgh{border-bottom:1px solid color-mix(in srgb,var(--c) 45%,transparent) !important}
+section h2+.sub,.hero-sum .sum-sub,.hero-sum .sum-k,.hero-sum .toc-k,.sub-h2{border-color:var(--ch-line) !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
