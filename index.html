@@ -1093,6 +1093,7 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 @media(max-width:560px){.toc-l,.toc-l.toc-sub{grid-template-columns:repeat(2,1fr) !important;gap:10px !important}.toc-l a.tc{padding:14px 14px 16px !important}.toc-l a.tc .tc-t b{font-size:15px !important}.toc-l a.tc .tc-t small{font-size:12.5px}.tc-go{top:20px;right:14px}}
 .toc-l{grid-template-columns:repeat(3,1fr)}
 @media(max-width:1100px){.toc-l{grid-template-columns:repeat(2,1fr)}}
+.ab-sim{display:block;margin-top:4px;font-size:13px;color:var(--soft)}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1146,7 +1147,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="chead-sub">세 갈래로 나눴어요. 카드의 '자세히 보기'를 누르면 과정이 펼쳐져요.</p>
 </div></div><div class="wrap">
   <div class="pgroup cat-mkt">
-    <div class="pgh"><div><h3><span class="sno">3.1</span>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon">SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise">가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.1</span>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p></div></div>
     <div class="pgrid one">
     <article class="pc cat-mkt wide" id="p-hanadon" data-cat="mkt">
       <div class="cover shorts">
@@ -1177,9 +1178,8 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="bar"><div style="width:7%;background:var(--acc)">점주</div><div style="width:54%;background:var(--navy)">메뉴·매장 54%</div><div style="width:3%;background:#8A8F99"></div><div style="width:36%;background:#D1D4DB;color:#191A20">기타 36%</div></div>
             </div>
             <p class="barlab">점주 대상은 9% · 7%. 점주 쇼츠 평균 조회수 약 1,070회로 채널 평균(약 2,350회)의 절반 이하</p></div>
-          <div class="step"><h5>STRATEGY</h5><p><b>채널마다 목적 하나.</b> 유튜브 = 브랜드 이미지(메뉴·밈 쇼츠 + 점주 인터뷰 동영상), 인스타그램 = 예비 점주 모집 전용, 네이버 밴드 광고 = 부산 40~50대 도달. 26개 점포 규모에 맞춰 채널당 10일에 1편으로 운영 계획을 잡았어요.</p></div>
+          <div class="step"><h5>STRATEGY</h5><p><b>채널마다 목적 하나.</b> 유튜브 = 브랜드 이미지(메뉴·밈 쇼츠 + 점주 인터뷰 동영상), 인스타그램 = 예비 점주 모집 전용, 네이버 밴드 광고 = 부산 40~50대 도달. 26개 점포 규모에 맞춰 채널당 10일에 1편으로 운영 계획을 잡았어요.</p><div class="barlab cmp-note">근거 먼저 · 진심왕돈까스 등 꾸준한 SNS 운영 사례를 비교하고, 데이터·성공 사례가 없던 외주안은 스스로 제외했어요.</div></div>
           <div class="step"><h5>BUILD</h5><p>맥도날드 × 존박 '주문 랩'(1주일 408만 회) 밈 구조를 벤치마킹해 마스코트 하돈 캐릭터와 랩 주문 쇼츠 2편을 직접 만들었어요. AI 이미지(Firefly)·AI 음원(Suno)으로 촬영 없이 제작해 10일 1편 일정이 가능하다는 걸 보여줬어요.</p></div>
-          <div class="step"><h5>EVIDENCE</h5><p>대표를 설득하려면 근거가 먼저. 진심왕돈까스 등 꾸준한 SNS 운영 사례를 비교하고, 데이터·성공 사례가 없던 외주안은 스스로 제외했어요.</p></div>
           <div class="step"><h5>MEASURE</h5><p>3개월 뒤 가맹 문의 수와 유입 경로(문의 폼에 '어디서 보셨나요' 항목 추가), 브랜드 반응 지표로 판단하도록 설계했어요.</p></div>
         </div></details>
       </div>
@@ -1200,9 +1200,8 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
           <div><dt>핵심</dt><dd>공정위 공시 데이터로 메시지 근거를 분석하고, 방문 → 연락 → 상담 신청 퍼널을 60일 가정 데이터로 측정해 가장 크게 빠지는 구간을 찾고, 전략 6가지로 수정</dd></div>
         </dl>
         <div class="steps">
-          <div class="step"><h5>ROLE</h5><p>하나돈까스 본사에서 의뢰받은 실제 과제예요. 강사님의 도움을 받아 진행했고, 저는 퍼널 설계와 분석을 맡았어요.</p></div>
-          <div class="step"><h5>PROBLEM</h5><p>목표는 가맹 상담 신청이에요. 예비 점주는 여러 브랜드의 창업비·매출·폐점률을 비교한 뒤에야 연락해요. 근거 없는 숫자는 오히려 이탈을 만들어요.</p></div>
-          <div class="step"><h5>ANALYSIS</h5><p>공정위 가맹정보를 직접 비교해 메시지 근거를 만들었어요.</p>
+          <div class="step"><h5>PROBLEM</h5><p>목표는 가맹 상담 신청이에요. 예비 점주는 여러 브랜드의 창업비·매출·폐점률을 비교한 뒤에야 연락해요. 근거 없는 숫자는 오히려 이탈을 만들어요.</p><div class="barlab cmp-note">하나돈까스 본사 의뢰 과제 · 강사님 도움을 받아 진행했고, 저는 퍼널 설계와 분석을 맡았어요.</div></div>
+<div class="step"><h5>ANALYSIS</h5><p>공정위 가맹정보를 직접 비교해 메시지 근거를 만들었어요.</p>
             <div class="cmp">
               <div class="barlab">가맹점 연평균 매출</div>
               <div class="row"><span>하나돈까스</span><div class="track"><div class="fill on" style="width:100%"></div></div><b>4.40억</b></div>
@@ -1212,22 +1211,19 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="row"><span>업계 평균</span><div class="track"><div class="fill" style="width:100%"></div></div><b>15.2%</b></div>
             </div>
             <div class="barlab cmp-note">공정위 2026년 공시(2025년 매출) · 폐점률은 2017~2024년. 평균 매출은 수익이 아니라는 문구를 함께 표기했어요.</div></div>
-          <div class="step"><h5>FUNNEL</h5><p>섹션 순서를 퍼널 단계에 맞췄어요.</p>
-            <div class="flow2"><span>인지 · 2026 특전 10곳</span><i>→</i><span>비교 · 매출·폐점률·경쟁 브랜드 창업비</span><i>→</i><span>확신 · 손익 구조·제외 비용·공장 견학</span><i>→</i><span>행동 · 예산 계산기·상담 신청</span></div></div>
-          <div class="step"><h5>CONVERSION</h5><p>의도 수준이 다른 전환 지점을 나눴어요. 바로 전화(높은 의도), 상담 신청, 무료 비교 리포트(낮은 문턱), 견학 신청이에요. 예산 계산기에서 계산한 예산 구간은 상담 신청에 함께 전달되게 했어요.</p></div>
-          <div class="step"><h5>BEFORE → AFTER</h5><p>원래 페이지를 항목별로 나눠 보고, 새 페이지에서 바꾼 것을 정리했어요.</p>
+          <div class="step"><h5>FUNNEL · 새 랜딩 설계</h5><p>섹션 순서를 퍼널 단계에 맞추고, 의도 수준이 다른 전환 지점 4개(바로 전화 · 상담 신청 · 무료 비교 리포트 · 견학)를 나눴어요.</p>
+            <div class="flow2"><span>인지 · 2026 특전 10곳</span><i>→</i><span>비교 · 매출·폐점률·창업비</span><i>→</i><span>확신 · 손익 구조·공장 견학</span><i>→</i><span>행동 · 예산 계산기·상담 신청</span></div>
+            <p style="margin-top:14px">원래 페이지와 비교하면 이렇게 바뀌었어요.</p>
             <table class="ba-t">
               <tr><th></th><th>원래 페이지</th><th>새 페이지</th></tr>
               <tr><td>첫 화면 말</td><td>"27년 전통"</td><td>"2026년, 딱 10곳만" + 개점 지원 1,100만 원</td></tr>
-              <tr><td>공식 숫자</td><td>첫 화면에 없음</td><td>선착순 10곳 · 연매출 4.40억 · 폐점률 절반 이하 · 27년</td></tr>
-              <tr><td>비용</td><td>그림 한 장</td><td>글자 표 + 포함되지 않는 항목 표시</td></tr>
-              <tr><td>연락 방법</td><td>맨 끝 폼 하나</td><td>전화 · 상담 · 견학 · 비교 자료 · 챗봇</td></tr>
+              <tr><td>공식 숫자</td><td>첫 화면에 없음</td><td>연매출 4.40억 · 폐점률 절반 이하</td></tr>
               <tr><td>신청서</td><td>네 칸</td><td>세 칸 (이름 · 연락처 · 희망 지역)</td></tr>
               <tr><td>휴대폰 신청까지</td><td>26화면</td><td>1화면 (첫 화면에서 바로 신청)</td></tr>
             </table>
-            <div class="barlab cmp-note">자료 · 공정거래위원회 가맹정보 2017~2026년 공시 · hanadon.co.kr 캡처(2026.11.24) · 구조 측정 기준 · 가정 설계안</div>
-          </div>
-<div class="step"><h5>MEASURE · 가정 데이터 60일</h5><p>실제 페이지에 적용했다고 가정하고, 앰플리튜드로 방문부터 정보공개서 수령까지 5단계를 60일 동안 본 예상치예요. 단계마다 앞 단계에서 넘어온 비율을 봐서 가장 크게 빠지는 곳을 찾았어요.</p>
+            <div class="barlab cmp-note">자료 · 공정위 가맹정보 공시 · hanadon.co.kr 캡처(2026.11.24) · 가정 설계안</div>
+            <div class="barlab cmp-note">앞단에는 비교 중인 예비 창업자를 무료 창업교육으로 먼저 만나는 리드 퍼널(컨셉)도 설계했어요 · <a href="naeil-lab.html">교육 신청 페이지 보기 →</a></div></div>
+          <div class="step"><h5>MEASURE → 수정 · 가정 데이터 60일</h5><p>적용했다고 가정한 60일 데이터로 단계별 전환율을 보고, 가장 크게 빠지는 곳부터 고쳤어요.</p>
             <div class="cmp">
               <div class="row"><span>방문 → 연락 시작</span><div class="track"><div class="fill on" style="width:13.1%"></div></div><b>13.1%</b></div>
               <div class="row"><span>연락 → 상담 신청</span><div class="track"><div class="fill on" style="width:12.6%"></div></div><b>12.6%</b></div>
@@ -1235,34 +1231,22 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="row"><span>연결 → 정보공개서</span><div class="track"><div class="fill" style="width:19.8%"></div></div><b>19.8%</b></div>
             </div>
             <div class="barlab cmp-note">방문 9,317 → 연락 시작 1,222 → 상담 신청 154 → 상담 연결 86 → 정보공개서 수령 17 · 앰플리튜드 · 60일 가정 데이터 (2026.9.27~11.25) · 실제 성과가 아님</div>
-          </div>
-          <div class="step"><h5>전략 수정 · 6가지</h5><p>가장 크게 빠지는 곳부터 고쳤어요. 지금 상태는 2026.12.3 기준이에요.</p>
             <table class="ba-t ps-t">
-              <tr><th>수정</th><th>근거 (가정 데이터)</th><th>바꾸는 내용</th><th>지금 상태</th></tr>
-              <tr><td>신청서 간소화</td><td>연락 → 신청 12.6%</td><td>신청서 3칸, PC 전화 버튼은 전화 요청 창</td><td>시안 페이지 적용 완료</td></tr>
-              <tr><td>응대 속도</td><td>신청 → 연결 55.8%</td><td>1시간 안에 전화, 먼저 문자 후 3번까지 재시도</td><td>본사 결정 필요</td></tr>
-              <tr><td>돈 정보 앞으로</td><td>돈 질문이 자주 찾는 질문 1위, 첫 화면 연락 72%</td><td>첫 화면 아래에 창업비·로열티·회수 기간</td><td>본사 확인 대기</td></tr>
-              <tr><td>들어오는 길 조정</td><td>메타 광고 신청 0.9%, 추천 5.3%</td><td>추천·매장 QR 우선, 메타 예산 30% 이전</td><td>승인 필요</td></tr>
-              <tr><td>재방문 유도</td><td>7일 뒤 재방문 6.9%</td><td>자료 발송 → 다음 날 확인 전화 → 1주 뒤 견학 초대</td><td>본사 운영 필요</td></tr>
-              <tr><td>성과 기준 보강</td><td>신청만 세면 성사로 이어졌는지 모름</td><td>신청·성사·성사율을 길별로 매주 확인</td><td>실제 데이터 연결 필요</td></tr>
+              <tr><th>수정</th><th>근거</th><th>바꾸는 내용</th></tr>
+              <tr><td>신청서 간소화</td><td>연락 → 신청 12.6%</td><td>신청서 3칸 (시안 적용 완료)</td></tr>
+              <tr><td>응대 속도</td><td>신청 → 연결 55.8%</td><td>1시간 안에 전화, 3번까지 재시도</td></tr>
+              <tr><td>들어오는 길</td><td>메타 신청 0.9% · 추천 5.3%</td><td>추천·매장 QR 우선, 메타 예산 30% 이전</td></tr>
             </table>
-            <div class="barlab cmp-note">자료 · 앰플리튜드 분석 · 60일 가정 데이터 · 목표값은 제안값이며 실제 성과가 아님</div>
-          </div>
-          <div class="step"><h5>A/B TEST · 설계안 <span class="ab-tag">가상 검증 완료</span></h5><p>실제 페이지에 적용하면 가장 먼저 검증할 실험이에요. 첫 화면에 무엇을 먼저 보여 줄지 비교해요.</p>
+            <div class="barlab cmp-note">그 밖에 돈 정보 앞으로 · 재방문 유도 · 성과 기준 보강까지 6가지 · 목표값은 제안값이며 실제 성과가 아님</div></div>
+<div class="step"><h5>A/B TEST · 설계안 <span class="ab-tag">가상 검증 완료</span></h5><p>실제 페이지에 적용하면 가장 먼저 검증할 실험이에요. 첫 화면에 무엇을 먼저 보여 줄지 비교해요.</p>
             <div class="ab-vs"><div><b>A · 현재</b><span>2026 특전 · 선착순 10곳</span></div><div><b>B · 비교 실험</b><span>공시 숫자 먼저 · 매출 4.40억 · 폐점률 6.1%</span></div></div>
             <dl class="ab-dl">
               <div><dt>가설</dt><dd>예비 점주는 비교한 뒤에 연락하니까, 공시 근거를 첫 화면에 두면 상담 신청 전환율이 오를 것이다.</dd></div>
               <div><dt>지표</dt><dd>주 지표는 상담 신청 전환율(CVR)이에요. 보조로 스크롤률을 봐요. 광고비가 같다면 CVR이 오를수록 리드당 비용(CPL)이 내려가요.</dd></div>
-              <div><dt>표본</dt><dd>기준 전환율 12.6%(60일 가정 데이터)에서 15%로 오르는 차이를 잡으려면, 유의수준 5%·검정력 80% 기준으로 그룹당 약 3,200명, 총 약 6,500명이 필요해요.</dd></div>
-              <div><dt>기간</dt><dd>요일 차이를 없애기 위해 최소 2주, 표본이 다 찰 때까지 돌리고 중간에 결과를 보고 멈추지 않아요.</dd></div>
-              <div><dt>판단</dt><dd>B의 전환율이 유의하게 높으면 B를 적용해요. 차이가 없으면 A를 유지해요.</dd></div>
-              <div><dt>시뮬레이션</dt><dd><b>가상 데이터, 실제 방문 아님.</b> 그룹당 3,241명, 4,000번 반복. 차이가 없을 때 잘못 "차이 있음"으로 판단한 비율은 4.9%(목표 5%), B가 실제로 15%일 때 찾아낸 비율은 80.2%(목표 80%)였어요. 표본 크기와 판단 기준이 맞게 짜였는지 확인한 결과이고, B안의 실제 효과를 보여 주지는 않아요.</dd></div>
-              <div><dt>측정</dt><dd>GA4 이벤트에 실험 그룹(ab_variant) 값을 붙이고, 데이터를 보내기 전에 사용자 정의 측정기준으로 먼저 등록해요.</dd></div>
+              <div><dt>표본</dt><dd>기준 전환율 12.6%(60일 가정 데이터)에서 15%로 오르는 차이를 잡으려면, 유의수준 5%·검정력 80% 기준으로 그룹당 약 3,200명, 총 약 6,500명이 필요해요. 최소 2주, 표본이 다 찰 때까지 중간에 멈추지 않아요.</dd></div>
+              <div><dt>판단</dt><dd>B의 전환율이 유의하게 높으면 B를 적용하고, 차이가 없으면 A를 유지해요. <span class="ab-sim">가상 데이터로 4,000번 돌려 오판율 4.9%·검출력 80.2%를 확인했어요(설계 검증일 뿐, B의 실제 효과 아님).</span></dd></div>
+              <div><dt>측정</dt><dd>GA4 이벤트에 실험 그룹(ab_variant)을 붙이고, 측정기준은 데이터를 보내기 <b>전에</b> 등록해요. 먼저 보낸 뒤 등록했다가 대부분이 (not set)으로 잡힌 경험에서 배운 순서예요.</dd></div>
             </dl></div>
-                    <div class="step"><h5>EXTENSION · 앞단 리드 퍼널</h5><p>가맹 상담은 문턱이 높아서, 아직 비교 중인 예비 창업자를 무료 창업교육(내일창업 LAB)으로 먼저 만나는 앞단 퍼널을 컨셉으로 설계했어요. 연락처보다 참여 목적 4문항을 먼저 묻고, 희망자만 가맹 상담으로 이어요.</p>
-            <div class="flow2"><span>참여 목적 4문항</span><i>→</i><span>연락처·동의</span><i>→</i><span>전화 심사</span><i>→</i><span>선정·참석</span><i>→</i><span>희망자 가맹 상담</span></div>
-            <div class="barlab cmp-note">이벤트 5종 정의 · 이름·전화번호는 이벤트에 남기지 않음 · 강사·일정은 미확정인 컨셉안 · <a href="naeil-lab.html">교육 신청 페이지 보기 →</a></div></div>
-          <div class="step"><h5>LEARNING</h5><p>사용자 정의 측정기준(traffic_source, device_category)을 데이터를 보낸 뒤에 등록해서, 대부분이 (not set)으로 잡혔어요. 측정기준은 등록한 시점부터만 적용되고, 이미 들어온 데이터에는 소급되지 않는다는 걸 확인했어요. 다음에는 측정기준을 먼저 등록하고 데이터를 보낸 뒤, 채널별 상담 전환율을 비교할 계획이에요.</p></div>
         </div></details>
       </div>
     </article>
@@ -1270,7 +1254,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     </div>
   </div>
   <div class="pgroup cat-svc">
-    <div class="pgh"><div><h3><span class="sno">3.2</span>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p><ul class="pdone"><li><a href="#p-tattoo">타투 업소 플랫폼 · 고객 여정과 예약 전환 설계</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.2</span>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p></div></div>
     <div class="pgrid one">
     <article class="pc cat-svc" id="p-tattoo" data-cat="svc">
       <a class="cover" href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener"><img src="img/tattoo_map.jpg" alt="타투 패션 업체 찾기 화면: 부산 업체 카드와 지도, 정찰 가격 ₩40,000부터" style="object-fit:cover;object-position:center"></a>
@@ -1286,18 +1270,15 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>자격 보유 업소만 보여주는 신뢰로 문의를 늘리고, 정찰 가격과 예약표로 문의 → 예약 전환을 짧게 만들고, Amplitude로 이탈 구간 추적</dd></div>
-          <div><dt>범위</dt><dd>고객(검색 → 문의·채팅 → 예약 → 리뷰)과 업주(업체 등록 → 자격 승인 → 문의·예약 관리) 양쪽 흐름을 모두 만들었어요.</dd></div>
         </dl>
         <div class="steps">
-          <div class="step"><h5>INSIGHT</h5><p>합법화로 시장이 열리면 손님은 "내 스타일을 잘하는 곳"과 "믿을 수 있는 곳"을 찾게 돼요.</p></div>
-          <div class="step"><h5>POSITIONING</h5><p>국가 자격을 보유한 업소만 입점시켜 신뢰를 차별점으로 삼았어요.</p></div>
-          <div class="step"><h5>JOURNEY · 고객 여정</h5><p>손님이 찾고 → 비교하고 → 묻고 → 예약하고 → 후기를 남기는 흐름을 한 번에 이어지게 설계했어요. 업주 쪽 흐름은 공급을 채우는 장치예요.</p>
+          <div class="step"><h5>INSIGHT · 신뢰 포지셔닝</h5><p>합법화로 시장이 열리면 손님은 "내 스타일을 잘하는 곳"과 "믿을 수 있는 곳"을 찾게 돼요. 그래서 국가 자격을 보유한 업소만 입점시켜 신뢰를 차별점으로 삼고, 규칙으로 지켰어요. 자격 증빙을 관리자가 승인해야 업소가 노출되고, 리뷰는 이용을 마친 문의에서만 쓸 수 있어요.</p><div class="barlab cmp-note">양면 플랫폼은 공급이 먼저라, 2027년 자격 시험 전에 오픈카톡으로 업소를 미리 확보할 계획이에요.</div></div>
+<div class="step"><h5>JOURNEY · 고객 여정</h5><p>손님이 찾고 → 비교하고 → 묻고 → 예약하고 → 후기를 남기는 흐름을 한 번에 이어지게 설계했어요. 업주 쪽 흐름은 공급을 채우는 장치예요.</p>
             <div class="flow2"><span>고객 · 조건 검색</span><i>→</i><span>목록·지도</span><i>→</i><span>업체·타투이스트 상세</span><i>→</i><span>문의·실시간 채팅</span><i>→</i><span>예약 확정</span><i>→</i><span>리뷰</span></div>
             <div class="flow2"><span>업주 · 업체 등록</span><i>→</i><span>자격 증빙</span><i>→</i><span>관리자 승인</span><i>→</i><span>문의 관리</span><i>→</i><span>예약 일정·타투이스트 관리</span></div></div>
-          <div class="step"><h5>CONVERSION · 예약 전환</h5><p>가격을 몰라 망설이는 이탈을 줄이려고 정찰 가격을 먼저 보여주고, 예약표에서 빈 칸을 골라 문의하면 예약까지 이어지게 했어요.</p>
+<div class="step"><h5>CONVERSION · 예약 전환</h5><p>가격을 몰라 망설이는 이탈을 줄이려고 정찰 가격을 먼저 보여주고, 예약표에서 빈 칸을 골라 문의하면 예약까지 이어지게 했어요.</p>
             <div class="flow2"><span>타투이스트 고르기</span><i>→</i><span>예약표에서 빈 칸 고르기</span><i>→</i><span>이 시간으로 문의</span><i>→</i><span>입금 금액 요청</span><i>→</i><span>입금 확인 후 예약 완료</span></div>
             <div class="barlab cmp-note">결제와 예약금 에스크로는 이번 범위에서 빼고 다음 과제로 남겼어요.</div></div>
-          <div class="step"><h5>TRUST</h5><p>신뢰가 핵심이라 규칙부터 세웠어요. 업주가 자격 증빙을 올리면 관리자가 승인해야 업소가 노출되고, 리뷰는 이용을 마친 문의에서만 쓸 수 있어요. 데이터 권한은 화면이 아니라 DB(RLS)에서 확인해요.</p></div>
           <div class="step"><h5>MEASURE</h5><p>Amplitude로 스크롤 깊이 이벤트(25·50·75·100%)를 심어, 방문자가 페이지를 어디까지 보는지 잴 수 있는 구조를 만들었어요. 지금은 방문자가 6명뿐이라 결론을 내리지 않고, 표본이 쌓이면 이탈 구간을 판단할 계획이에요.</p>
             <div class="cmp">
               <div class="row"><span>25% 지점</span><div class="track"><div class="fill on" style="width:100%"></div></div><b>6명</b></div>
@@ -1305,19 +1286,16 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="row"><span>끝(100%)</span><div class="track"><div class="fill on" style="width:50%"></div></div><b>3명</b></div>
             </div>
             <div class="barlab cmp-note">Amplitude · Scroll Depth Reached 이벤트 · 홈 화면 · 최근 30일 · 표본 6명이라 참고용</div></div>
-          <div class="step"><h5>SUPPLY FIRST</h5><p>양면 플랫폼은 공급이 먼저. 오픈카톡으로 2027년 자격 시험 전에 업소를 미리 확보할 계획이에요.</p></div>
-          <div class="step"><h5>BUILD</h5><p>위 여정을 직접 검증하려고 기획·명세를 쓰고 Claude Code로 Next.js + Supabase 웹을 만들었어요. 로그인, 실시간 채팅, 지도, 예약표까지 구현했어요.</p>
+          <div class="step"><h5>BUILD · 검증과 다음 과제</h5><p>기획·명세를 쓰고 Claude Code로 Next.js + Supabase 웹을 만들었어요. 실제 업소를 받기 전이라 샘플 업체 10곳·타투이스트 20명으로 전체 흐름을 검증했고, 화면에 '샘플' 배지를 붙여 구분했어요. 다음은 예약금 에스크로 결제와 실제 업소 입점이에요.</p>
             <figure style="margin:14px 0 0"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면: 시술 부위·스타일·일정·지역 조건 검색, 예약 흐름과 실시간 견적 카드, 스타일 카테고리" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff">
               <figcaption class="barlab cmp-note">홈 화면 · 조건 검색과 스타일 카테고리 (샘플 데이터 포함)</figcaption></figure></div>
-          <div class="step"><h5>DATA</h5><p>실제 업소를 받기 전이라 샘플 업체 10곳, 타투이스트 20명, 포트폴리오 12건으로 전체 흐름을 검증했어요. 화면에는 '샘플'과 '데모 값' 배지를 붙여 실제 데이터와 구분했어요.</p></div>
-          <div class="step"><h5>NEXT</h5><p>다음 과제는 예약금 에스크로 결제와 실제 업소 입점이에요.</p></div>
         </div></details>
       </div>
     </article>
     </div>
   </div>
   <div class="pgroup cat-auto">
-    <div class="pgh"><div><h3><span class="sno">3.3</span>업무 자동화<span class="pgk">보조 역량</span></h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p><ul class="pdone"><li><a href="#p-chatbot">AI 상담 챗봇</a></li><li><a href="#p-trend">유튜브 트렌드 자동 리포트</a></li><li><a href="#p-voc">VoC 일일 분석 보고서</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.3</span>업무 자동화<span class="pgk">보조 역량</span></h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p></div></div>
     <div class="pgrid three">
     <article class="pc cat-auto" id="p-chatbot" data-cat="auto">
       <div class="cover"><img src="img/chatbot1.jpg" alt="쇼핑몰 AI 상담 챗봇 대표 화면" style="object-position:center top"></div>
