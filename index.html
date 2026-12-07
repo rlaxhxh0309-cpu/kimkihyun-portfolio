@@ -476,6 +476,21 @@ a.cover[title]::after{content:"작업물 화면 · " attr(title) " →";position
  .pc .pcb{order:1}
  .pc .cover{order:2;border-bottom:none;border-top:1px solid var(--line)}
 }
+/* 01 카드(PC): 위쪽은 설명(왼쪽)+이미지(오른쪽), '자세히 보기'는 카드 전체 폭에 2단으로 펼쳐요.
+   이미지는 왼쪽 설명 높이에 맞춰 비율이 어긋나지 않게 해요 */
+@media(min-width:960px){
+ #p-hanadon.wide,#p-franchise,#p-academy{display:grid;grid-template-columns:minmax(0,1fr) 42%;grid-template-rows:auto auto 1fr auto;align-items:start}
+ #p-hanadon.wide .pcb,#p-franchise .pcb,#p-academy .pcb{display:contents}
+ #p-hanadon.wide .phd,#p-franchise .phd,#p-academy .phd{grid-column:1;grid-row:1;margin:28px 32px 0}
+ #p-hanadon.wide .pcb>.pinfo,#p-franchise .pcb>.pinfo,#p-academy .pcb>.pinfo{grid-column:1;grid-row:2;margin:16px 32px 0}
+ #p-hanadon.wide .plinks2,#p-franchise .plinks2,#p-academy .plinks2{grid-column:1;grid-row:3;margin:14px 32px 24px}
+ #p-hanadon.wide .pcb>details,#p-franchise .pcb>details,#p-academy .pcb>details{grid-column:1/-1;grid-row:4;margin:0 32px;padding-bottom:32px}
+ #p-hanadon.wide .cover,#p-franchise .cover,#p-academy .cover{grid-column:2;grid-row:1/4;align-self:stretch;width:auto;min-height:0;contain:size;border-bottom:none;border-left:1px solid var(--line);aspect-ratio:auto}
+ #p-franchise .cover img,#p-academy .cover img{width:100%;height:100%;object-fit:cover;object-position:left top}
+ #p-hanadon.wide .cover.shorts{padding:20px;gap:16px;align-items:stretch}
+ #p-hanadon.wide .cover.shorts a{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;align-items:center;gap:6px}
+ #p-hanadon.wide .cover.shorts img{flex:1;min-height:0;height:auto;width:100%;object-fit:contain;border:none;background:none}
+}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
