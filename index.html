@@ -1068,8 +1068,20 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 #mywork,main>section[id]{scroll-margin-top:var(--navh,65px)}
 @media(max-width:640px){#mywork,main>section[id]{--navh:59px}}
 @media(max-width:1100px) and (min-width:641px){header.nav nav a{padding:8px 9px !important;font-size:14px !important}}
-.toc-l a::after{content:"→";margin-left:-2px;color:var(--ch);font-weight:800}
 .hero-sum .stat small{word-break:keep-all}
+/* 01 프로젝트 바로가기 카드 */
+.toc-l{display:grid !important;grid-template-columns:repeat(4,1fr);gap:12px !important}
+.toc-l.toc-sub{grid-template-columns:repeat(3,1fr)}
+.toc-l a.tc{display:flex !important;align-items:center;gap:12px !important;padding:14px 16px !important;border-radius:10px !important;background:#fff !important;border:1px solid var(--tint) !important;text-decoration:none;transition:border-color .15s,transform .15s}
+.toc-l a.tc:hover{border-color:var(--ch) !important;transform:translateY(-2px)}
+.toc-l a.tc .ico-tile{margin:0 !important;flex:none;width:38px;height:38px}
+.toc-l a.tc .ico-tile .ic{width:20px;height:20px}
+.tc-t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.toc-l a.tc .tc-t b{font-size:15px;font-weight:800;color:var(--ink) !important;line-height:1.35;word-break:keep-all}
+.tc-t small{font-size:12.5px;font-weight:500;color:var(--soft);line-height:1.4;word-break:keep-all}
+.tc-go{flex:none;color:var(--ch);font-weight:800}
+@media(max-width:1100px){.toc-l{grid-template-columns:repeat(2,1fr)}.toc-l.toc-sub{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.toc-l,.toc-l.toc-sub{grid-template-columns:1fr}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1108,7 +1120,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   </div>
   </div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon">하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise">가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy">교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo">타투 패션 플랫폼</a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot">AI 상담 챗봇</a><a class="cat-auto" href="#p-trend">유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc">VoC 일일 보고서</a></div></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 채널 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 랜딩 퍼널</b><small>퍼널 설계 · GA4 측정</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-academy" data-ic="target"><span class="tc-t"><b>교육 신청 리드 퍼널</b><small>리드 퍼널 컨셉 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>서비스 직접 기획 · 개발</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
 </div></div>
 
 <section id="explore"><div class="chead"><div class="wrap">
@@ -1554,6 +1566,7 @@ function pre(el,html){if(el&&!el.querySelector(':scope>.ic'))el.insertAdjacentHT
   var h=document.querySelector(x[0]+' .chead')||document.querySelector(x[0]+' .contact');if(h&&!h.querySelector('.ch-art'))h.insertAdjacentHTML('beforeend','<span class="ch-art" aria-hidden="true">'+ic(x[1])+'</span>')});
 /* 1.1 숫자 */
 ['search','video','scale','pointer'].forEach(function(n,i){var s=document.querySelectorAll('.hero-sum .stat')[i];if(s)s.insertBefore(tile(n),s.firstChild)});
+document.querySelectorAll('.toc-l a[data-ic]').forEach(function(a){a.insertBefore(tile(a.getAttribute('data-ic')),a.firstChild)});
 var f=document.querySelector('.feat-k');pre(f,ic('star'));
 /* 4.x 원칙 */
 ['chart','file','target','eye'].forEach(function(n,i){var s=document.querySelectorAll('#approach .pr')[i];if(s)s.insertBefore(tile(n,'big'),s.firstChild)});
