@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://kimkihyun-portfolio.vercel.app/">
 <meta property="og:image" content="https://kimkihyun-portfolio.vercel.app/img/hanadon_franchise.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
 :root{
   --bg:#FFFFFF; --alt:#F7F8F9; --ink:#191A20; --soft:#5F6470; --body:#2E323A; --line:#EFEFF1; --line-strong:#E4E6EA; --card:#FFFFFF;
@@ -1144,6 +1144,120 @@ html body .tool-t{table-layout:fixed;width:100%}html body .tool-t th:first-child
 html body #p-tattoo .pinfo,html body #p-hanadon.wide .pinfo,html body #p-franchise .pinfo{max-width:none !important}
 /* 섹션 배경 흰색 통일 */
 html body .hero-sum,html body main>section#explore,html body main>section#work,html body main>section#approach,html body main>section#about{background:#fff !important}
+
+/* ===== 리포트형 에디토리얼 ===== */
+:root{--ed-ink:#141414;--ed-soft:#5E5A55;--ed-rule:#E3DED6;--ed-paper:#FFFFFF;--ed-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--ed-sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+html body{font-family:var(--ed-sans) !important;color:var(--ed-ink);background:#fff !important;letter-spacing:-.01em}
+html body h1,html body h2,html body h3,html body h4,html body h5,html body b,html body strong{font-family:var(--ed-sans) !important}
+html body .ch-no,html body .ch-en,html body .sno,html body .eyebrow{font-family:var(--ed-mono) !important}
+
+/* 그림자·둥근 모서리 걷어내기 */
+html body .sblock,html body .pgroup,html body #explore .panel,html body #approach .principles,html body .pc,html body .hv,html body .feat,html body .tc,html body .stat,html body .pr,html body .step,html body .pc summary,html body .btn,html body #acard,html body .panel *{box-shadow:none !important}
+
+/* 파트 머리: 색 띠 → 굵은 선 + 큰 번호 */
+html body .chead{background:transparent !important;color:var(--ed-ink) !important;border-radius:0 !important;border-top:3px solid var(--ed-ink) !important;padding:22px 0 0 !important;box-shadow:none !important}
+html body .chead .ch-art{display:none !important}
+html body .chead .chead-row{display:flex !important;align-items:baseline !important;gap:14px !important;flex-wrap:wrap;padding-right:0 !important}
+html body .chead .ch-no{width:auto !important;height:auto !important;background:none !important;color:var(--ch) !important;font-size:15px !important;font-weight:600 !important;border-radius:0 !important;padding:0 !important;letter-spacing:.02em}
+html body .chead .ch-en{color:var(--ed-soft) !important;font-size:12px !important;letter-spacing:.14em !important;border:0 !important;padding:0 !important;margin:0 !important;opacity:1 !important}
+html body .chead .ch-en::before,html body .chead .ch-en::after{display:none !important}
+html body .chead h2{flex-basis:100%;color:var(--ed-ink) !important;font-size:44px !important;font-weight:700 !important;letter-spacing:-.035em !important;line-height:1.15 !important;margin:10px 0 0 !important;padding:0 !important;border:0 !important}
+html body .chead h2::after{content:"";display:block;width:56px;height:6px;margin-top:16px;background:var(--ch)}
+html body .chead p,html body .chead .ch-d{color:var(--ed-soft) !important;font-size:16px !important;margin:14px 0 0 !important;opacity:1 !important;padding:0 !important}
+html body .contact .chead,html body #contact .chead{border-top-color:#fff !important;color:#fff !important}
+html body #contact .chead h2{color:#fff !important}
+html body #contact .chead p{color:#C9C6C0 !important}
+
+/* 큰 상자: 카드 → 선으로 나눈 지면 */
+html body .sblock,html body .pgroup,html body #explore .panel,html body #approach .principles{border:0 !important;border-top:1px solid var(--ed-ink) !important;border-radius:0 !important;background:transparent !important;padding:28px 0 8px !important}
+html body .sno{background:none !important;padding:0 !important;margin:0 14px 0 0 !important;color:var(--ch) !important;font-size:14px !important;font-weight:600 !important;border-radius:0 !important}
+html body .pgroup .sno{background:none !important;color:var(--c) !important}
+html body .sum-k,html body .toc-k,html body .pgh h3,html body .sub-h{font-size:24px !important;font-weight:700 !important;letter-spacing:-.03em !important}
+html body .sum-d{color:var(--ed-soft) !important}
+
+/* 작은 카드 */
+html body .hero-sum .stat,html body .toc-l a.tc,html body .pc,html body #approach .pr,html body .pc .step{background:#fff !important;border:1px solid var(--ed-rule) !important;border-radius:4px !important}
+html body .hero-sum .stat .w-ill,html body .toc-l a.tc .w-ill{border-radius:2px !important}
+html body .hero-sum .stat b{font-weight:600 !important;letter-spacing:-.03em !important}
+html body .hero-sum .stat .st-src{border-radius:0 !important;background:none !important;padding:0 !important;color:var(--ch) !important;font-size:11px !important;letter-spacing:.06em;border-bottom:1px solid currentColor}
+html body .hero-sum .stat .st-src.sim{color:var(--ed-soft) !important}
+html body .toc-l a.tc:hover,html body .pc:hover{border-color:var(--ed-ink) !important;transform:none !important}
+html body .toc-l a.tc .tc-go{color:var(--ed-ink) !important}
+
+/* 태그·배지 */
+html body .ptag{background:var(--ed-ink) !important;color:#fff !important;border-radius:0 !important;font-size:11.5px !important;padding:4px 8px !important;letter-spacing:.02em}
+html body .ptag .ic{display:none !important}
+html body .badge{border-radius:0 !important;background:#fff !important;border:1px solid var(--ed-rule) !important;color:var(--ed-soft) !important;font-size:11.5px !important}
+html body .pcb>.pinfo .ptags span,html body .ptags span{border-radius:0 !important;background:#fff !important;border:1px solid var(--ed-rule) !important;box-shadow:none !important;font-weight:600 !important}
+
+/* 결과 줄: 칠한 상자 → 왼쪽 굵은 선 */
+html body .pcb>.pinfo>div.pres{background:transparent !important;border:0 !important;border-left:4px solid var(--c) !important;border-radius:0 !important;padding:6px 0 6px 18px !important}
+html body .pcb>.pinfo>div.pres dt{background:none !important;color:var(--c) !important;padding:0 !important}
+html body .pcb>.pinfo>div.pres dt .ic{display:none !important}
+
+/* 단계 머리: 아이콘 타일 없애고 번호식 라벨 */
+html body .step>h5>.ic{display:none !important}
+html body .pc .step>h5{font-size:12.5px !important;letter-spacing:.08em !important;font-weight:600 !important;padding-bottom:10px;border-bottom:1px solid var(--ed-rule);margin-bottom:12px !important}
+html body .pc .step{border-radius:2px !important}
+
+/* 자세히 보기 */
+html body .pc summary,html body .pc details:not([open])>summary,html body .pc details[open]>summary{background:#fff !important;color:var(--ed-ink) !important;border:0 !important;border-top:1px solid var(--ed-ink) !important;border-radius:0 !important}
+html body .pc summary .sm-i,html body .pc details[open]>summary .sm-i{background:var(--ed-ink) !important;border-radius:0 !important}
+html body .pc summary *{color:inherit}
+html body .pc summary small,html body .pc summary .sm-h{color:var(--ed-soft) !important}
+
+/* 첫 화면 */
+html body .hero .eyebrow{font-size:12px !important;letter-spacing:.16em !important;color:var(--ed-soft) !important}
+html body .hero .eyebrow::before{background:var(--ed-ink) !important}
+html body .hero h1{font-weight:700 !important;letter-spacing:-.045em !important}
+html body .hero h1 em{font-style:normal;color:var(--ed-ink) !important;background:linear-gradient(transparent 64%,#FFC9BD 64%,#FFC9BD 92%,transparent 92%) !important}
+html body .hv{border:1px solid var(--ed-ink) !important;border-radius:0 !important;background:#fff !important}
+html body .hv .hv-l b{font-weight:700 !important}
+html body .feat{border-radius:0 !important;border-left-width:0 !important}
+html body .feat-k{border-radius:0 !important}
+html body .btn{border-radius:2px !important}
+html body .btn.fill{background:var(--ed-ink) !important}
+
+/* 02 탭 */
+html body #tabs .tab{border-radius:0 !important}
+html body #tabs .tab[aria-selected=true]{background:var(--ed-ink) !important;color:#fff !important;border-color:var(--ed-ink) !important}
+
+/* 04 · 05 */
+html body #approach .pr-ill,html body #about .a-ill,html body #explore .rl-ill{border-radius:2px !important}
+html body #about .path button{border-radius:0 !important}
+html body #acard{border-radius:0 !important;border:1px solid var(--ed-rule) !important}
+
+/* 머리 위 메뉴 */
+html body header.nav{background:#fff !important;backdrop-filter:none !important;border-bottom:1px solid var(--ed-ink) !important}
+
+@media(max-width:760px){
+ html body .chead h2{font-size:30px !important}
+ html body .chead h2::after{width:40px;height:5px;margin-top:12px}
+ html body .sum-k,html body .toc-k,html body .pgh h3,html body .sub-h{font-size:20px !important}
+}
+html body .hero-sum .stats .stat{background:#fff !important;border:1px solid var(--ed-rule) !important;border-radius:4px !important}
+html body .hero-sum .chead,html body section .chead,html body .contact .chead{background:transparent !important;border-radius:0 !important;padding:22px 0 0 !important;border-top:3px solid var(--ed-ink) !important}
+html body .chead>.wrap{border:0 !important;padding:0 !important;background:none !important}
+html body .chead .ch-en::after,html body .chead .ch-en::before{display:none !important}
+html body .chead .ch-no{display:inline !important}
+html body .chead h2,html body section .chead h2,html body .hero-sum .chead h2,html body #approach .chead h2{color:var(--ed-ink) !important;-webkit-text-fill-color:var(--ed-ink) !important}
+html body #approach .chead-sub,html body #approach .chead .ch-en,html body .chead .chead-sub{color:var(--ed-soft) !important;-webkit-text-fill-color:var(--ed-soft) !important}
+html body #contact .chead h2,html body .contact .chead-row h2{color:#fff !important;-webkit-text-fill-color:#fff !important}
+html body .feat{border-radius:2px !important}
+/* 02 · 05 · 연락 마무리 */
+html body #explore .rl .chip{border-radius:0 !important;background:#fff !important;border:1px solid var(--ed-rule) !important}
+html body #explore .rr .checks li{background:transparent !important;border:0 !important;border-bottom:1px solid var(--ed-rule) !important;border-radius:0 !important}
+html body #explore .rl-ill{background:transparent !important}
+html body .pgk{border-radius:0 !important;background:none !important;border:1px solid currentColor !important}
+html body .pth-i{border-radius:0 !important;background:none !important;border:1px solid var(--ed-rule)}
+html body #about .path button[aria-selected=true] .pth-i{border-color:rgba(255,255,255,.4)}
+html body #about .acard,html body #about #acard{background:#fff !important;border:1px solid var(--ed-rule) !important;border-radius:0 !important}
+html body #about .a-ill{background:transparent !important}
+html body #about .cert{background:#fff !important;border:0 !important;border-bottom:1px solid var(--ed-rule) !important;border-radius:0 !important;padding-left:0 !important;padding-right:0 !important}
+html body #about .cert-k{border-radius:0 !important}
+html body #acard [class*="no"],html body #acard b:first-child{border-radius:0 !important}
+html body .contact .ch-no{background:none !important;color:#fff !important;width:auto !important;height:auto !important;border:0 !important}
+html body .contact .btn{border-radius:2px !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
