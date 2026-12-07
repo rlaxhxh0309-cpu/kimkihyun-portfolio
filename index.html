@@ -1082,6 +1082,15 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 .tc-go{flex:none;color:var(--ch);font-weight:800}
 @media(max-width:1100px){.toc-l{grid-template-columns:repeat(2,1fr)}.toc-l.toc-sub{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.toc-l,.toc-l.toc-sub{grid-template-columns:1fr}}
+/* 1.2·1.3 카드를 1.1 숫자 칸과 같은 모양으로 */
+.toc-l a.tc{position:relative;flex-direction:column !important;align-items:flex-start !important;gap:0 !important;padding:18px 20px 20px !important;border:0 !important;border-radius:8px !important;background:color-mix(in srgb,var(--ch) 7%,#fff) !important}
+.toc-l a.tc:hover{background:color-mix(in srgb,var(--ch) 12%,#fff) !important;transform:none}
+.toc-l a.tc .ico-tile{width:40px;height:40px;margin:0 0 14px !important}
+.toc-l a.tc .ico-tile .ic{width:22px;height:22px}
+.toc-l a.tc .tc-t b{font-size:17px !important}
+.toc-l a.tc .tc-t small{font-size:13.5px;color:var(--body)}
+.tc-go{position:absolute;top:24px;right:20px}
+@media(max-width:560px){.toc-l,.toc-l.toc-sub{grid-template-columns:repeat(2,1fr) !important;gap:10px !important}.toc-l a.tc{padding:14px 14px 16px !important}.toc-l a.tc .tc-t b{font-size:15px !important}.toc-l a.tc .tc-t small{font-size:12.5px}.tc-go{top:20px;right:14px}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1119,8 +1128,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <div class="stat"><b>26→1화면</b><small>휴대폰 상담 신청까지 거치는 화면 수</small></div>
   </div>
   </div>
-  </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 채널 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 랜딩 퍼널</b><small>퍼널 설계 · GA4 측정</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-academy" data-ic="target"><span class="tc-t"><b>교육 신청 리드 퍼널</b><small>리드 퍼널 컨셉 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>서비스 직접 기획 · 개발</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 랜딩 퍼널</b><small>퍼널 설계 · GA4 측정</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-academy" data-ic="target"><span class="tc-t"><b>교육 신청 리드 퍼널</b><small>리드 퍼널 컨셉 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>서비스 직접 기획 · 개발</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
 </div></div>
 
 <section id="explore"><div class="chead"><div class="wrap">
