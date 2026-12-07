@@ -1091,6 +1091,8 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 .toc-l a.tc .tc-t small{font-size:13.5px;color:var(--body)}
 .tc-go{position:absolute;top:24px;right:20px}
 @media(max-width:560px){.toc-l,.toc-l.toc-sub{grid-template-columns:repeat(2,1fr) !important;gap:10px !important}.toc-l a.tc{padding:14px 14px 16px !important}.toc-l a.tc .tc-t b{font-size:15px !important}.toc-l a.tc .tc-t small{font-size:12.5px}.tc-go{top:20px;right:14px}}
+.toc-l{grid-template-columns:repeat(3,1fr)}
+@media(max-width:1100px){.toc-l{grid-template-columns:repeat(2,1fr)}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1109,7 +1111,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
   <div class="hero-visual" aria-label="대표 작업물">
     <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span class="hv-l"><b>가맹 랜딩 퍼널</b><em>퍼널 설계 · GA4 측정</em></span></a>
-    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span class="hv-l"><b>타투 패션 플랫폼</b><em>직접 기획 · 개발</em></span></a>
+    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span class="hv-l"><b>타투 패션 플랫폼</b><em>고객 여정 · 예약 전환</em></span></a>
     <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b>하돈 쇼츠</b><em>SNS 분석 · 쇼츠 제작</em></span></a>
   </div>
 </div>
@@ -1128,7 +1130,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <div class="stat"><b>26→1화면</b><small>휴대폰 상담 신청까지 거치는 화면 수</small></div>
   </div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 랜딩 퍼널</b><small>퍼널 설계 · GA4 측정</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-academy" data-ic="target"><span class="tc-t"><b>교육 신청 리드 퍼널</b><small>리드 퍼널 컨셉 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>서비스 직접 기획 · 개발</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 랜딩 퍼널</b><small>퍼널 설계 · GA4 측정</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>고객 여정 · 예약 전환 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
 </div></div>
 
 <section id="explore"><div class="chead"><div class="wrap">
@@ -1144,7 +1146,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="chead-sub">세 갈래로 나눴어요. 카드의 '자세히 보기'를 누르면 과정이 펼쳐져요.</p>
 </div></div><div class="wrap">
   <div class="pgroup cat-mkt">
-    <div class="pgh"><div><h3><span class="sno">3.1</span>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon">SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise">가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li><li><a href="#p-academy">교육 신청 리드 퍼널 컨셉 설계</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.1</span>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon">SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise">가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li></ul></div></div>
     <div class="pgrid one">
     <article class="pc cat-mkt wide" id="p-hanadon" data-cat="mkt">
       <div class="cover shorts">
@@ -1257,42 +1259,18 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div><dt>시뮬레이션</dt><dd><b>가상 데이터, 실제 방문 아님.</b> 그룹당 3,241명, 4,000번 반복. 차이가 없을 때 잘못 "차이 있음"으로 판단한 비율은 4.9%(목표 5%), B가 실제로 15%일 때 찾아낸 비율은 80.2%(목표 80%)였어요. 표본 크기와 판단 기준이 맞게 짜였는지 확인한 결과이고, B안의 실제 효과를 보여 주지는 않아요.</dd></div>
               <div><dt>측정</dt><dd>GA4 이벤트에 실험 그룹(ab_variant) 값을 붙이고, 데이터를 보내기 전에 사용자 정의 측정기준으로 먼저 등록해요.</dd></div>
             </dl></div>
+                    <div class="step"><h5>EXTENSION · 앞단 리드 퍼널</h5><p>가맹 상담은 문턱이 높아서, 아직 비교 중인 예비 창업자를 무료 창업교육(내일창업 LAB)으로 먼저 만나는 앞단 퍼널을 컨셉으로 설계했어요. 연락처보다 참여 목적 4문항을 먼저 묻고, 희망자만 가맹 상담으로 이어요.</p>
+            <div class="flow2"><span>참여 목적 4문항</span><i>→</i><span>연락처·동의</span><i>→</i><span>전화 심사</span><i>→</i><span>선정·참석</span><i>→</i><span>희망자 가맹 상담</span></div>
+            <div class="barlab cmp-note">이벤트 5종 정의 · 이름·전화번호는 이벤트에 남기지 않음 · 강사·일정은 미확정인 컨셉안 · <a href="naeil-lab.html">교육 신청 페이지 보기 →</a></div></div>
           <div class="step"><h5>LEARNING</h5><p>사용자 정의 측정기준(traffic_source, device_category)을 데이터를 보낸 뒤에 등록해서, 대부분이 (not set)으로 잡혔어요. 측정기준은 등록한 시점부터만 적용되고, 이미 들어온 데이터에는 소급되지 않는다는 걸 확인했어요. 다음에는 측정기준을 먼저 등록하고 데이터를 보낸 뒤, 채널별 상담 전환율을 비교할 계획이에요.</p></div>
         </div></details>
       </div>
     </article>
-    <article class="pc cat-mkt" id="p-academy" data-cat="mkt">
-      <a class="cover" href="naeil-lab.html" title="내일창업 LAB 페이지 열기"><img src="img/hanadon_academy.jpg" alt="내일창업 LAB 첫 화면: 실전 프랜차이즈 창업교육, 2027년 제1기 교육 안내 (누르면 페이지로 이동)" style="object-position:left top"></a>
-      <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag">퍼널 설계·측정</span><span class="badge dev">하나돈까스 제안 · 컨셉</span></div>
-        <h3>내일창업 LAB — 교육 신청 리드 퍼널</h3></div>
-        <dl class="pinfo">
-          <div><dt>무엇을</dt><dd>아직 브랜드를 비교 중인 예비 창업자를 무료 창업교육으로 먼저 만나는 앞단 리드 퍼널을 컨셉으로 설계했어요.</dd></div>
-          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">신청 단계, 이벤트 5종, 개인정보 기준까지 정의한 컨셉안을 만들었어요.</dd></div>
-          <div><dt>키워드</dt><dd class="ptags"><span>리드 퍼널</span><span>이벤트 설계</span><span>Amplitude</span><span>신청 UX</span></dd></div>
-        </dl>
-        <div class="plinks2"><a href="naeil-lab.html">페이지 직접 보기 →</a></div>
-        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
-        <dl class="pinfo pinfo-more">
-          <div><dt>핵심</dt><dd>신청을 단계로 나누고 단계마다 이벤트를 정의해, 어디서 이탈하는지 측정할 수 있게 설계</dd></div>
-        </dl>
-        <div class="steps">
-          <div class="step"><h5>PROBLEM</h5><p>가맹 상담은 문턱이 높아요. 아직 비교 단계에 있는 예비 창업자를 먼저 만나고, 희망자만 가맹 상담으로 잇는 앞단 퍼널이 필요했어요. 가맹 계약 의무는 두지 않았어요.</p></div>
-          <div class="step"><h5>FLOW</h5><p>연락처보다 질문을 먼저 물어 문턱을 낮췄어요. 응답은 선정과 후속 상담의 세그먼트로 써요.</p>
-            <div class="flow2"><span>1단계 · 참여 목적 4문항</span><i>→</i><span>2단계 · 연락처·동의</span><i>→</i><span>전화 심사</span><i>→</i><span>선정·참석</span></div></div>
-          <div class="step"><h5>EVENTS</h5><p>Amplitude로 보낼 이벤트를 정의했어요.</p>
-            <div class="evs"><code>page_viewed</code><code>section_viewed</code><code>cta_clicked</code><code>phone_button_clicked</code><code>campaign_response</code></div>
-            <div class="barlab cmp-note">section_viewed는 섹션이 화면에 50% 이상 0.65초 보일 때 한 번만 기록해요. 신청 단계는 cta_clicked의 action(open_apply → intent_completed → application_preview_completed)으로 구분해요.</div></div>
-          <div class="step"><h5>MEASURE</h5><p>신청 열기 → 1단계 완료 → 신청 완료의 단계별 전환율을 보고, 단계·항목별 입력 오류(validation_error)로 이탈 원인을 찾도록 설계했어요. UTM은 허용된 값만 페이지 사이에 넘겨 유입 경로를 깨끗하게 남겨요.</p></div>
-          <div class="step"><h5>PRIVACY</h5><p>이름·전화번호·응답 내용은 이벤트에 남기지 않아요. 화면 안 미리보기로 이벤트를 검증하고 외부 전송은 0건이에요. 필수·선택 동의를 나눠 선택 정보는 거부해도 신청할 수 있어요.</p></div>
-          <div class="step"><h5>STATUS</h5><p>선정 기준은 100점 배점(교육 목적 적합성 40 · 창업계획 구체성 35 · 참석·과제 의지 25)으로 공개했어요. 강사·일정·참가비 재원은 미확정으로 표기한 컨셉이에요.</p></div>
-        </div></details>
-      </div>
-    </article>
+    
     </div>
   </div>
   <div class="pgroup cat-svc">
-    <div class="pgh"><div><h3><span class="sno">3.2</span>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p><ul class="pdone"><li><a href="#p-tattoo">스타일별 타투 업소 플랫폼 직접 기획 · 개발</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.2</span>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p><ul class="pdone"><li><a href="#p-tattoo">타투 업소 플랫폼 · 고객 여정과 예약 전환 설계</a></li></ul></div></div>
     <div class="pgrid one">
     <article class="pc cat-svc" id="p-tattoo" data-cat="svc">
       <a class="cover" href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener"><img src="img/tattoo_map.jpg" alt="타투 패션 업체 찾기 화면: 부산 업체 카드와 지도, 정찰 가격 ₩40,000부터" style="object-fit:cover;object-position:center"></a>
@@ -1300,31 +1278,26 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <div class="phd"><div class="pmeta"><span class="ptag">서비스 기획</span><span class="badge">직접 기획·개발</span><span class="badge dev">개발 중 · 샘플 데이터</span></div>
         <h3>타투 패션 — 스타일별 타투 업소 플랫폼</h3></div>
         <dl class="pinfo">
-          <div><dt>무엇을</dt><dd>스타일별로 업소를 찾고, 국가 자격 보유 업소만 보여주는 플랫폼을 직접 만들고 있어요.</dd></div>
-          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">고객·업주 양쪽 흐름이 동작하는 웹 서비스를 배포했어요. 지금은 샘플 데이터로 검증 중이에요.</dd></div>
-          <div><dt>키워드</dt><dd class="ptags"><span>서비스 기획</span><span>양면 시장</span><span>Next.js · Supabase</span><span>Amplitude</span></dd></div>
+          <div><dt>무엇을</dt><dd>손님이 "내 스타일을 잘하고 믿을 수 있는 곳"을 찾아 예약까지 가는 여정을 설계하고, 서비스로 직접 만들었어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">검색 → 문의 → 예약 → 리뷰로 이어지는 전환 흐름을 배포하고, 이탈 구간을 잴 수 있게 측정을 심었어요. 지금은 샘플 데이터로 검증 중이에요.</dd></div>
+          <div><dt>키워드</dt><dd class="ptags"><span>고객 여정</span><span>예약 전환</span><span>신뢰 설계</span><span>Amplitude</span></dd></div>
         </dl>
         <div class="plinks2"><a href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
         <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
-          <div><dt>핵심</dt><dd>자격 보유 업소만 보여주는 신뢰 차별화 + Amplitude로 이탈 구간 추적</dd></div>
+          <div><dt>핵심</dt><dd>자격 보유 업소만 보여주는 신뢰로 문의를 늘리고, 정찰 가격과 예약표로 문의 → 예약 전환을 짧게 만들고, Amplitude로 이탈 구간 추적</dd></div>
           <div><dt>범위</dt><dd>고객(검색 → 문의·채팅 → 예약 → 리뷰)과 업주(업체 등록 → 자격 승인 → 문의·예약 관리) 양쪽 흐름을 모두 만들었어요.</dd></div>
         </dl>
         <div class="steps">
           <div class="step"><h5>INSIGHT</h5><p>합법화로 시장이 열리면 손님은 "내 스타일을 잘하는 곳"과 "믿을 수 있는 곳"을 찾게 돼요.</p></div>
           <div class="step"><h5>POSITIONING</h5><p>국가 자격을 보유한 업소만 입점시켜 신뢰를 차별점으로 삼았어요.</p></div>
-          <div class="step"><h5>SUPPLY FIRST</h5><p>양면 플랫폼은 공급이 먼저. 오픈카톡으로 2027년 자격 시험 전에 업소를 미리 확보할 계획이에요.</p></div>
-          <div class="step"><h5>TRUST</h5><p>신뢰가 핵심이라 규칙부터 세웠어요. 업주가 자격 증빙을 올리면 관리자가 승인해야 업소가 노출되고, 리뷰는 이용을 마친 문의에서만 쓸 수 있어요. 데이터 권한은 화면이 아니라 DB(RLS)에서 확인해요.</p></div>
-          <div class="step"><h5>USER FLOW</h5><p>고객과 업주, 양쪽 흐름을 모두 설계하고 만들었어요.</p>
+          <div class="step"><h5>JOURNEY · 고객 여정</h5><p>손님이 찾고 → 비교하고 → 묻고 → 예약하고 → 후기를 남기는 흐름을 한 번에 이어지게 설계했어요. 업주 쪽 흐름은 공급을 채우는 장치예요.</p>
             <div class="flow2"><span>고객 · 조건 검색</span><i>→</i><span>목록·지도</span><i>→</i><span>업체·타투이스트 상세</span><i>→</i><span>문의·실시간 채팅</span><i>→</i><span>예약 확정</span><i>→</i><span>리뷰</span></div>
             <div class="flow2"><span>업주 · 업체 등록</span><i>→</i><span>자격 증빙</span><i>→</i><span>관리자 승인</span><i>→</i><span>문의 관리</span><i>→</i><span>예약 일정·타투이스트 관리</span></div></div>
-          <div class="step"><h5>BOOKING</h5><p>정찰 가격을 먼저 보여주고, 예약표에서 빈 칸을 골라 문의하면 예약까지 이어지게 했어요.</p>
+          <div class="step"><h5>CONVERSION · 예약 전환</h5><p>가격을 몰라 망설이는 이탈을 줄이려고 정찰 가격을 먼저 보여주고, 예약표에서 빈 칸을 골라 문의하면 예약까지 이어지게 했어요.</p>
             <div class="flow2"><span>타투이스트 고르기</span><i>→</i><span>예약표에서 빈 칸 고르기</span><i>→</i><span>이 시간으로 문의</span><i>→</i><span>입금 금액 요청</span><i>→</i><span>입금 확인 후 예약 완료</span></div>
             <div class="barlab cmp-note">결제와 예약금 에스크로는 이번 범위에서 빼고 다음 과제로 남겼어요.</div></div>
-          <div class="step"><h5>BUILD</h5><p>기획·명세서를 직접 쓰고 Claude Code로 Next.js + Supabase 웹을 만들고 있어요. 기능 하나를 명세 하나로 나눠 100개가 넘는 작업 명세를 썼고, 이메일·구글·카카오 로그인, 실시간 채팅, 카카오맵, 예약표까지 구현했어요. 단계마다 '확인 → 승인 → 구현 → 빌드 → 브라우저 확인' 순서로 검증해요.</p>
-            <figure style="margin:14px 0 0"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면: 시술 부위·스타일·일정·지역 조건 검색, 예약 흐름과 실시간 견적 카드, 스타일 카테고리" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff">
-              <figcaption class="barlab cmp-note">홈 화면 · 조건 검색과 스타일 카테고리 (샘플 데이터 포함)</figcaption></figure></div>
-          <div class="step"><h5>DATA</h5><p>실제 업소를 받기 전이라 샘플 업체 10곳, 타투이스트 20명, 포트폴리오 12건으로 전체 흐름을 검증했어요. 화면에는 '샘플'과 '데모 값' 배지를 붙여 실제 데이터와 구분했어요.</p></div>
+          <div class="step"><h5>TRUST</h5><p>신뢰가 핵심이라 규칙부터 세웠어요. 업주가 자격 증빙을 올리면 관리자가 승인해야 업소가 노출되고, 리뷰는 이용을 마친 문의에서만 쓸 수 있어요. 데이터 권한은 화면이 아니라 DB(RLS)에서 확인해요.</p></div>
           <div class="step"><h5>MEASURE</h5><p>Amplitude로 스크롤 깊이 이벤트(25·50·75·100%)를 심어, 방문자가 페이지를 어디까지 보는지 잴 수 있는 구조를 만들었어요. 지금은 방문자가 6명뿐이라 결론을 내리지 않고, 표본이 쌓이면 이탈 구간을 판단할 계획이에요.</p>
             <div class="cmp">
               <div class="row"><span>25% 지점</span><div class="track"><div class="fill on" style="width:100%"></div></div><b>6명</b></div>
@@ -1332,6 +1305,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="row"><span>끝(100%)</span><div class="track"><div class="fill on" style="width:50%"></div></div><b>3명</b></div>
             </div>
             <div class="barlab cmp-note">Amplitude · Scroll Depth Reached 이벤트 · 홈 화면 · 최근 30일 · 표본 6명이라 참고용</div></div>
+          <div class="step"><h5>SUPPLY FIRST</h5><p>양면 플랫폼은 공급이 먼저. 오픈카톡으로 2027년 자격 시험 전에 업소를 미리 확보할 계획이에요.</p></div>
+          <div class="step"><h5>BUILD</h5><p>위 여정을 직접 검증하려고 기획·명세를 쓰고 Claude Code로 Next.js + Supabase 웹을 만들었어요. 로그인, 실시간 채팅, 지도, 예약표까지 구현했어요.</p>
+            <figure style="margin:14px 0 0"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면: 시술 부위·스타일·일정·지역 조건 검색, 예약 흐름과 실시간 견적 카드, 스타일 카테고리" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff">
+              <figcaption class="barlab cmp-note">홈 화면 · 조건 검색과 스타일 카테고리 (샘플 데이터 포함)</figcaption></figure></div>
+          <div class="step"><h5>DATA</h5><p>실제 업소를 받기 전이라 샘플 업체 10곳, 타투이스트 20명, 포트폴리오 12건으로 전체 흐름을 검증했어요. 화면에는 '샘플'과 '데모 값' 배지를 붙여 실제 데이터와 구분했어요.</p></div>
           <div class="step"><h5>NEXT</h5><p>다음 과제는 예약금 에스크로 결제와 실제 업소 입점이에요.</p></div>
         </div></details>
       </div>
@@ -1579,7 +1557,7 @@ var f=document.querySelector('.feat-k');pre(f,ic('star'));
 /* 4.x 원칙 */
 ['chart','file','target','eye'].forEach(function(n,i){var s=document.querySelectorAll('#approach .pr')[i];if(s)s.insertBefore(tile(n,'big'),s.firstChild)});
 /* 진행 과정 단계 이름 */
-var M=[['USER FLOW','route'],['SUPPLY FIRST','store'],['BEFORE','swap'],['A/B','branch'],['전략 수정','refresh'],['운영 편의','sliders'],['상담원','headset'],['비용','coin'],['데이터 연결','link'],['STEP','msg'],['PROBLEM','alert'],['DATA','db'],['MEASURE','chart'],['INSIGHT','bulb'],['BUILD','wrench'],['USE','pointer'],['TRUST','shield'],['STRATEGY','compass'],['STATUS','flag'],['ROLE','user'],['PRIVACY','lock'],['POSITIONING','target'],['OUTPUT','send'],['NEXT','arrow'],['LEARNING','bulb'],['FUNNEL','funnel'],['FLOW','route'],['EVIDENCE','search'],['EVENTS','activity'],['CONVERSION','pointer'],['BOOKING','cal'],['ANALYSIS','search'],['ACTION','zap']];
+var M=[['USER FLOW','route'],['JOURNEY','route'],['EXTENSION','layers'],['SUPPLY FIRST','store'],['BEFORE','swap'],['A/B','branch'],['전략 수정','refresh'],['운영 편의','sliders'],['상담원','headset'],['비용','coin'],['데이터 연결','link'],['STEP','msg'],['PROBLEM','alert'],['DATA','db'],['MEASURE','chart'],['INSIGHT','bulb'],['BUILD','wrench'],['USE','pointer'],['TRUST','shield'],['STRATEGY','compass'],['STATUS','flag'],['ROLE','user'],['PRIVACY','lock'],['POSITIONING','target'],['OUTPUT','send'],['NEXT','arrow'],['LEARNING','bulb'],['FUNNEL','funnel'],['FLOW','route'],['EVIDENCE','search'],['EVENTS','activity'],['CONVERSION','pointer'],['BOOKING','cal'],['ANALYSIS','search'],['ACTION','zap']];
 document.querySelectorAll('.step>h5').forEach(function(h){var t=h.textContent.trim();for(var i=0;i<M.length;i++){if(t.indexOf(M[i][0])===0){pre(h,ic(M[i][1]));break}}});
 /* 항목 이름 */
 var D={'무엇을':'target','결과':'trophy','키워드':'tag','핵심':'star','범위':'layers','현황':'flag','가설':'bulb','지표':'gauge','표본':'users','기간':'cal','판단':'scale','시뮬레이션':'cpu','측정':'chart'};
