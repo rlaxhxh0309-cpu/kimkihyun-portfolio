@@ -483,6 +483,11 @@ a.cover[title]::after{content:"작업물 화면 · " attr(title) " →";position
 .rr .plinks{justify-content:center;flex-wrap:wrap;gap:10px;margin-top:4px;padding-top:16px;border-top:1px solid var(--line)}
 .rr .plinks a{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:var(--acc-soft);color:var(--acc);font-weight:800}
 .rr .plinks a:hover{background:var(--acc);color:#fff}
+/* 좁은 화면(모바일·태블릿): 설명 카드를 이미지 위로 올려 무엇을 했는지 먼저 보이게 */
+@media(max-width:959px){
+ .pc .pcb{order:1}
+ .pc .cover{order:2;border-bottom:none;border-top:1px solid var(--line)}
+}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
