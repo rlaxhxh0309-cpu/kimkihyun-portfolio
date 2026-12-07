@@ -1094,6 +1094,20 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 .toc-l{grid-template-columns:repeat(3,1fr)}
 @media(max-width:1100px){.toc-l{grid-template-columns:repeat(2,1fr)}}
 .ab-sim{display:block;margin-top:4px;font-size:13px;color:var(--soft)}
+/* 넓은 화면: 가운데 좁게 모이지 않게 폭 넓힘 */
+.wrap{max-width:1320px}
+@media(min-width:761px){.chead,section .chead,.hero-sum .chead{width:calc(min(1320px,100%) - 48px) !important}}
+/* 04 원칙 그림 */
+#approach .pr .ico-tile{display:none !important}
+.pr-ill{display:block;width:100%;height:auto;border-radius:10px;margin:0 0 18px}
+/* 05 성장 단계 그림 */
+#acard{display:grid !important;grid-template-columns:240px 1fr;gap:28px;align-items:center}
+#acard .a-ill{display:block;width:100%;height:auto;border-radius:10px}
+#acard .a-txt>h3{margin-top:0}
+@media(max-width:640px){#acard{grid-template-columns:1fr;gap:14px}#acard .a-ill{max-width:260px}}
+@media(min-width:961px){.hero-visual{min-height:0 !important;aspect-ratio:1/.86;width:100%;max-width:600px;justify-self:end}}
+#p-tattoo .cover{max-height:460px;overflow:hidden}
+#p-tattoo .cover img{width:100%;height:100%;object-fit:cover;object-position:center top}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1378,10 +1392,10 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="chead-sub">프로젝트를 하며 실제로 지킨 원칙이에요.</p>
 </div></div><div class="wrap">
   <div class="principles">
-    <div class="pr"><h3><span class="sno">4.1</span>숫자부터 센다</h3><p>"중구난방 같다"는 느낌 대신 게시물 63개를 직접 분류해 점주 대상이 9% · 7%라는 걸 확인했어요.</p></div>
-    <div class="pr"><h3><span class="sno">4.2</span>근거 없는 제안은 하지 않는다</h3><p>제안서의 모든 수치에 출처와 기준일을 달고, 데이터가 없던 외주안은 스스로 뺐어요.</p></div>
-    <div class="pr"><h3><span class="sno">4.3</span>채널마다 목적은 하나</h3><p>한 채널에 여러 타깃을 섞지 않고, 목표에서 거꾸로 채널 역할을 나눠요.</p></div>
-    <div class="pr"><h3><span class="sno">4.4</span>말보다 시안을 먼저 보여준다</h3><p>기획서로 끝내지 않고 AI 도구로 쇼츠와 서비스 화면을 직접 만들어 보여줘요.</p></div>
+    <div class="pr"><img class="pr-ill" src="img/ill/p41.svg" alt="인스타·유튜브 게시물을 직접 분류해 점주 대상 9%·7%를 찾아낸 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.1</span>숫자부터 센다</h3><p>"중구난방 같다"는 느낌 대신 게시물 63개를 직접 분류해 점주 대상이 9% · 7%라는 걸 확인했어요.</p></div>
+    <div class="pr"><img class="pr-ill" src="img/ill/p42.svg" alt="수치마다 공시 출처와 기준일을 달고, 근거 없는 안은 뺀 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.2</span>근거 없는 제안은 하지 않는다</h3><p>제안서의 모든 수치에 출처와 기준일을 달고, 데이터가 없던 외주안은 스스로 뺐어요.</p></div>
+    <div class="pr"><img class="pr-ill" src="img/ill/p43.svg" alt="유튜브는 브랜드 이미지, 인스타그램은 점주 모집, 밴드 광고는 40~50대 도달로 채널 목적을 하나씩 나눈 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.3</span>채널마다 목적은 하나</h3><p>한 채널에 여러 타깃을 섞지 않고, 목표에서 거꾸로 채널 역할을 나눠요.</p></div>
+    <div class="pr"><img class="pr-ill" src="img/ill/p44.svg" alt="쇼츠 시안과 랜딩 화면 시안을 직접 만든 그림" width="400" height="180" loading="lazy"><h3><span class="sno">4.4</span>말보다 시안을 먼저 보여준다</h3><p>기획서로 끝내지 않고 AI 도구로 쇼츠와 서비스 화면을 직접 만들어 보여줘요.</p></div>
   </div>
 </div></section>
 
@@ -1450,7 +1464,7 @@ const path=document.getElementById('path'), acard=document.getElementById('acard
 function showPath(i){
   [...path.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
   const p=PATH[i];
-  acard.innerHTML=`<h3><span class="tno">5.1.${i+1}</span>${p.h.replace(/^\d+\s*·\s*/,'')}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  acard.innerHTML=`<img class="a-ill" src="img/ill/a${i+1}.svg" alt="${p.s} 단계 그림" width="320" height="200"><div class="a-txt"><h3><span class="tno">5.1.${i+1}</span>${p.h.replace(/^\d+\s*·\s*/,'')}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
   document.getElementById('pnum').textContent=`0${i+1} / 04 단계`;
   document.getElementById('ppct').textContent=`${p.t} · ${p.s}`;
   document.getElementById('pbar').style.width=`${(i+1)*25}%`;

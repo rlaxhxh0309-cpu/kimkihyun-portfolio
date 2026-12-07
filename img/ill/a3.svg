@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200"><rect width="320" height="200" rx="14" fill="#F3EFFC"/><rect x="36" y="40" width="98" height="126" rx="8" fill="#FFFFFF" stroke="#CDBDF3"/><rect x="50" y="56" width="56" height="9" rx="3" fill="#43268F"/>
+<rect x="50" y="74" width="70" height="6" rx="3" fill="#E4DDF5"/><rect x="50" y="86" width="62" height="6" rx="3" fill="#E4DDF5"/><rect x="50" y="102" width="70" height="36" rx="5" fill="#CDBDF3"/>
+<text x="85" y="156" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="14" font-weight="800" fill="#43268F" text-anchor="middle">26p 제안서</text>
+<rect x="150" y="30" width="62" height="112" rx="11" fill="#2B2B2B"/><rect x="155" y="38" width="52" height="96" rx="6" fill="#F3DFB8"/><circle cx="181" cy="86" r="10" fill="#E0412F"/><path d="M178 80v12l9-6z" fill="#fff"/>
+<text x="181" y="160" font-family="Pretendard,Apple SD Gothic Neo,Noto Sans KR,sans-serif" font-size="14" font-weight="800" fill="#43268F" text-anchor="middle">쇼츠 2편</text>
+<path d="M232 92l40-24v64l-40-24z" fill="#6941C6"/><rect x="222" y="90" width="14" height="24" rx="3" fill="#43268F"/><path d="M282 86q10 14 0 28M292 78q18 22 0 44" stroke="#6941C6" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
