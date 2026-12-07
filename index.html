@@ -990,6 +990,69 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
  .pth-i{width:30px;height:30px;margin-bottom:8px}
 }
 .pc .step>h5{color:var(--c) !important}
+/* 키워드: 분류 색 옅은 칩으로 */
+.pinfo dd.ptags{display:flex !important;flex-wrap:wrap;gap:6px !important;align-items:center}
+.pcb>.pinfo .ptags span,.pinfo .ptags span{background:var(--cs) !important;border:1px solid color-mix(in srgb,var(--c) 22%,#fff) !important;color:var(--ct) !important;border-radius:6px !important;padding:4px 10px !important;font-size:13px !important;font-weight:700 !important;line-height:1.4;white-space:nowrap;margin:0 !important}
+/* 좁은 카드(3.3)는 항목 이름을 위에, 내용을 아래에 */
+.pc.cat-auto .pinfo>div{grid-template-columns:1fr !important;gap:6px !important}
+.pc.cat-auto .pinfo dt{justify-content:flex-start !important;text-align:left !important;justify-self:start !important}
+.pc.cat-auto .pres dt{width:fit-content !important;justify-self:start !important}
+.pc.cat-auto summary .sm-h{display:none !important}
+.pc .pinfo>div:not(.pres)>dt{padding-left:0 !important;margin-left:0 !important}
+.pc .pres dt{padding:4px 10px !important;gap:5px !important;white-space:nowrap}
+/* ===== 점검 수정 ===== */
+/* 카드 안 강조색은 모두 카드 분류 색 */
+.pc{--acc:var(--c);--acc-soft:var(--cs)}
+.ab-vs>div+div{border-color:var(--c) !important;background:var(--cs) !important}
+.ab-vs>div+div b{color:var(--ct) !important}
+/* 진행 과정: 옆 칸 높이에 끌려 늘어나지 않게 */
+.steps{align-items:start !important}
+.step{background:color-mix(in srgb,var(--c) 5%,#fff) !important}
+/* A/B 설계 항목 이름 칸 */
+.ab-dl>div{grid-template-columns:104px 1fr !important;align-items:start}
+.ab-dl dt{white-space:nowrap;padding-top:1px}
+/* 02 도구 칩 */
+#explore .rl .chip{background:color-mix(in srgb,var(--ch) 8%,#fff) !important;border:1px solid color-mix(in srgb,var(--ch) 20%,#fff) !important;color:var(--ink) !important;border-radius:6px !important}
+/* 첫 화면 작업물: 오른쪽 두 장의 폭과 오른쪽 끝을 맞춤 */
+.hv-b{right:0 !important;width:57% !important}
+.hv-a:hover,.hv-b:hover,.hv-c:hover,.hv-a:focus-visible,.hv-b:focus-visible,.hv-c:focus-visible{transform:translateY(-4px) !important}
+/* 프로젝트 카드 테두리 통일 */
+#work .pc{border:1px solid var(--tint) !important}
+/* 연락 */
+.contact .chead-row .ch-en::after,.contact .ch-en+*::before{background:rgba(255,255,255,.25) !important}
+.contact .btn+.btn{margin-left:10px !important}
+.contact .chead-row .ch-en{border-color:rgba(255,255,255,.25) !important}
+@media(min-width:821px){
+ #p-hanadon.wide .steps,#p-franchise .steps,#p-academy .steps,#p-tattoo .steps{display:block !important;column-count:2;column-gap:12px}
+ #p-hanadon.wide .steps>.step,#p-franchise .steps>.step,#p-academy .steps>.step,#p-tattoo .steps>.step{break-inside:avoid;display:inline-block;width:100%;margin:0 0 12px;box-sizing:border-box}
+}
+@media(max-width:560px){
+ .ps-t td:first-child{width:auto !important}
+ .ba-t:not(.ps-t),.ba-t:not(.ps-t) tbody{display:block;width:100%}
+ .ba-t:not(.ps-t) tr:first-child{display:none}
+ .ba-t:not(.ps-t) tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+ .ba-t:not(.ps-t) td{border:none;padding:0;width:auto !important}
+ .ba-t:not(.ps-t) td:first-child{grid-column:1/-1;font-size:14px}
+ .ba-t:not(.ps-t) td:nth-child(2)::before{content:"원래 · ";font-weight:700}
+ .ba-t:not(.ps-t) td:nth-child(3)::before{content:"새 · ";font-weight:700;color:var(--c)}
+ .ab-dl>div{grid-template-columns:1fr !important;gap:4px}
+ .contact .chead-row{padding-right:0 !important}
+ .contact .btn,.contact .btn+.btn{margin:5px !important}
+ #tabs{display:grid !important;grid-template-columns:1fr 1fr;gap:8px}
+ #tabs .tab{width:100%;justify-content:flex-start;padding:10px 12px !important;font-size:14px}
+ #tabs .tab{gap:6px !important}
+ #tabs .tab .ic{width:16px;height:16px}
+ .plinks,.plinks2{display:flex !important;flex-wrap:wrap;gap:8px}
+ .plinks a,.plinks2 a{margin:0 !important}
+ .bar div:first-child{font-size:0;padding:0}
+}
+@media(min-width:561px){.contact .btn+.btn{margin-left:10px !important}}
+@media(max-width:560px){
+ #tabs .tab{white-space:nowrap;font-size:13.5px !important;padding:10px !important}
+ #explore .plinks{display:grid !important;grid-template-columns:1fr;gap:8px}
+ #explore .plinks a{display:flex !important;justify-content:space-between;width:100%;box-sizing:border-box}
+}
+@media(max-width:560px){.pc .plinks2{gap:8px !important}.pc .plinks2 a{padding:8px 12px !important;font-size:13.5px !important}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
