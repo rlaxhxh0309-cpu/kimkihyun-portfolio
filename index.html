@@ -734,6 +734,54 @@ section h2+.sub,.hero-sum .sum-sub,.hero-sum .sum-k,.hero-sum .toc-k,.sub-h2{bor
 }
 #explore .rr .checks{padding-left:0 !important;margin-left:0 !important}
 #explore .rr .plinks{padding-left:0 !important;border-top:none !important;padding-top:8px !important}
+/* ===== '자세히 보기' = 카드 폭 전체 색 버튼 =====
+   닫힘: 분류 색으로 꽉 찬 버튼 + 오른쪽 원형 화살표 / 열림: 옅은 색 '접기' 버튼, 화살표 위로 */
+.pc details,.pc details:not([open]),.pgroup.cat-auto .pc details:not([open]){border-top:none !important;margin-bottom:0 !important;padding-top:0 !important}
+#p-hanadon.wide .pcb>details,#p-franchise .pcb>details,#p-academy .pcb>details{padding-bottom:32px !important}
+.pc summary,.pc details:not([open])>summary{display:flex !important;align-items:center;gap:14px;margin:8px 0 0;padding:18px 22px !important;border-radius:16px;background:var(--c);color:#fff !important;font-size:17px;font-weight:800;letter-spacing:-.01em;transition:background .15s,transform .15s,box-shadow .15s;box-shadow:0 10px 24px -12px color-mix(in srgb,var(--c) 70%,transparent)}
+.pc summary::after,.pc details[open] summary::after{content:none !important}
+.pc summary:hover{background:color-mix(in srgb,var(--c) 86%,#000);transform:translateY(-1px)}
+.pc summary:focus-visible{outline:3px solid color-mix(in srgb,var(--c) 45%,transparent);outline-offset:3px}
+.sm-h{font-size:14px;font-weight:600;opacity:.85}
+.sm-i{margin-left:auto;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.22);flex:none;position:relative;transition:transform .2s}
+.sm-i::before{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:translate(-50%,-70%) rotate(45deg)}
+.sm-c{display:none}
+.pc details[open]>summary{background:color-mix(in srgb,var(--c) 10%,#fff);color:var(--ct) !important;box-shadow:none;margin-bottom:20px}
+.pc details[open]>summary .sm-o,.pc details[open]>summary .sm-h{display:none}
+.pc details[open]>summary .sm-c{display:inline}
+.pc details[open]>summary .sm-i{background:var(--c);transform:rotate(180deg)}
+@media(max-width:760px){
+ .pc summary,.pc details:not([open])>summary{padding:15px 16px !important;font-size:16px;gap:10px}
+ .sm-h{font-size:12.5px}
+ .sm-i{width:30px;height:30px}
+}
+/* ===== 프로젝트 카드 본문: 한눈에 들어오게 =====
+   제목 크게 → '결과'는 색 면 박스로 강조 → 라벨은 색 알약 → 링크는 버튼 */
+.pc h3{font-size:24px !important;line-height:1.35 !important;letter-spacing:-.03em !important;color:var(--ink)}
+.pgroup.cat-auto .pc h3{font-size:20px !important}
+.phd{border-bottom:none !important;padding-bottom:4px !important}
+.pcb>.pinfo{gap:14px !important}
+.pcb>.pinfo>div{grid-template-columns:64px 1fr !important;gap:14px !important;align-items:start}
+.pcb>.pinfo dt{display:inline-flex;justify-content:center;align-items:center;height:26px;padding:0 !important;border-radius:8px;background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--ct) !important;font-size:12.5px !important;font-weight:800 !important;margin-top:1px}
+.pcb>.pinfo dd{font-size:15.5px !important;line-height:1.65 !important}
+.pcb>.pinfo>div.pres{background:color-mix(in srgb,var(--c) 11%,#fff);border-radius:16px;padding:16px 18px;margin:2px 0}
+.pcb>.pinfo>div.pres dt{background:var(--c);color:#fff !important}
+.pcb>.pinfo>div.pres dd{font-size:16.5px !important;font-weight:800 !important;color:var(--ink) !important;line-height:1.6 !important}
+.pcb>.pinfo .ptags span{background:#fff !important;color:var(--ink);font-size:13px !important;font-weight:700 !important;padding:5px 12px !important;box-shadow:0 1px 2px rgba(16,24,40,.06)}
+.plinks2{flex-wrap:wrap;gap:10px !important}
+.pc .plinks2 a{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;background:#fff;color:var(--ct) !important;font-size:14px !important;font-weight:800 !important;box-shadow:0 1px 2px rgba(16,24,40,.06),0 6px 16px -10px color-mix(in srgb,var(--c) 60%,transparent);transition:background .15s,color .15s}
+.pc .plinks2 a:hover{background:var(--c);color:#fff !important}
+.pgroup.cat-auto .pcb>.pinfo>div.pres dd{font-size:15px !important}
+@media(max-width:760px){
+ .pc h3{font-size:21px !important}
+ .pcb>.pinfo>div{grid-template-columns:56px 1fr !important;gap:10px !important}
+ .pcb>.pinfo>div.pres{padding:14px}
+ .pcb>.pinfo>div.pres dd{font-size:15.5px !important}
+}
+.sm-t{white-space:nowrap;flex:none}
+.sm-h{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+@media(max-width:420px){.sm-h{display:none}}
+@media(max-width:760px){.pcb>.pinfo>div{grid-template-columns:1fr !important;gap:8px !important}.pcb>.pinfo dt{justify-self:start;padding:0 10px !important}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -799,11 +847,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>하나돈까스 SNS 채널 리포지셔닝</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>섞여 있던 SNS를 채널별 목적 하나로 정리하고, 마스코트 '하돈' 바이럴 쇼츠까지 만들었어요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">점주 대상 게시물이 9%·7%뿐이라는 진단과 함께, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">점주 대상 게시물이 9%·7%뿐이라는 진단과 함께, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>채널 진단</span><span>콘텐츠 기획</span><span>쇼츠 제작</span></dd></div>
         </dl>
         <div class="plinks2"><a href="https://youtube.com/shorts/D57hUAm1k58" target="_blank" rel="noopener">쇼츠 보기 ↗</a><a href="https://youtube.com/shorts/_D3GprZ15BI" target="_blank" rel="noopener">부산 사투리 버전 ↗</a></div>
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>점주 대상 게시물 9%·7%를 직접 찾아내 채널별 역할 분리를 제안하고, 쇼츠 2편으로 실행 가능성을 보여줌</dd></div>
         </dl>
@@ -832,11 +880,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>하나돈까스 가맹 안내 랜딩 퍼널</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>하나돈까스 본사 의뢰를 받아 강사님과 협업했어요. 예비 점주가 '비교 → 확신 → 상담'으로 넘어가도록 가맹 안내 랜딩의 퍼널을 설계하고, 적용 전에 GA4 측정 구조부터 만들었어요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">60일 가정 데이터로 방문 → 상담 신청 구간을 측정해, 가장 크게 빠지는 곳이 신청서 앞이라는 걸 찾았어요. 신청서를 세 칸으로 줄이는 수정을 시안에 적용했어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">60일 가정 데이터로 방문 → 상담 신청 구간을 측정해, 가장 크게 빠지는 곳이 신청서 앞이라는 걸 찾았어요. 신청서를 세 칸으로 줄이는 수정을 시안에 적용했어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>퍼널 설계</span><span>공시 데이터 분석</span><span>Amplitude</span><span>전략 수정</span></dd></div>
         </dl>
         <div class="plinks2"><a href="hanadon-landing.html">랜딩페이지 전체 보기 →</a></div>
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>공정위 공시 데이터로 메시지 근거를 분석하고, 방문 → 연락 → 상담 신청 퍼널을 60일 가정 데이터로 측정해 가장 크게 빠지는 구간을 찾고, 전략 6가지로 수정</dd></div>
         </dl>
@@ -911,11 +959,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>내일창업 LAB — 교육 신청 리드 퍼널</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>아직 브랜드를 비교 중인 예비 창업자를 무료 창업교육으로 먼저 만나는 앞단 리드 퍼널을 컨셉으로 설계했어요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">신청 단계, 이벤트 5종, 개인정보 기준까지 정의한 컨셉안을 만들었어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">신청 단계, 이벤트 5종, 개인정보 기준까지 정의한 컨셉안을 만들었어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>리드 퍼널</span><span>이벤트 설계</span><span>Amplitude</span><span>신청 UX</span></dd></div>
         </dl>
         <div class="plinks2"><a href="naeil-lab.html">페이지 직접 보기 →</a></div>
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>신청을 단계로 나누고 단계마다 이벤트를 정의해, 어디서 이탈하는지 측정할 수 있게 설계</dd></div>
         </dl>
@@ -944,11 +992,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>타투 패션 — 스타일별 타투 업소 플랫폼</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>스타일별로 업소를 찾고, 국가 자격 보유 업소만 보여주는 플랫폼을 직접 만들고 있어요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">고객·업주 양쪽 흐름이 동작하는 웹 서비스를 배포했어요. 지금은 샘플 데이터로 검증 중이에요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">고객·업주 양쪽 흐름이 동작하는 웹 서비스를 배포했어요. 지금은 샘플 데이터로 검증 중이에요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>서비스 기획</span><span>양면 시장</span><span>Next.js · Supabase</span><span>Amplitude</span></dd></div>
         </dl>
         <div class="plinks2"><a href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>자격 보유 업소만 보여주는 신뢰 차별화 + Amplitude로 이탈 구간 추적</dd></div>
           <div><dt>범위</dt><dd>고객(검색 → 문의·채팅 → 예약 → 리뷰)과 업주(업체 등록 → 자격 승인 → 문의·예약 관리) 양쪽 흐름을 모두 만들었어요.</dd></div>
@@ -991,11 +1039,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>쇼핑몰 AI 상담 챗봇</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>구글 시트 FAQ로 즉시 답하고, 처음 보는 질문은 AI가 답하는 상담 챗봇이에요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">FAQ 즉시 답변, AI 답변, 상담원 연결까지 동작하는 챗봇을 완성했어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">FAQ 즉시 답변, AI 답변, 상담원 연결까지 동작하는 챗봇을 완성했어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>Apps Script</span><span>Claude API</span><span>고객 응대</span></dd></div>
         </dl>
         
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>자주 묻는 질문은 즉시, 처음 보는 질문은 AI가 답하고 위험한 문의는 상담원으로 자동 연결</dd></div>
         </dl>
@@ -1016,11 +1064,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>유튜브 트렌드 자동 리포트</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>인기 급상승 차트를 시간당 조회수로 다시 정렬해 매일 트렌드 리포트를 받아요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">인기 급상승 TOP 100을 매일 정리해 PDF·PPTX·슬라이드 리포트를 메일로 받도록 자동화했어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">인기 급상승 TOP 100을 매일 정리해 PDF·PPTX·슬라이드 리포트를 메일로 받도록 자동화했어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>Google Sheets</span><span>Apps Script</span><span>트렌드 분석</span></dd></div>
         </dl>
         
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>핵심</dt><dd>누적이 아닌 시간당 조회수로 지금 뜨는 콘텐츠를 잡아 기획에 바로 활용</dd></div>
         </dl>
@@ -1039,11 +1087,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <h3>VoC 일일 분석 보고서</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>고객 의견을 AI로 분류하고 반복 불만과 개선 액션을 매일 보고서로 받아요.</dd></div>
-          <div><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">샘플 데이터로 분류 → 원인 묶기 → 보고서 메일 발송까지 전체 흐름을 검증했어요.</dd></div>
+          <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">샘플 데이터로 분류 → 원인 묶기 → 보고서 메일 발송까지 전체 흐름을 검증했어요.</dd></div>
           <div><dt>키워드</dt><dd class="ptags"><span>AI 분류</span><span>Apps Script</span><span>VoC</span></dd></div>
         </dl>
         
-        <details><summary>자세히 보기</summary>
+        <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
         <dl class="pinfo pinfo-more">
           <div><dt>현황</dt><dd>샘플 데이터로 전체 흐름을 검증했어요. 실제 고객 데이터 연결은 아직 진행하지 않았어요.</dd></div>
           <div><dt>핵심</dt><dd>불만을 건수가 아닌 반복 원인으로 묶어 우선순위 개선 액션으로 연결</dd></div>
