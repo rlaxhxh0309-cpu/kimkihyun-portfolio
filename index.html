@@ -723,6 +723,17 @@ section h2+.sub,.hero-sum .sum-sub,.hero-sum .sum-k,.hero-sum .toc-k,.sub-h2{bor
 @media(max-width:760px){
  .sblock,.pgroup,#explore .panel,#approach .principles{padding:28px 20px !important;border-radius:22px !important}
 }
+/* ===== 대제목 띠를 아래 흰 판과 같은 폭의 색 카드로 =====
+   화면 전체를 덮던 띠를 본문 열(1032px)에 맞춰, 머리와 내용이 같은 기둥 안에 서도록 */
+.hero-sum,#explore,#work,#approach,#about{padding-top:72px !important}
+.chead{width:calc(min(1080px,100%) - 48px);margin:0 auto 32px !important;border-radius:28px;padding:40px 48px 36px !important;box-shadow:0 18px 44px -14px color-mix(in srgb,var(--ch) 45%,transparent)}
+.chead>.wrap{padding:0 !important;max-width:none}
+@media(max-width:760px){
+ .hero-sum,#explore,#work,#approach,#about{padding-top:40px !important}
+ .chead{border-radius:22px;padding:28px 20px 24px !important;margin-bottom:24px !important}
+}
+#explore .rr .checks{padding-left:0 !important;margin-left:0 !important}
+#explore .rr .plinks{padding-left:0 !important;border-top:none !important;padding-top:8px !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
