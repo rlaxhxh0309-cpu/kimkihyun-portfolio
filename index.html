@@ -420,6 +420,65 @@ section:nth-of-type(even) .cert{background:#fff}
 .sum-d{margin:0 0 14px 14px;font-size:14px;color:var(--soft)}
 .lead .name{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:900;color:var(--ink);letter-spacing:-.01em}
 @media(max-width:760px){.hero-sum .sum-k,.hero-sum .toc-k{font-size:19px;margin-top:36px}}
+/* 프로젝트 위계: 대제목(섹션 h2) → 소제목(01·02·03 묶음) → 부제목(카드 제목) 크기 차이를 분명하게 */
+.pgroup{margin-top:88px}
+.pgroup:first-of-type{margin-top:16px}
+.pgh{gap:20px;padding-bottom:20px;margin-bottom:28px;border-bottom-width:3px}
+.pgn{font-size:56px}
+.pgh h3{font-size:32px;line-height:1.25;letter-spacing:-.03em}
+.pgh p{font-size:16px;margin-top:6px}
+.pc h3{font-size:20px !important;font-weight:800}
+.pgrid.three .pc h3{font-size:19px !important}
+.pgroup.cat-auto{margin-top:88px}
+.pgroup.cat-auto .pgn{font-size:44px}
+.pgroup.cat-auto .pgh h3{font-size:26px}
+.pgroup.cat-auto .pc h3{font-size:17px !important}
+@media(max-width:760px){
+ .pgroup,.pgroup.cat-auto{margin-top:64px}
+ .pgn{font-size:42px}
+ .pgh{gap:14px}
+ .pgh h3{font-size:25px}
+ .pgroup.cat-auto .pgn{font-size:36px}
+ .pgroup.cat-auto .pgh h3{font-size:22px}
+ .pc h3{font-size:19px !important}
+}
+/* 그룹 제목 아래 '한 일' 목록: 이미지보다 먼저 무엇을 했는지 보여 줘요 */
+.pdone{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pdone a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line-strong);font-size:14px;font-weight:700;color:var(--ink);text-decoration:none}
+.pdone a b{color:var(--ct,var(--acc));font-size:13px}
+.pdone a b{white-space:nowrap;flex:none}
+@media(max-width:760px){.pdone a{font-size:13px;padding:7px 12px}}
+.pdone a:hover{border-color:var(--c,var(--acc))}
+.pgh{align-items:flex-start}
+.pgh .pgn{margin-top:2px}
+/* 01 카드: 넓은 화면에서는 글(왼쪽) + 이미지(오른쪽)로 나란히, 제목과 한 일이 바로 보이게 */
+@media(min-width:960px){
+ #p-hanadon.wide,#p-franchise,#p-academy{flex-direction:row;align-items:flex-start}
+ #p-hanadon.wide .pcb,#p-franchise .pcb,#p-academy .pcb{order:1;flex:1;min-width:0}
+ #p-hanadon.wide .cover,#p-franchise .cover,#p-academy .cover{order:2;width:42%;flex:none;align-self:flex-start;border-bottom:none;border-left:1px solid var(--line)}
+ #p-franchise .cover,#p-academy .cover{aspect-ratio:auto;margin:24px 24px 24px 0;width:calc(42% - 24px);border:1px solid var(--line);border-radius:12px}
+ #p-franchise .cover img,#p-academy .cover img{height:auto;object-fit:contain}
+ #p-hanadon.wide .cover.shorts{padding:24px;gap:16px}
+ #p-hanadon.wide .cover.shorts a{flex:1;min-width:0}
+ #p-hanadon.wide .cover.shorts img{width:100%;height:auto}
+ #p-hanadon.wide .steps,#p-franchise .steps,#p-academy .steps{grid-template-columns:1fr}
+}
+/* 색감: 분홍 한 가지에서 분홍→코랄 그라데이션과 따뜻한 바탕으로 깊이를 더해요 */
+:root{--grad:linear-gradient(100deg,#FD2E69 0%,#FF5E5B 55%,#FF8A4C 100%);--warm:#FFF6F8}
+h1 em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn.fill,.contact .btn{background:var(--grad);border-color:transparent}
+.btn.fill:hover{filter:brightness(1.05)}
+.hero-sum{background:linear-gradient(180deg,var(--warm) 0%,var(--alt) 100%)}
+.pgn{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cat-svc .pgn,.cat-auto .pgn{background:none;color:var(--c)}
+.pc{box-shadow:0 1px 2px rgba(25,26,32,.04),0 12px 28px -18px rgba(25,26,32,.18)}
+.label,.eyebrow{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+.hero-sum .sum-k::before,.hero-sum .toc-k::before{background:var(--grad)}
+.brand-mark{background:var(--grad)}
+.totop{background:var(--grad)}
+/* 커버가 '작업물 캡처'로 읽히도록 이미지 위에 표시를 얹어요 */
+a.cover[title]{position:relative}
+a.cover[title]::after{content:"작업물 화면 · " attr(title) " →";position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(25,26,32,.82);color:#fff;font-size:12px;font-weight:700;letter-spacing:-.01em;pointer-events:none}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -471,7 +530,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <h2>직접 진단하고, 직접 만든 프로젝트</h2>
   <p class="sub">세 갈래로 나눴어요. 카드의 '자세히 보기'를 누르면 과정이 펼쳐져요.</p>
   <div class="pgroup cat-mkt">
-    <div class="pgh"><span class="pgn">01</span><div><h3>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p></div></div>
+    <div class="pgh"><span class="pgn">01</span><div><h3>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon"><b>01-1</b>SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li><li><a href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널 컨셉 설계</a></li></ul></div></div>
     <div class="pgrid one">
     <article class="pc cat-mkt wide" id="p-hanadon" data-cat="mkt">
       <div class="cover shorts">
@@ -619,7 +678,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     </div>
   </div>
   <div class="pgroup cat-svc">
-    <div class="pgh"><span class="pgn">02</span><div><h3>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p></div></div>
+    <div class="pgh"><span class="pgn">02</span><div><h3>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p><ul class="pdone"><li><a href="#p-tattoo"><b>02</b>스타일별 타투 업소 플랫폼 직접 기획 · 개발</a></li></ul></div></div>
     <div class="pgrid one">
     <article class="pc cat-svc" id="p-tattoo" data-cat="svc">
       <a class="cover" href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener"><img src="img/tattoo_map.jpg" alt="타투 패션 업체 찾기 화면: 부산 업체 카드와 지도, 정찰 가격 ₩40,000부터" style="object-fit:cover;object-position:center"></a>
@@ -666,7 +725,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     </div>
   </div>
   <div class="pgroup cat-auto">
-    <div class="pgh"><span class="pgn">03</span><div><span class="pgk">보조 역량</span><h3>업무 자동화</h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p></div></div>
+    <div class="pgh"><span class="pgn">03</span><div><span class="pgk">보조 역량</span><h3>업무 자동화</h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p><ul class="pdone"><li><a href="#p-chatbot"><b>03</b>AI 상담 챗봇</a></li><li><a href="#p-trend"><b>04</b>유튜브 트렌드 자동 리포트</a></li><li><a href="#p-voc"><b>05</b>VoC 일일 분석 보고서</a></li></ul></div></div>
     <div class="pgrid three">
     <article class="pc cat-auto" id="p-chatbot" data-cat="auto">
       <div class="cover"><img src="img/chatbot1.jpg" alt="쇼핑몰 AI 상담 챗봇 대표 화면" style="object-position:center top"></div>
