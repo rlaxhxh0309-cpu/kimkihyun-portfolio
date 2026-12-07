@@ -410,6 +410,16 @@ section:nth-of-type(even) .cert{background:#fff}
  .ps-t td:nth-child(3){grid-column:1/-1;font-size:13px}
  .ps-t td:nth-child(4){grid-column:1/-1;font-size:12.5px;font-weight:700;color:var(--acc)}
 }
+/* 첫 화면 요약: 대제목(MY WORK) → 소제목(분홍 막대) → 부제목(회색 설명) 순서로 위계를 나눠요 */
+.sum-title{margin:0 0 8px}
+.sum-sub{margin:0 0 28px}
+.hero-sum .sum-k,.hero-sum .toc-k{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.35;margin:44px 0 4px}
+.hero-sum .sum-k::before,.hero-sum .toc-k::before{content:"";flex:none;width:4px;height:20px;border-radius:2px;background:var(--acc)}
+.hero-sum .toc{margin-top:0}
+.hero-sum .toc-k2{margin-top:32px}
+.sum-d{margin:0 0 14px 14px;font-size:14px;color:var(--soft)}
+.lead .name{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:900;color:var(--ink);letter-spacing:-.01em}
+@media(max-width:760px){.hero-sum .sum-k,.hero-sum .toc-k{font-size:19px;margin-top:36px}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -424,7 +434,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 <div class="wrap hero">
   <div class="eyebrow">GROWTH MARKETER</div>
   <h1>숫자로 문제를 찾고,<br><em>콘텐츠로 키웁니다.</em></h1>
-  <p class="lead">채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 김기현입니다.</p>
+  <p class="lead">채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 <strong class="name">김기현</strong>입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
   <div class="hero-visual" aria-label="대표 작업물">
     <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span class="hv-l"><b><i>01-2</i>가맹 랜딩 퍼널</b><em>퍼널 설계 · GA4 측정</em></span></a>
@@ -434,15 +444,18 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 </div>
 
 <div class="hero-sum"><div class="wrap">
+  <div class="label">MY WORK</div>
+  <h2 class="sum-title">제가 한 작업물</h2>
+  <p class="sub sum-sub">대표 사례와 숫자, 프로젝트 목록을 한눈에 볼 수 있어요.</p>
   <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
-  <span class="sum-k">숫자로 보는 작업</span>
+  <h3 class="sum-k">숫자로 보는 작업</h3><p class="sum-d">직접 분석하고 만든 결과물의 규모예요.</p>
   <div class="stats">
     <div class="stat"><b>63개</b><small>SNS 게시물 직접 분류·진단</small></div>
     <div class="stat"><b>26p</b><small>프랜차이즈 대표 제안서</small></div>
     <div class="stat"><b>2편</b><small>마스코트 바이럴 쇼츠 제작</small></div>
     <div class="stat"><b>3개</b><small>Apps Script 자동화 구현</small></div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><span class="toc-k">메인 프로젝트</span><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>01-1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>02</b>타투 패션 플랫폼</a></div><span class="toc-k toc-k2">보조 역량 · 업무 자동화</span><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>03</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>04</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>05</b>VoC 일일 보고서</a></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><h3 class="toc-k">메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>01-1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>02</b>타투 패션 플랫폼</a></div><h3 class="toc-k toc-k2">보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>03</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>04</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>05</b>VoC 일일 보고서</a></div></div>
 </div></div>
 
 <section id="explore"><div class="wrap">
