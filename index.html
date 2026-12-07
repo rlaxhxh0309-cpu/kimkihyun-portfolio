@@ -531,6 +531,105 @@ section h2+.sub,.hero-sum .sum-sub{font-size:17px !important}
  .pc h3,.pgrid.three .pc h3,.pgroup.cat-auto .pc h3,#approach .pr h3{font-size:17px !important}
  .stat b{font-size:20px !important}
 }
+/* ================= 챕터 시스템 =================
+   섹션 = 챕터. 챕터마다 고유 색(--ch)과 배경 톤(--ch-bg)을 가져요.
+   L1 대제목 01 (색 사각 배지 + 44px) → L2 소제목 1.1 (번호 알약 + 24px) → L3 부제목 3.1.2 (흰 카드 + 19px) */
+.hero-sum{--ch:#E11D5C;--ch-soft:#FFE3EC;--ch-bg:#FFF5F8}
+#explore{--ch:#4338CA;--ch-soft:#E3E1FF;--ch-bg:#F4F3FF}
+#work{--ch:#334155;--ch-soft:#E2E8F0;--ch-bg:#F2F5F9}
+#approach{--ch:#0F766E;--ch-soft:#CCF1EA;--ch-bg:#EFFAF7}
+#about{--ch:#C2410C;--ch-soft:#FFE4D1;--ch-bg:#FFF7EF}
+#contact{--ch:#FF5C8A;--ch-soft:rgba(255,92,138,.18)}
+
+/* 챕터 배경과 맨 위 색 띠: 스크롤 중 섹션이 바뀌는 지점이 분명하게 */
+.hero-sum,#explore,#work,#approach,#about{background:var(--ch-bg) !important;border-top:4px solid var(--ch) !important}
+.hero-sum{padding:72px 0 88px !important}
+#explore,#work,#approach,#about{padding:96px 0 104px !important}
+#contact{border-top:none !important}
+
+/* L1 대제목: 챕터 번호 배지 + 영문 라벨 */
+.label{display:flex !important;align-items:center;gap:12px;background:none !important;-webkit-background-clip:border-box !important;background-clip:border-box !important;color:var(--ch) !important;font-size:13px !important;font-weight:800;letter-spacing:.18em;margin-bottom:16px !important}
+.ch-no{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:10px;background:var(--ch);color:#fff;font-size:16px;font-weight:900;letter-spacing:0;font-family:"Plus Jakarta Sans",sans-serif}
+.contact .ch-no{color:#191A20;background:#FF8AAB}
+.contact .label{color:#FF8AAB !important}
+section h2,.hero-sum h2{color:var(--ink)}
+section h2+.sub,.hero-sum .sum-sub{margin-bottom:44px !important;padding-bottom:28px;border-bottom:1px solid color-mix(in srgb,var(--ch) 22%,transparent)}
+#contact .contact p{border:none;padding:0}
+
+/* L2 소제목: 챕터 색 번호 알약 + 24px */
+.sno{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:30px;padding:0 10px;margin-right:12px;border-radius:8px;background:var(--ch-soft);color:var(--ch);font-size:15px;font-weight:900;letter-spacing:0;font-family:"Plus Jakarta Sans",sans-serif;vertical-align:middle;flex:none}
+.hero-sum .sum-k,.hero-sum .toc-k,.pgh h3,.pgroup.cat-auto .pgh h3,.rl h3,.sub-h,#approach .pr h3{display:flex !important;align-items:center;flex-wrap:wrap;row-gap:6px;font-size:24px !important;font-weight:800 !important;line-height:1.35 !important;letter-spacing:-.025em !important;color:var(--ink)}
+.hero-sum .sum-k::before,.hero-sum .toc-k::before{display:none !important}
+.sum-d,.pgh p{margin-left:56px !important;font-size:15px !important;color:var(--soft)}
+/* 1장: 소제목 묶음 사이 구분선 */
+.hero-sum .sum-k,.hero-sum .toc-k{margin:0 0 6px !important;padding-top:36px;border-top:1px solid color-mix(in srgb,var(--ch) 18%,transparent)}
+.hero-sum .sum-k{margin-top:40px !important}
+.hero-sum .toc-k2{margin-top:36px !important}
+.hero-sum .toc{margin-top:40px !important}
+.hero-sum .sum-d{margin-bottom:18px !important}
+/* 3장: 프로젝트 묶음 머리 */
+.pgh{display:block !important;padding:0 0 20px !important;margin-bottom:28px !important;border-bottom:3px solid var(--c) !important}
+.pgh .sno{background:var(--cs);color:var(--ct)}
+.pgk{margin:0 0 0 10px !important;font-size:12px !important}
+.pdone{margin-left:56px !important}
+.pgroup{margin-top:96px !important}
+.pgroup:first-of-type{margin-top:0 !important}
+/* 2장: 역량 탭과 패널 */
+.tab{display:inline-flex;align-items:center;gap:8px}
+.tab .tno{font-size:12px;font-weight:900;color:var(--ch);background:var(--ch-soft);border-radius:6px;padding:2px 7px}
+.tab[aria-selected=true]{background:var(--ch) !important;border-color:var(--ch) !important;color:#fff !important}
+.tab[aria-selected=true] .tno{background:rgba(255,255,255,.22);color:#fff}
+#explore .panel{background:#fff !important;border:1px solid color-mix(in srgb,var(--ch) 20%,transparent) !important;border-top:4px solid var(--ch) !important}
+.rl h3{margin-bottom:10px !important}
+.checks li::before{background:var(--ch) !important}
+.rr .plinks a{background:var(--ch-soft) !important;color:var(--ch) !important}
+.rr .plinks a:hover{background:var(--ch) !important;color:#fff !important}
+/* 4장: 일하는 방식 카드 */
+#approach .pr{background:#fff !important;border:1px solid color-mix(in srgb,var(--ch) 20%,transparent) !important;border-left:4px solid var(--ch) !important}
+#approach .pr h3{font-size:20px !important;margin:0 0 10px !important}
+#approach .pr h3 .sno{min-width:40px;height:28px;font-size:14px}
+#approach .pr p{margin-left:52px}
+/* 5장: 소개 */
+.sub-h{margin:0 0 18px !important}
+.sub-h2{margin-top:56px !important;padding-top:40px;border-top:1px solid color-mix(in srgb,var(--ch) 22%,transparent)}
+#about .path button[aria-selected=true]{border-color:var(--ch) !important;background:var(--ch-soft) !important;color:var(--ink)}
+#about .acard,#about .path button,#about .cert{background:#fff !important}
+#about .progbar i{background:var(--ch) !important}
+#about .cert-k{background:var(--ch-soft) !important;color:var(--ch) !important}
+#about .cert-go{color:var(--ch) !important}
+
+/* L3 부제목: 흰 카드 안 제목, 번호는 작은 태그 */
+.acard h3{display:flex;align-items:center;gap:10px;font-size:20px !important;font-weight:800 !important}
+.tno{display:inline-flex;align-items:center;font-size:13px;font-weight:900;letter-spacing:0;font-family:"Plus Jakarta Sans",sans-serif}
+.acard h3 .tno{color:var(--ch);background:var(--ch-soft);border-radius:6px;padding:3px 8px}
+.ptag b{font-family:"Plus Jakarta Sans",sans-serif;letter-spacing:0 !important}
+
+/* 상단 메뉴 챕터 번호 */
+header.nav nav a i{font-style:normal;font-size:11px;font-weight:800;color:var(--soft);margin-right:5px;font-family:"Plus Jakarta Sans",sans-serif}
+header.nav nav a.on i{color:var(--acc)}
+
+@media(max-width:760px){
+ .hero-sum{padding:56px 0 64px !important}
+ #explore,#work,#approach,#about{padding:64px 0 72px !important}
+ .ch-no{width:34px;height:34px;font-size:14px;border-radius:9px}
+ .hero-sum .sum-k,.hero-sum .toc-k,.pgh h3,.pgroup.cat-auto .pgh h3,.rl h3,.sub-h{font-size:20px !important}
+ #approach .pr h3{font-size:18px !important}
+ .sno{min-width:38px;height:26px;font-size:13px;margin-right:10px;padding:0 8px}
+ .sum-d,.pgh p,.pdone{margin-left:0 !important}
+ #approach .pr p{margin-left:0}
+ section h2+.sub,.hero-sum .sum-sub{margin-bottom:32px !important;padding-bottom:22px}
+ .pgroup{margin-top:72px !important}
+ .acard h3{font-size:18px !important}
+}
+
+
+/* 정렬 보정: 번호 폭 고정 → 제목·설명 시작선 통일 */
+.sno{width:44px;min-width:0 !important;padding:0 !important}
+.hero-sum .sum-k,.hero-sum .toc-k,.pgh h3,.rl h3,.sub-h,#approach .pr h3{column-gap:0 !important}
+#approach .pr h3 .sno{width:40px}
+#approach .pr p{margin-left:52px}
+#work .sub+.pgroup{margin-top:0 !important}
+@media(max-width:760px){.sno{width:38px}#approach .pr h3 .sno{width:38px}#approach .pr p{margin-left:0}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -538,7 +637,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="#top"><i class="brand-mark" aria-hidden="true">K</i>김기현<span>Portfolio</span></a>
-  <nav aria-label="주 메뉴"><a href="#work">프로젝트</a><a href="#approach" class="nav-opt">일하는 방식</a><a href="#about" class="nav-opt">소개</a><a href="#contact" class="nav-cta">연락하기</a></nav>
+  <nav aria-label="주 메뉴"><a href="#work"><i>03</i>프로젝트</a><a href="#approach" class="nav-opt"><i>04</i>일하는 방식</a><a href="#about" class="nav-opt"><i>05</i>소개</a><a href="#contact" class="nav-cta">연락하기</a></nav>
 </div></header>
 
 <main id="top">
@@ -548,29 +647,29 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <p class="lead">채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 <strong class="name">김기현</strong>입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
   <div class="hero-visual" aria-label="대표 작업물">
-    <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span class="hv-l"><b><i>01-2</i>가맹 랜딩 퍼널</b><em>퍼널 설계 · GA4 측정</em></span></a>
-    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span class="hv-l"><b><i>02</i>타투 패션 플랫폼</b><em>직접 기획 · 개발</em></span></a>
-    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b><i>01-1</i>하돈 쇼츠</b><em>SNS 분석 · 쇼츠 제작</em></span></a>
+    <a class="hv hv-a" href="#p-franchise"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면"><span class="hv-l"><b><i>3.1.2</i>가맹 랜딩 퍼널</b><em>퍼널 설계 · GA4 측정</em></span></a>
+    <a class="hv hv-b" href="#p-tattoo"><img src="img/tattoo_landing.jpg" alt="타투 패션 홈 화면"><span class="hv-l"><b><i>3.2.1</i>타투 패션 플랫폼</b><em>직접 기획 · 개발</em></span></a>
+    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b><i>3.1.1</i>하돈 쇼츠</b><em>SNS 분석 · 쇼츠 제작</em></span></a>
   </div>
 </div>
 
 <div class="hero-sum"><div class="wrap">
-  <div class="label">MY WORK</div>
+  <div class="label"><span class="ch-no">01</span>MY WORK</div>
   <h2 class="sum-title">제가 한 작업물</h2>
   <p class="sub sum-sub">대표 사례와 숫자, 프로젝트 목록을 한눈에 볼 수 있어요.</p>
   <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
-  <h3 class="sum-k">숫자로 보는 작업</h3><p class="sum-d">직접 분석하고 만든 결과물의 규모예요.</p>
+  <h3 class="sum-k"><span class="sno">1.1</span>숫자로 보는 작업</h3><p class="sum-d">직접 분석하고 만든 결과물의 규모예요.</p>
   <div class="stats">
     <div class="stat"><b>63개</b><small>SNS 게시물 직접 분류·진단</small></div>
     <div class="stat"><b>26p</b><small>프랜차이즈 대표 제안서</small></div>
     <div class="stat"><b>2편</b><small>마스코트 바이럴 쇼츠 제작</small></div>
     <div class="stat"><b>3개</b><small>Apps Script 자동화 구현</small></div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><h3 class="toc-k">메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>01-1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>02</b>타투 패션 플랫폼</a></div><h3 class="toc-k toc-k2">보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>03</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>04</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>05</b>VoC 일일 보고서</a></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>3.1.1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>3.1.2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>3.1.3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>3.2.1</b>타투 패션 플랫폼</a></div><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>3.3.1</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>3.3.2</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>3.3.3</b>VoC 일일 보고서</a></div></div>
 </div></div>
 
 <section id="explore"><div class="wrap">
-  <div class="label">ROLE FIT</div>
+  <div class="label"><span class="ch-no">02</span>ROLE FIT</div>
   <h2>어떤 역량을 찾고 계신가요?</h2>
   <p class="sub">고르시면 맞는 역량과 프로젝트를 보여드려요.</p>
   <div class="tabs" role="tablist" id="tabs"></div>
@@ -578,11 +677,11 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 </div></section>
 
 <section id="work"><div class="wrap">
-  <div class="label">PROJECTS</div>
+  <div class="label"><span class="ch-no">03</span>PROJECTS</div>
   <h2>직접 진단하고, 직접 만든 프로젝트</h2>
   <p class="sub">세 갈래로 나눴어요. 카드의 '자세히 보기'를 누르면 과정이 펼쳐져요.</p>
   <div class="pgroup cat-mkt">
-    <div class="pgh"><span class="pgn">01</span><div><h3>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon"><b>01-1</b>SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise"><b>01-2</b>가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li><li><a href="#p-academy"><b>01-3</b>교육 신청 리드 퍼널 컨셉 설계</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.1</span>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon"><b>3.1.1</b>SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise"><b>3.1.2</b>가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li><li><a href="#p-academy"><b>3.1.3</b>교육 신청 리드 퍼널 컨셉 설계</a></li></ul></div></div>
     <div class="pgrid one">
     <article class="pc cat-mkt wide" id="p-hanadon" data-cat="mkt">
       <div class="cover shorts">
@@ -590,7 +689,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <a href="https://youtube.com/shorts/_D3GprZ15BI" target="_blank" rel="noopener"><img src="img/hadon_busan.jpg" alt="하돈 랩 주문 쇼츠 부산 사투리 버전 (유튜브로 이동)"><span>부산 사투리 버전</span></a>
       </div>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 01-1</b>마케팅 제안</span><span class="badge ">강사 협업 · 실제 제안</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.1.1</b>마케팅 제안</span><span class="badge ">강사 협업 · 실제 제안</span></div>
         <h3>하나돈까스 SNS 채널 리포지셔닝</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>섞여 있던 SNS를 채널별 목적 하나로 정리하고, 마스코트 '하돈' 바이럴 쇼츠까지 만들었어요.</dd></div>
@@ -623,7 +722,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <article class="pc cat-mkt" id="p-franchise" data-cat="mkt">
       <a class="cover" href="hanadon-landing.html" title="랜딩페이지 전체 화면 보기"><img src="img/hanadon_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩페이지 첫 화면: 2026년, 딱 10곳만 · 로열티 0원에 오픈 지원 1,100만 원 (전체 화면 보기로 이동)" style="object-position:left top"></a>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 01-2</b>퍼널 설계·측정</span><span class="badge">하나돈까스 의뢰 · 강사 협업</span><span class="badge dev">적용 전 · 시뮬레이션 데이터</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.1.2</b>퍼널 설계·측정</span><span class="badge">하나돈까스 의뢰 · 강사 협업</span><span class="badge dev">적용 전 · 시뮬레이션 데이터</span></div>
         <h3>하나돈까스 가맹 안내 랜딩 퍼널</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>하나돈까스 본사 의뢰를 받아 강사님과 협업했어요. 예비 점주가 '비교 → 확신 → 상담'으로 넘어가도록 가맹 안내 랜딩의 퍼널을 설계하고, 적용 전에 GA4 측정 구조부터 만들었어요.</dd></div>
@@ -702,7 +801,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <article class="pc cat-mkt" id="p-academy" data-cat="mkt">
       <a class="cover" href="naeil-lab.html" title="내일창업 LAB 페이지 열기"><img src="img/hanadon_academy.jpg" alt="내일창업 LAB 첫 화면: 실전 프랜차이즈 창업교육, 2027년 제1기 교육 안내 (누르면 페이지로 이동)" style="object-position:left top"></a>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 01-3</b>퍼널 설계·측정</span><span class="badge dev">하나돈까스 제안 · 컨셉</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.1.3</b>퍼널 설계·측정</span><span class="badge dev">하나돈까스 제안 · 컨셉</span></div>
         <h3>내일창업 LAB — 교육 신청 리드 퍼널</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>아직 브랜드를 비교 중인 예비 창업자를 무료 창업교육으로 먼저 만나는 앞단 리드 퍼널을 컨셉으로 설계했어요.</dd></div>
@@ -730,12 +829,12 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     </div>
   </div>
   <div class="pgroup cat-svc">
-    <div class="pgh"><span class="pgn">02</span><div><h3>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p><ul class="pdone"><li><a href="#p-tattoo"><b>02</b>스타일별 타투 업소 플랫폼 직접 기획 · 개발</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.2</span>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p><ul class="pdone"><li><a href="#p-tattoo"><b>3.2.1</b>스타일별 타투 업소 플랫폼 직접 기획 · 개발</a></li></ul></div></div>
     <div class="pgrid one">
     <article class="pc cat-svc" id="p-tattoo" data-cat="svc">
       <a class="cover" href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener"><img src="img/tattoo_map.jpg" alt="타투 패션 업체 찾기 화면: 부산 업체 카드와 지도, 정찰 가격 ₩40,000부터" style="object-fit:cover;object-position:center"></a>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 02</b>서비스 기획</span><span class="badge">직접 기획·개발</span><span class="badge dev">개발 중 · 샘플 데이터</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.2.1</b>서비스 기획</span><span class="badge">직접 기획·개발</span><span class="badge dev">개발 중 · 샘플 데이터</span></div>
         <h3>타투 패션 — 스타일별 타투 업소 플랫폼</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>스타일별로 업소를 찾고, 국가 자격 보유 업소만 보여주는 플랫폼을 직접 만들고 있어요.</dd></div>
@@ -777,12 +876,12 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     </div>
   </div>
   <div class="pgroup cat-auto">
-    <div class="pgh"><span class="pgn">03</span><div><span class="pgk">보조 역량</span><h3>업무 자동화</h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p><ul class="pdone"><li><a href="#p-chatbot"><b>03</b>AI 상담 챗봇</a></li><li><a href="#p-trend"><b>04</b>유튜브 트렌드 자동 리포트</a></li><li><a href="#p-voc"><b>05</b>VoC 일일 분석 보고서</a></li></ul></div></div>
+    <div class="pgh"><div><h3><span class="sno">3.3</span>업무 자동화<span class="pgk">보조 역량</span></h3><p>메인 프로젝트를 받쳐 주는 도구예요. 구글 시트 + Apps Script로 반복 업무와 고객 응대를 자동화했어요</p><ul class="pdone"><li><a href="#p-chatbot"><b>3.3.1</b>AI 상담 챗봇</a></li><li><a href="#p-trend"><b>3.3.2</b>유튜브 트렌드 자동 리포트</a></li><li><a href="#p-voc"><b>3.3.3</b>VoC 일일 분석 보고서</a></li></ul></div></div>
     <div class="pgrid three">
     <article class="pc cat-auto" id="p-chatbot" data-cat="auto">
       <div class="cover"><img src="img/chatbot1.jpg" alt="쇼핑몰 AI 상담 챗봇 대표 화면" style="object-position:center top"></div>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 03</b>자동화</span><span class="badge ">구현 완료</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.3.1</b>자동화</span><span class="badge ">구현 완료</span></div>
         <h3>쇼핑몰 AI 상담 챗봇</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>구글 시트 FAQ로 즉시 답하고, 처음 보는 질문은 AI가 답하는 상담 챗봇이에요.</dd></div>
@@ -807,7 +906,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <article class="pc cat-auto" id="p-trend" data-cat="auto">
       <div class="cover"><img src="img/yt_trend2.jpg" alt="유튜브 트렌드 자동 리포트 대표 화면" style="object-position:left top"></div>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 04</b>자동화</span><span class="badge ">구현 완료</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.3.2</b>자동화</span><span class="badge ">구현 완료</span></div>
         <h3>유튜브 트렌드 자동 리포트</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>인기 급상승 차트를 시간당 조회수로 다시 정렬해 매일 트렌드 리포트를 받아요.</dd></div>
@@ -830,7 +929,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <article class="pc cat-auto" id="p-voc" data-cat="auto">
       <div class="cover"><img src="img/voc1.jpg" alt="VoC 일일 분석 보고서 대표 화면" style="object-position:left top"></div>
       <div class="pcb">
-        <div class="phd"><div class="pmeta"><span class="ptag"><b>PROJECT 05</b>자동화</span><span class="badge dev">샘플 데이터 검증</span></div>
+        <div class="phd"><div class="pmeta"><span class="ptag"><b>3.3.3</b>자동화</span><span class="badge dev">샘플 데이터 검증</span></div>
         <h3>VoC 일일 분석 보고서</h3></div>
         <dl class="pinfo">
           <div><dt>무엇을</dt><dd>고객 의견을 AI로 분류하고 반복 불만과 개선 액션을 매일 보고서로 받아요.</dd></div>
@@ -856,32 +955,34 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 </div></section>
 
 <section id="approach"><div class="wrap">
-  <div class="label">HOW I WORK</div>
+  <div class="label"><span class="ch-no">04</span>HOW I WORK</div>
   <h2>그로스 마케팅을 하는 방식</h2>
   <p class="sub">프로젝트를 하며 실제로 지킨 원칙이에요.</p>
   <div class="principles">
-    <div class="pr"><div class="n">01</div><h3>숫자부터 센다</h3><p>"중구난방 같다"는 느낌 대신 게시물 63개를 직접 분류해 점주 대상이 9% · 7%라는 걸 확인했어요.</p></div>
-    <div class="pr"><div class="n">02</div><h3>근거 없는 제안은 하지 않는다</h3><p>제안서의 모든 수치에 출처와 기준일을 달고, 데이터가 없던 외주안은 스스로 뺐어요.</p></div>
-    <div class="pr"><div class="n">03</div><h3>채널마다 목적은 하나</h3><p>한 채널에 여러 타깃을 섞지 않고, 목표에서 거꾸로 채널 역할을 나눠요.</p></div>
-    <div class="pr"><div class="n">04</div><h3>말보다 시안을 먼저 보여준다</h3><p>기획서로 끝내지 않고 AI 도구로 쇼츠와 서비스 화면을 직접 만들어 보여줘요.</p></div>
+    <div class="pr"><h3><span class="sno">4.1</span>숫자부터 센다</h3><p>"중구난방 같다"는 느낌 대신 게시물 63개를 직접 분류해 점주 대상이 9% · 7%라는 걸 확인했어요.</p></div>
+    <div class="pr"><h3><span class="sno">4.2</span>근거 없는 제안은 하지 않는다</h3><p>제안서의 모든 수치에 출처와 기준일을 달고, 데이터가 없던 외주안은 스스로 뺐어요.</p></div>
+    <div class="pr"><h3><span class="sno">4.3</span>채널마다 목적은 하나</h3><p>한 채널에 여러 타깃을 섞지 않고, 목표에서 거꾸로 채널 역할을 나눠요.</p></div>
+    <div class="pr"><h3><span class="sno">4.4</span>말보다 시안을 먼저 보여준다</h3><p>기획서로 끝내지 않고 AI 도구로 쇼츠와 서비스 화면을 직접 만들어 보여줘요.</p></div>
   </div>
 </div></section>
 
 <section id="about"><div class="wrap">
-  <div class="label">ABOUT</div>
+  <div class="label"><span class="ch-no">05</span>ABOUT</div>
   <h2>비전공자에서 그로스 마케팅으로</h2>
   <p class="sub">비전공으로 시작해, 학원에서 데이터와 마케팅을 배우며 직접 만들고 있어요.</p>
+  <h3 class="sub-h"><span class="sno">5.1</span>성장 과정</h3>
   <div class="path" role="tablist" id="path"></div>
   <div class="acard" id="acard"></div>
   <div class="prog"><span id="pnum">01 / 04 단계</span><span id="ppct">Start · 비전공 출발</span></div>
   <div class="progbar"><i id="pbar" style="width:25%"></i></div>
+  <h3 class="sub-h sub-h2"><span class="sno">5.2</span>자격 · 인증</h3>
   <div class="cert"><span class="cert-k">인증</span><b>Google Ads 측정 인증</b><span class="cert-m">Google Skillshop · 2026.10</span><a class="cert-go" href="https://skillshop.credential.net/cb88d81a-65c8-46c6-9ce4-9d53a2d75c8f" target="_blank" rel="noopener">인증서 확인 →</a></div>
   <div class="cert"><span class="cert-k">인증</span><b>Google 애널리틱스 인증</b><span class="cert-m">Google Skillshop · 2026.12</span><a class="cert-go" href="https://skillshop.credential.net/675fa1d6-520f-4ff5-add9-b68a00631288" target="_blank" rel="noopener">인증서 확인 →</a></div>
 </div></section>
 
 <section id="contact"><div class="wrap">
   <div class="contact">
-    <div class="label" style="color:#FF8AAB">CONTACT</div>
+    <div class="label"><span class="ch-no">06</span>CONTACT</div>
     <h2>같이 키울 브랜드를 찾고 있어요.</h2>
     <p>그로스 마케터 채용·협업 제안 모두 환영해요.</p>
     <a class="btn" href="mailto:rlaxhxh0309@gmail.com">rlaxhxh0309@gmail.com ↗</a>
@@ -910,11 +1011,11 @@ const tabs=document.getElementById('tabs'), panel=document.getElementById('panel
 function showRole(i){
   [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
   const r=ROLES[i];
-  panel.innerHTML=`<div class="rl"><h3>${r.k}</h3><p>${r.d}</p><div class="chips">${r.tools.map(t=>`<span class="chip">${t}</span>`).join('')}</div></div>
+  panel.innerHTML=`<div class="rl"><h3><span class="sno">2.${i+1}</span>${r.k}</h3><p>${r.d}</p><div class="chips">${r.tools.map(t=>`<span class="chip">${t}</span>`).join('')}</div></div>
   <div class="rr"><ul class="checks">${r.core.map(c=>`<li>${c}</li>`).join('')}</ul>
   <div class="plinks">${r.proj.map(p=>`<a href="${p[1]}">${p[0]} 보기 →</a>`).join('')}</div></div>`;
 }
-ROLES.forEach((r,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.textContent=r.k;b.onclick=()=>showRole(i);tabs.appendChild(b)});
+ROLES.forEach((r,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.innerHTML=`<span class="tno">2.${i+1}</span>${r.k}`;b.onclick=()=>showRole(i);tabs.appendChild(b)});
 showRole(0);
 
 const PATH=[
@@ -927,7 +1028,7 @@ const path=document.getElementById('path'), acard=document.getElementById('acard
 function showPath(i){
   [...path.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
   const p=PATH[i];
-  acard.innerHTML=`<h3>${p.h.replace(/^\d+\s*·\s*/,'')}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  acard.innerHTML=`<h3><span class="tno">5.1.${i+1}</span>${p.h.replace(/^\d+\s*·\s*/,'')}</h3><ul>${p.l.map(x=>`<li>${x}</li>`).join('')}</ul>`;
   document.getElementById('pnum').textContent=`0${i+1} / 04 단계`;
   document.getElementById('ppct').textContent=`${p.t} · ${p.s}`;
   document.getElementById('pbar').style.width=`${(i+1)*25}%`;
