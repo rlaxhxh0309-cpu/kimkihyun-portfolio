@@ -927,6 +927,17 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 .hero-sum,#explore,#work,#approach,#about{background:color-mix(in srgb,var(--ch) 11%,#fff) !important;--tint:color-mix(in srgb,var(--ch) 26%,#fff)}
 .sblock,.pgroup,#explore .panel,#approach .principles{border:1px solid var(--tint) !important;border-top:4px solid var(--ch) !important}
 .pgroup.cat-mkt,.pgroup.cat-svc,.pgroup.cat-auto{border-top-color:var(--c) !important}
+/* 03 파트: 청록 한 계열, 3.1/3.2/3.3은 명도만 다르게 */
+#work .cat-mkt{--c:#0E7490 !important;--cs:#E2F0F4 !important;--ct:#0B5A70 !important}
+#work .cat-svc{--c:#0B5563 !important;--cs:#E0ECEE !important;--ct:#083F4A !important}
+#work .cat-auto{--c:#1597A6 !important;--cs:#E3F4F6 !important;--ct:#0E6F7A !important}
+#work .pgroup{--ch:var(--c)}
+#work .pc{background:#fff !important}
+#work ul.pdone{background:none !important;border:0 !important;padding:0 !important}
+#work .pdone a{background:var(--cs) !important;color:var(--ct) !important;border:1px solid color-mix(in srgb,var(--c) 25%,#fff) !important;border-radius:6px !important}
+#work .pdone a b{color:var(--c) !important}
+.hero-sum .toc-l a{--c:var(--ch) !important;background:#fff !important;border:1px solid var(--tint) !important}
+.hero-sum .toc-l a b{color:var(--ch) !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
