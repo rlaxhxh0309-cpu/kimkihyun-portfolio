@@ -451,18 +451,6 @@ section:nth-of-type(even) .cert{background:#fff}
 .pdone a:hover{border-color:var(--c,var(--acc))}
 .pgh{align-items:flex-start}
 .pgh .pgn{margin-top:2px}
-/* 01 카드: 넓은 화면에서는 글(왼쪽) + 이미지(오른쪽)로 나란히, 제목과 한 일이 바로 보이게 */
-@media(min-width:960px){
- #p-hanadon.wide,#p-franchise,#p-academy{flex-direction:row;align-items:flex-start}
- #p-hanadon.wide .pcb,#p-franchise .pcb,#p-academy .pcb{order:1;flex:1;min-width:0}
- #p-hanadon.wide .cover,#p-franchise .cover,#p-academy .cover{order:2;width:42%;flex:none;align-self:flex-start;border-bottom:none;border-left:1px solid var(--line)}
- #p-franchise .cover,#p-academy .cover{aspect-ratio:auto;margin:24px 24px 24px 0;width:calc(42% - 24px);border:1px solid var(--line);border-radius:12px}
- #p-franchise .cover img,#p-academy .cover img{height:auto;object-fit:contain}
- #p-hanadon.wide .cover.shorts{padding:24px;gap:16px}
- #p-hanadon.wide .cover.shorts a{flex:1;min-width:0}
- #p-hanadon.wide .cover.shorts img{width:100%;height:auto}
- #p-hanadon.wide .steps,#p-franchise .steps,#p-academy .steps{grid-template-columns:1fr}
-}
 /* 색감: 분홍 한 가지에서 분홍→코랄 그라데이션과 따뜻한 바탕으로 깊이를 더해요 */
 :root{--grad:linear-gradient(100deg,#FD2E69 0%,#FF5E5B 55%,#FF8A4C 100%);--warm:#FFF6F8}
 h1 em{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
