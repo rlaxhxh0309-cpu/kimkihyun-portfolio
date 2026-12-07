@@ -494,8 +494,13 @@ a.cover[title]::after{content:"작업물 화면 · " attr(title) " →";position
 }
 /* 01-2·01-3 캡처: 모바일에서도 칸 비율을 그림에 맞춰 잘림 없이 */
 @media(max-width:959px){#p-franchise .cover,#p-academy .cover{aspect-ratio:auto !important;padding:16px;display:flex;justify-content:center;align-items:center;background:var(--alt)}#p-franchise .cover img,#p-academy .cover img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}}
-/* '자세히 보기' 버튼은 카드 가운데에 */
-.pc details>summary{text-align:center}
+/* '자세히 보기'(접힘): 왼쪽은 그대로, 구분선과 카드 아래 끝 사이 위아래 가운데에 */
+@media(min-width:960px){
+.pc details:not([open])>summary{padding:20px 0}
+.pc details:not([open]){margin-bottom:-31px}
+.pgroup.cat-auto .pc details:not([open]){margin-bottom:-19px}
+}
+@media(min-width:960px){#p-hanadon.wide .pcb>details:not([open]),#p-franchise .pcb>details:not([open]),#p-academy .pcb>details:not([open]){padding-bottom:1px;margin-bottom:0}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
