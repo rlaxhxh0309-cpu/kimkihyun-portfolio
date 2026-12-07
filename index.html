@@ -938,6 +938,10 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 #work .pdone a b{color:var(--c) !important}
 .hero-sum .toc-l a{--c:var(--ch) !important;background:#fff !important;border:1px solid var(--tint) !important}
 .hero-sum .toc-l a b{color:var(--ch) !important}
+/* 펼친 상태 '접기': 가운데 정렬 + 위쪽 화살표, 분류 색 옅은 바탕 */
+.pc details[open]>summary{justify-content:center !important;gap:10px !important;background:var(--cs) !important;border:1px solid color-mix(in srgb,var(--c) 30%,#fff) !important;color:var(--ct) !important;padding:14px 20px !important;font-size:16px !important}
+.pc details[open]>summary .sm-i{margin-left:0 !important;width:26px !important;height:26px !important;background:var(--c) !important;transform:rotate(180deg) !important;display:inline-block !important}
+.pc details[open]>summary:hover{background:color-mix(in srgb,var(--c) 16%,#fff) !important}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
