@@ -1108,6 +1108,11 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
 @media(min-width:961px){.hero-visual{min-height:0 !important;aspect-ratio:1/.86;width:100%;max-width:600px;justify-self:end}}
 #p-tattoo .cover{max-height:460px;overflow:hidden}
 #p-tattoo .cover img{width:100%;height:100%;object-fit:cover;object-position:center top}
+/* 02 역량 그림 */
+.rl-ill{display:block;width:100%;height:auto;border-radius:14px}
+@media(min-width:900px){#explore .panel{display:grid !important;grid-template-columns:1fr 1.05fr !important;grid-template-areas:"rl ill" "rr ill";grid-template-rows:auto 1fr;column-gap:40px !important;row-gap:20px !important;align-items:start}
+#explore .panel .rl{grid-area:rl}#explore .panel .rr{grid-area:rr}#explore .panel .rl-ill{grid-area:ill;align-self:center}}
+@media(max-width:899px){#explore .panel .rl-ill{margin:4px 0 4px}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1447,12 +1452,13 @@ const tabs=document.getElementById('tabs'), panel=document.getElementById('panel
 function showRole(i){
   [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
   const r=ROLES[i];
-  panel.innerHTML=`<div class="rl"><h3><span class="sno">2.${i+1}</span>${r.k}</h3><p>${r.d}</p><div class="chips">${r.tools.map(t=>`<span class="chip">${t}</span>`).join('')}</div></div>
+  panel.innerHTML=`<div class="rl"><h3><span class="sno">2.${i+1}</span>${r.k}</h3><p>${r.d}</p><div class="chips">${r.tools.map(t=>`<span class="chip">${t}</span>`).join('')}</div></div><img class="rl-ill" src="img/ill/r${i+1}.svg" alt="${r.k} 역량을 보여주는 그림" width="480" height="280">
   <div class="rr"><ul class="checks">${r.core.map(c=>`<li>${c}</li>`).join('')}</ul>
   <div class="plinks">${r.proj.map(p=>`<a href="${p[1]}">${p[0]} 보기 →</a>`).join('')}</div></div>`;
 }
 ROLES.forEach((r,i)=>{const b=document.createElement('button');b.className='tab';b.role='tab';b.innerHTML=`<span class="tno">2.${i+1}</span>${r.k}`;b.onclick=()=>showRole(i);tabs.appendChild(b)});
 showRole(0);
+ROLES.forEach((r,i)=>{const im=new Image();im.src=`img/ill/r${i+1}.svg`});
 
 const PATH=[
   {t:"Start",s:"비전공 출발",h:"01 · 비전공으로 시작",l:["마케팅과 데이터 분석을 체계적으로 배우기 위해 새로운 도전을 시작했어요.","부족한 역량을 스스로 학습하고 실제 마케팅 프로젝트에 적용하기 시작했어요."]},
