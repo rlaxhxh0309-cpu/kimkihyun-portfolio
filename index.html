@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김기현 — Growth Marketing Portfolio</title>
-<meta name="description" content="채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 김기현의 포트폴리오입니다.">
+<meta name="description" content="데이터로 문제를 찾고, 퍼널과 A/B 실험을 설계해 전환을 검증하는 그로스 마케터 김기현의 포트폴리오입니다.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2318181B'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-weight='700' font-size='18' text-anchor='middle' fill='%23fff'%3EK%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="김기현 — Growth Marketing Portfolio">
-<meta property="og:description" content="채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 김기현의 포트폴리오입니다.">
+<meta property="og:description" content="데이터로 문제를 찾고, 퍼널과 A/B 실험을 설계해 전환을 검증하는 그로스 마케터 김기현의 포트폴리오입니다.">
 <meta property="og:url" content="https://kimkihyun-portfolio.vercel.app/">
 <meta property="og:image" content="https://kimkihyun-portfolio.vercel.app/img/hanadon_franchise.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -1128,6 +1128,19 @@ html body .hero-sum .stat .ico-tile,html body .toc-l a.tc .ico-tile{display:none
 html body .toc-l a.tc .tc-go{top:auto !important;bottom:18px !important;right:18px !important}
 html body .toc-l a.tc .tc-t{padding-right:22px}
 @media(max-width:560px){html body .toc-l,html body .toc-l.toc-sub{grid-template-columns:1fr !important;gap:12px !important}html body .toc-l a.tc{padding:14px 16px 16px !important}html body .toc-l a.tc .w-ill{margin-bottom:12px}}
+
+/* 숫자 출처 칩 · 출처 표 · 도구 표 */
+html body .hero-sum .stat .st-src{display:inline-block;font-style:normal;font-size:11.5px;font-weight:800;line-height:1;padding:5px 8px;border-radius:6px;margin:0 0 8px;background:color-mix(in srgb,var(--ch) 12%,#fff);color:var(--ch)}
+html body .hero-sum .stat .st-src.sim{background:#EEF0F3;color:#4B5563}
+.src-dl{margin:12px 0 4px;padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--c) 6%,#fff);border:1px solid color-mix(in srgb,var(--c) 14%,#fff);display:grid;gap:8px;font-size:13px;line-height:1.55}
+.src-dl>div{display:grid;grid-template-columns:84px 1fr;gap:10px}
+.src-dl dt{font-weight:800;color:var(--c)}
+.src-dl dd{margin:0;color:var(--ink2,#374151)}
+.tool-t td:first-child{white-space:nowrap;font-weight:800}
+@media(max-width:560px){.src-dl>div{grid-template-columns:1fr;gap:2px}}
+html body .tool-t{table-layout:fixed;width:100%}html body .tool-t th:first-child{width:150px}html body .tool-t th:last-child{width:130px}
+@media(max-width:560px){html body .tool-t th:first-child{width:86px}html body .tool-t th:last-child{width:76px}html body .tool-t td:first-child{white-space:normal}}
+@media(min-width:561px){html body .tool-t td:first-child,html body .tool-t th:first-child{width:150px !important}html body .tool-t td:nth-child(2),html body .tool-t th:nth-child(2){width:auto !important;color:var(--body)}html body .tool-t td:nth-child(3),html body .tool-t th:nth-child(3){width:140px !important}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1141,13 +1154,13 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 <main id="top">
 <div class="wrap hero">
   <div class="eyebrow">GROWTH MARKETER</div>
-  <h1>숫자로 문제를 찾고,<br><em>콘텐츠로 키웁니다.</em></h1>
-  <p class="lead">채널 데이터를 직접 분석하고, 가설을 세우며, 실행 가능한 시안까지 만드는 그로스 마케터 <strong class="name">김기현</strong>입니다.</p>
+  <h1>데이터로 문제를 찾고,<br><em>실험으로 성장을 만듭니다.</em></h1>
+  <p class="lead">채널 데이터를 직접 분석해 가설을 세우고, 퍼널과 A/B 실험을 설계해 전환을 끌어올리는 그로스 마케터 <strong class="name">김기현</strong>입니다.</p>
   <div class="ctas"><a class="btn fill" href="#work">프로젝트 보기 ↓</a><a class="btn" href="#contact">연락하기</a></div>
   <div class="hero-visual" aria-label="대표 작업물">
-    <a class="hv hv-a" href="#p-franchise"><img src="img/hv_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면" width="1336" height="916"><span class="hv-l"><b>가맹 랜딩 퍼널</b><em>퍼널 설계 · GA4 측정</em></span></a>
-    <a class="hv hv-b" href="#p-tattoo"><img src="img/hv_tattoo.jpg" alt="타투 패션 홈 화면" width="1336" height="916"><span class="hv-l"><b>타투 패션 플랫폼</b><em>고객 여정 · 예약 전환</em></span></a>
-    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b>하돈 쇼츠</b><em>SNS 분석 · 쇼츠 제작</em></span></a>
+    <a class="hv hv-a" href="#p-franchise"><img src="img/hv_franchise.jpg" alt="하나돈까스 가맹 안내 랜딩 첫 화면" width="1336" height="916"><span class="hv-l"><b>가맹 안내 랜딩</b> <em>퍼널 분석 · A/B 실험 설계</em></span></a>
+    <a class="hv hv-b" href="#p-tattoo"><img src="img/hv_tattoo.jpg" alt="타투 패션 홈 화면" width="1336" height="916"><span class="hv-l"><b>타투 패션 플랫폼</b> <em>고객 여정 · 예약 전환</em></span></a>
+    <a class="hv hv-c" href="#p-hanadon"><img src="img/hadon_std.jpg" alt="마스코트 하돈 쇼츠 표준어 버전"><span class="hv-l"><b>하돈 쇼츠</b> <em>SNS 분석 · 쇼츠 제작</em></span></a>
   </div>
 </div>
 
@@ -1159,13 +1172,13 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <div class="sblock">
   <h3 class="sum-k"><span class="sno">1.1</span>숫자로 찾은 문제</h3><p class="sum-d">직접 분석해 찾은, 제안의 근거가 된 숫자예요.</p>
   <div class="stats">
-    <div class="stat"><b>9%·7%</b><small>SNS 중 점주 대상 게시물 비율 (인스타·유튜브)</small></div>
-    <div class="stat"><b>절반 이하</b><small>채널 평균보다 낮은 점주 쇼츠 조회수 (1,070회)</small></div>
-    <div class="stat"><b>6.1%</b><small>하나돈까스 폐점률 (업계 평균 15.2%)</small></div>
-    <div class="stat"><b>26→1화면</b><small>휴대폰 상담 신청까지 거치는 화면 수</small></div>
+    <div class="stat"><i class="st-src">실제 분석</i><b>9%·7%</b><small>SNS 중 점주 대상 게시물 비율 (인스타·유튜브 63개 직접 분류)</small></div>
+    <div class="stat"><i class="st-src">실제 분석</i><b>절반 이하</b><small>채널 평균보다 낮은 점주 쇼츠 조회수 (1,070회)</small></div>
+    <div class="stat"><i class="st-src">공정위 공시</i><b>6.1%</b><small>하나돈까스 폐점률 · 2017~2024년 평균 (돈까스 가맹 57곳 평균 15.2%)</small></div>
+    <div class="stat"><i class="st-src sim">시안 비교</i><b>26→1화면</b><small>휴대폰 상담 신청까지 거치는 화면 수 (원래 페이지 → 새 시안)</small></div>
   </div>
   </div>
-  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 랜딩 퍼널</b><small>퍼널 설계 · GA4 측정</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>고객 여정 · 예약 전환 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
+  <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><div class="sblock"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt tc" href="#p-hanadon" data-ic="mega"><span class="tc-t"><b>하나돈까스 SNS 진단</b><small>SNS 분석 · 26p 제안서 · 쇼츠</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-mkt tc" href="#p-franchise" data-ic="funnel"><span class="tc-t"><b>가맹 안내 랜딩</b><small>퍼널 분석 · A/B 실험 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-svc tc" href="#p-tattoo" data-ic="store"><span class="tc-t"><b>타투 패션 플랫폼</b><small>고객 여정 · 예약 전환 설계</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div><div class="sblock"><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto tc" href="#p-chatbot" data-ic="msg"><span class="tc-t"><b>AI 상담 챗봇</b><small>FAQ + AI 상담 자동화</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-trend" data-ic="trend"><span class="tc-t"><b>유튜브 트렌드 리포트</b><small>급상승 리포트 매일 자동 발송</small></span><span class="tc-go" aria-hidden="true">→</span></a><a class="cat-auto tc" href="#p-voc" data-ic="chart"><span class="tc-t"><b>VoC 일일 보고서</b><small>고객 의견 AI 분류 · 보고</small></span><span class="tc-go" aria-hidden="true">→</span></a></div></div></div>
 </div></div>
 
 <section id="explore"><div class="chead"><div class="wrap">
@@ -1224,9 +1237,9 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
         <div class="phd"><div class="pmeta"><span class="ptag">퍼널 설계·측정</span><span class="badge">하나돈까스 의뢰 · 강사 협업</span><span class="badge dev">적용 전 · 시뮬레이션 데이터</span></div>
         <h3>하나돈까스 가맹 안내 랜딩 퍼널</h3></div>
         <dl class="pinfo">
-          <div><dt>무엇을</dt><dd>하나돈까스 본사 의뢰를 받아 강사님과 협업했어요. 예비 점주가 '비교 → 확신 → 상담'으로 넘어가도록 가맹 안내 랜딩의 퍼널을 설계하고, 적용 전에 GA4 측정 구조부터 만들었어요.</dd></div>
+          <div><dt>무엇을</dt><dd>하나돈까스 본사 의뢰를 받아 강사님과 협업했어요. 예비 점주가 '비교 → 확신 → 상담'으로 넘어가도록 가맹 안내 랜딩의 퍼널을 설계하고, 신청 전 행동은 Amplitude, 신청 뒤 성사와 A/B 실험은 GA4로 나눠 측정 구조를 만들었어요.</dd></div>
           <div class="pres"><dt>결과</dt><dd style="font-weight:700;color:var(--ink)">60일 가정 데이터로 방문 → 상담 신청 구간을 측정해, 가장 크게 빠지는 곳이 신청서 앞이라는 걸 찾았어요. 신청서를 세 칸으로 줄이는 수정을 시안에 적용했어요.</dd></div>
-          <div><dt>키워드</dt><dd class="ptags"><span>퍼널 설계</span><span>공시 데이터 분석</span><span>Amplitude</span><span>전략 수정</span></dd></div>
+          <div><dt>키워드</dt><dd class="ptags"><span>퍼널 설계</span><span>공시 데이터 분석</span><span>Amplitude · GA4</span><span>전략 수정</span></dd></div>
         </dl>
         <div class="plinks2"><a href="hanadon-landing.html">랜딩페이지 전체 보기 →</a></div>
         <details><summary><span class="sm-t"><span class="sm-o">자세히 보기</span><span class="sm-c">접기</span></span><span class="sm-h">진행 과정 전체 펼치기</span><i class="sm-i" aria-hidden="true"></i></summary>
@@ -1242,9 +1255,9 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="row"><span>87곳 중간값</span><div class="track"><div class="fill" style="width:67%"></div></div><b>2.94억</b></div>
               <div class="barlab">폐점률 (낮을수록 좋음)</div>
               <div class="row"><span>하나돈까스</span><div class="track"><div class="fill on" style="width:40%"></div></div><b>6.1%</b></div>
-              <div class="row"><span>업계 평균</span><div class="track"><div class="fill" style="width:100%"></div></div><b>15.2%</b></div>
+              <div class="row"><span>57곳 평균</span><div class="track"><div class="fill" style="width:100%"></div></div><b>15.2%</b></div>
             </div>
-            <div class="barlab cmp-note">공정위 2026년 공시(2025년 매출) · 폐점률은 2017~2024년. 평균 매출은 수익이 아니라는 문구를 함께 표기했어요.</div></div>
+            <dl class="src-dl"><div><dt>자료</dt><dd>공정거래위원회 가맹사업 정보공개서 (가맹정보 공시)</dd></div><div><dt>연평균 매출</dt><dd>가맹점 한 곳의 2025년 연평균 매출 (2026년 공시) · 비교 대상은 매출이 공시된 돈까스 가맹 브랜드 87곳 · 중간값 2.94억 = 87곳을 매출순으로 세운 한가운데 (평균은 3.49억) · 하나돈까스는 23번째</dd></div><div><dt>폐점률</dt><dd>1년간 문 닫은 가맹점 비율의 2017~2024년 8년 평균 · 비교 대상은 매장 10곳 이상, 5년 넘게 공시한 돈까스 가맹 브랜드 57곳 · 하나돈까스는 57곳 중 6번째로 낮음 · 가장 좋았던 한 해(4.2%) 대신 8년 평균을 썼어요</dd></div></dl><div class="barlab cmp-note">평균 매출은 수익이 아니라는 문구를 랜딩에 함께 표기했어요.</div></div>
           <div class="step"><h5>FUNNEL · 새 랜딩 설계</h5><p>섹션 순서를 퍼널 단계에 맞추고, 의도 수준이 다른 전환 지점 4개(바로 전화 · 상담 신청 · 무료 비교 리포트 · 견학)를 나눴어요.</p>
             <div class="flow2"><span>인지 · 2026 특전 10곳</span><i>→</i><span>비교 · 매출·폐점률·창업비</span><i>→</i><span>확신 · 손익 구조·공장 견학</span><i>→</i><span>행동 · 예산 계산기·상담 신청</span></div>
             <p style="margin-top:14px">원래 페이지와 비교하면 이렇게 바뀌었어요.</p>
@@ -1264,7 +1277,8 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div class="row"><span>신청 → 상담 연결</span><div class="track"><div class="fill" style="width:55.8%"></div></div><b>55.8%</b></div>
               <div class="row"><span>연결 → 정보공개서</span><div class="track"><div class="fill" style="width:19.8%"></div></div><b>19.8%</b></div>
             </div>
-            <div class="barlab cmp-note">방문 9,317 → 연락 시작 1,222 → 상담 신청 154 → 상담 연결 86 → 정보공개서 수령 17 · 앰플리튜드 · 60일 가정 데이터 (2026.9.27~11.25) · 실제 성과가 아님</div>
+            <div class="barlab cmp-note">방문 9,317 → 연락 시작 1,222 → 상담 신청 154 → 상담 연결 86 → 정보공개서 수령 17 · Amplitude · 60일 가정 데이터 (2026.9.27~11.25) · 실제 성과가 아님</div>
+            <table class="ba-t ps-t tool-t"><tr><th>도구</th><th>무엇을 쟀나</th><th>데이터</th></tr><tr><td>Amplitude</td><td>신청 <b>전</b> 행동: 방문자 행동 21가지를 기록하고, 그중 5가지로 방문 → 연락 시작 → 상담 신청 → 상담 연결 → 정보공개서 퍼널을 만들어 이탈 구간을 찾음</td><td>60일 가정 데이터</td></tr><tr><td>GA4 + 데이터 스튜디오</td><td>신청 <b>뒤</b> 결과: 신청 → 상담 성사·성사율을 주별 대시보드로 확인 (Amplitude 데이터와 별도)</td><td>시뮬레이션 데이터 (Kaggle)</td></tr><tr><td>GA4</td><td>A/B 실험: 노출(ab_exposure)과 목표 클릭(proof_click)에 실험 이름·그룹(variant)을 함께 기록</td><td>적용 전 · 구조만</td></tr></table>
             <table class="ba-t ps-t">
               <tr><th>수정</th><th>근거</th><th>바꾸는 내용</th></tr>
               <tr><td>신청서 간소화</td><td>연락 → 신청 12.6%</td><td>신청서 3칸 (시안 적용 완료)</td></tr>
@@ -1279,7 +1293,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
               <div><dt>지표</dt><dd>주 지표는 상담 신청 전환율(CVR)이에요. 보조로 스크롤률을 봐요. 광고비가 같다면 CVR이 오를수록 리드당 비용(CPL)이 내려가요.</dd></div>
               <div><dt>표본</dt><dd>기준 전환율 12.6%(60일 가정 데이터)에서 15%로 오르는 차이를 잡으려면, 유의수준 5%·검정력 80% 기준으로 그룹당 약 3,200명, 총 약 6,500명이 필요해요. 최소 2주, 표본이 다 찰 때까지 중간에 멈추지 않아요.</dd></div>
               <div><dt>판단</dt><dd>B의 전환율이 유의하게 높으면 B를 적용하고, 차이가 없으면 A를 유지해요. <span class="ab-sim">가상 데이터로 4,000번 돌려 오판율 4.9%·검출력 80.2%를 확인했어요(설계 검증일 뿐, B의 실제 효과 아님).</span></dd></div>
-              <div><dt>측정</dt><dd>GA4 이벤트에 실험 그룹(ab_variant)을 붙이고, 측정기준은 데이터를 보내기 <b>전에</b> 등록해요. 먼저 보낸 뒤 등록했다가 대부분이 (not set)으로 잡힌 경험에서 배운 순서예요.</dd></div>
+              <div><dt>측정</dt><dd>GA4 이벤트(ab_exposure · proof_click)에 실험 그룹(variant)을 붙이고, 측정기준은 데이터를 보내기 <b>전에</b> 등록해요. 먼저 보낸 뒤 등록했다가 대부분이 (not set)으로 잡힌 경험에서 배운 순서예요.</dd></div>
             </dl></div>
         </div></details>
       </div>
@@ -1451,7 +1465,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 <script>
 const ROLES = [
   {k:"데이터 분석", d:"감이 아니라 숫자로 문제를 정의해요.",
-   core:["SNS 게시물 63개 직접 분류·진단","GA4·Looker Studio로 퍼널 측정 구조 설계","Apps Script로 데이터 수집·보고서 자동화","Amplitude 스크롤 깊이 이벤트 설계"],
+   core:["SNS 게시물 63개 직접 분류·진단","Amplitude로 신청 전 퍼널, GA4·Looker Studio로 신청 뒤 성사 측정","Apps Script로 데이터 수집·보고서 자동화","Amplitude 스크롤 깊이 이벤트 설계"],
    tools:["Google Sheets","Apps Script","GA4","Looker Studio","Amplitude"], proj:[["하나돈까스","#p-hanadon"],["가맹 랜딩 퍼널","#p-franchise"],["VoC 보고서","#p-voc"]]},
   {k:"채널 전략", d:"목표에서 거꾸로 채널 역할을 설계해요.",
    core:["채널마다 목적 하나로 역할 분리","타깃(부산 40~50대)에 맞는 매체 선정","운영 주기·측정 지표 설계"],
