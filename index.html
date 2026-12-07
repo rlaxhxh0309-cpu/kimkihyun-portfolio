@@ -1062,6 +1062,7 @@ header.nav{background:rgba(255,255,255,.92) !important;border-bottom:1px solid v
  .pc details:not([open])>summary{margin:0 -32px -32px !important;border-radius:0 0 11px 11px !important;padding-left:32px !important;padding-right:32px !important}
  .pc.cat-auto details:not([open])>summary{margin:0 -20px -20px !important;padding-left:20px !important;padding-right:20px !important}
 }
+@media(max-width:820px){.pc,.pc *{overflow-anchor:none}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1579,6 +1580,16 @@ document.querySelectorAll('.contact .btn').forEach(function(a){pre(a,ic(a.href.i
  }
  eq();window.addEventListener('load',eq);window.addEventListener('resize',eq);if(document.fonts)document.fonts.ready.then(eq);
 })();</script>
+<script>
+/* 모바일: 자세히 보기를 펼치면 펼친 내용의 처음(접기 버튼)부터 보이게 */
+document.querySelectorAll('.pc details').forEach(function(d){
+ d.addEventListener('toggle',function(){
+  if(!d.open||!matchMedia('(max-width:820px)').matches)return;
+  var s=d.querySelector('summary'),n=document.querySelector('header.nav'),h=n?n.getBoundingClientRect().height:0;
+  requestAnimationFrame(function(){window.scrollTo({top:s.getBoundingClientRect().top+scrollY-h-12,behavior:'instant'})});
+ });
+});
+</script>
 <a class="totop" href="#top" aria-label="맨 위로 이동">↑</a>
 <script>/* 첫 화면 높이만큼 내려가면 맨 위로 버튼을 보여 줘요 */
 (function(){var b=document.querySelector('.totop');function f(){b.classList.toggle('show',window.scrollY>600)}window.addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});})();</script>
