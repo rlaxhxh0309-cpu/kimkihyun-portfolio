@@ -641,6 +641,56 @@ section h2,.hero-sum h2,.hero-sum .sum-title{color:var(--ch) !important;backgrou
 .pc,.pc.wide,.pgroup.cat-auto .pc{border:1px solid color-mix(in srgb,var(--c) 28%,transparent) !important}
 .pgh{border-bottom:1px solid color-mix(in srgb,var(--c) 45%,transparent) !important}
 section h2+.sub,.hero-sum .sum-sub,.hero-sum .sum-k,.hero-sum .toc-k,.sub-h2{border-color:var(--ch-line) !important}
+/* ===== 섹션 머리띠: 번호 · 영문 · 대제목을 한 줄로, 섹션 색 띠 안에 =====
+   본문(옅은 배경)과 머리(진한 섹션 색)가 확실히 분리돼요 */
+.hero-sum,#explore,#work,#approach,#about{padding-top:0 !important;border-top:none !important}
+.chead{background:var(--ch);color:#fff;padding:40px 0 34px;margin-bottom:64px}
+.chead-row{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px}
+.chead .ch-no{background:#fff;color:var(--ch);width:44px;height:44px;font-size:18px;border-radius:11px}
+.ch-en{font-family:"Plus Jakarta Sans",sans-serif;font-size:13px;font-weight:800;letter-spacing:.18em;padding-right:18px;border-right:1px solid rgba(255,255,255,.45);line-height:28px}
+.chead h2,section .chead h2,.hero-sum .chead h2{margin:0 !important;color:#fff !important;-webkit-text-fill-color:#fff !important;font-size:40px !important;line-height:1.2 !important;letter-spacing:-.035em}
+.chead-sub{margin:14px 0 0 60px;color:rgba(255,255,255,.88);font-size:16px;line-height:1.6}
+/* 연락처: 원래 어두운 띠라 같은 한 줄 구조만 적용 */
+.contact .chead-row{justify-content:center;margin-bottom:18px}
+.contact .ch-no{background:#FF8AAB;color:#191A20;width:44px;height:44px;font-size:18px;border-radius:11px}
+.contact .ch-en{color:#FF8AAB;border-color:rgba(255,138,171,.5)}
+.contact .chead-row h2{margin:0 !important;color:#fff !important;-webkit-text-fill-color:#fff !important}
+/* 첫 소제목 위 구분선은 머리띠와 겹치므로 제거 */
+.hero-sum .feat{margin-top:0 !important}
+#about .sub-h:not(.sub-h2){margin-top:0 !important}
+@media(max-width:760px){
+ .chead{padding:28px 0 24px;margin-bottom:44px}
+ .chead .ch-no,.contact .ch-no{width:36px;height:36px;font-size:15px;border-radius:9px}
+ .chead-row{gap:8px 12px}
+ .ch-en{font-size:12px;padding-right:12px}
+ .chead h2,section .chead h2,.hero-sum .chead h2{font-size:26px !important;flex-basis:100%}
+ .chead-sub{margin-left:0;font-size:14px}
+ .contact .chead-row h2{flex-basis:100%;text-align:center}
+}
+/* ===== 소제목 재정렬: 왼쪽 시작선 하나 =====
+   번호(1.1)는 위 줄에 '번호 ──────' 구분선으로, 그 아래 제목 → 설명 → 칩이 같은 선에서 시작 */
+.hero-sum .sum-k,.hero-sum .toc-k,.pgh h3,.pgroup.cat-auto .pgh h3,.rl h3,.sub-h,#approach .pr h3{display:flex !important;flex-wrap:wrap;align-items:center;row-gap:10px !important;column-gap:0 !important;border-top:none !important;padding-top:0 !important}
+.sno{display:flex !important;align-items:center;flex:0 0 100%;width:auto !important;height:auto !important;margin:0 !important;padding:0 !important;background:none !important;border-radius:0;font-size:14px !important;font-weight:800;letter-spacing:.06em;color:var(--ch)}
+.sno::after{content:"";flex:1;height:1px;margin-left:14px;background:currentColor;opacity:.28}
+.pgh .sno{color:var(--ct) !important}
+.sum-d,.pgh p,.pdone,#approach .pr p{margin-left:0 !important}
+.sub-h2{border-top:none !important;padding-top:0 !important}
+.hero-sum .sum-k,.hero-sum .toc-k,.hero-sum .toc-k2{margin-top:64px !important}
+.hero-sum .feat+.sum-k,.hero-sum .feat ~ .sum-k{margin-top:64px !important}
+.sum-d,.pgh p{margin-top:8px !important}
+.pgh{padding-bottom:28px !important}
+.pgh .pdone{margin-top:18px !important}
+#approach .pr h3 .sno,#explore .rl h3 .sno{font-size:13px !important}
+@media(max-width:760px){
+ .ch-en{border-right:none !important;padding-right:0 !important}
+ .hero-sum .sum-k,.hero-sum .toc-k,.hero-sum .toc-k2{margin-top:48px !important}
+ .sno{font-size:13px !important}
+}
+/* ===== 06 연락처 + 푸터: 다른 섹션처럼 화면 끝까지 꽉 찬 한 덩어리 ===== */
+#contact{background:var(--navy) !important;padding:96px 0 0 !important;border-top:none !important}
+#contact .contact{background:none !important;border-radius:0 !important;padding:0 0 88px !important}
+#contact footer{color:rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.12);padding:28px 0 36px}
+@media(max-width:760px){#contact{padding-top:64px !important}#contact .contact{padding-bottom:64px !important}#contact footer{flex-direction:column;gap:6px;align-items:center}}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -664,10 +714,10 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   </div>
 </div>
 
-<div class="hero-sum"><div class="wrap">
-  <div class="label"><span class="ch-no">01</span>MY WORK</div>
-  <h2 class="sum-title">제가 한 작업물</h2>
-  <p class="sub sum-sub">대표 사례와 숫자, 프로젝트 목록을 한눈에 볼 수 있어요.</p>
+<div class="hero-sum"><div class="chead"><div class="wrap">
+  <div class="chead-row"><span class="ch-no">01</span><span class="ch-en">MY WORK</span><h2>제가 한 작업물</h2></div>
+  <p class="chead-sub">대표 사례와 숫자, 프로젝트 목록을 한눈에 볼 수 있어요.</p>
+</div></div><div class="wrap">
   <a class="feat" href="#p-hanadon"><span class="feat-k">대표 사례</span><span class="feat-t">하나돈까스 SNS 게시물 63개를 직접 분류해 점주 대상 게시물이 9%·7%뿐이라는 걸 찾고, 26p 제안서와 쇼츠 2편으로 대표에게 제안했어요.</span><span class="feat-go">사례 보기 →</span></a>
   <h3 class="sum-k"><span class="sno">1.1</span>숫자로 보는 작업</h3><p class="sum-d">직접 분석하고 만든 결과물의 규모예요.</p>
   <div class="stats">
@@ -679,18 +729,18 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   <div class="toc" role="navigation" aria-label="프로젝트 바로가기"><h3 class="toc-k"><span class="sno">1.2</span>메인 프로젝트</h3><p class="sum-d">직접 기획하고 실행한 핵심 프로젝트예요.</p><div class="toc-l"><a class="cat-mkt" href="#p-hanadon"><b>3.1.1</b>하나돈까스 SNS 채널 진단</a><a class="cat-mkt" href="#p-franchise"><b>3.1.2</b>가맹 랜딩 퍼널</a><a class="cat-mkt" href="#p-academy"><b>3.1.3</b>교육 신청 리드 퍼널</a><a class="cat-svc" href="#p-tattoo"><b>3.2.1</b>타투 패션 플랫폼</a></div><h3 class="toc-k toc-k2"><span class="sno">1.3</span>보조 역량 · 업무 자동화</h3><p class="sum-d">메인 프로젝트를 받쳐 주는 도구예요.</p><div class="toc-l toc-sub"><a class="cat-auto" href="#p-chatbot"><b>3.3.1</b>AI 상담 챗봇</a><a class="cat-auto" href="#p-trend"><b>3.3.2</b>유튜브 트렌드 리포트</a><a class="cat-auto" href="#p-voc"><b>3.3.3</b>VoC 일일 보고서</a></div></div>
 </div></div>
 
-<section id="explore"><div class="wrap">
-  <div class="label"><span class="ch-no">02</span>ROLE FIT</div>
-  <h2>어떤 역량을 찾고 계신가요?</h2>
-  <p class="sub">고르시면 맞는 역량과 프로젝트를 보여드려요.</p>
+<section id="explore"><div class="chead"><div class="wrap">
+  <div class="chead-row"><span class="ch-no">02</span><span class="ch-en">ROLE FIT</span><h2>어떤 역량을 찾고 계신가요?</h2></div>
+  <p class="chead-sub">고르시면 맞는 역량과 프로젝트를 보여드려요.</p>
+</div></div><div class="wrap">
   <div class="tabs" role="tablist" id="tabs"></div>
   <div class="panel" id="panel" role="tabpanel"></div>
 </div></section>
 
-<section id="work"><div class="wrap">
-  <div class="label"><span class="ch-no">03</span>PROJECTS</div>
-  <h2>직접 진단하고, 직접 만든 프로젝트</h2>
-  <p class="sub">세 갈래로 나눴어요. 카드의 '자세히 보기'를 누르면 과정이 펼쳐져요.</p>
+<section id="work"><div class="chead"><div class="wrap">
+  <div class="chead-row"><span class="ch-no">03</span><span class="ch-en">PROJECTS</span><h2>직접 진단하고, 직접 만든 프로젝트</h2></div>
+  <p class="chead-sub">세 갈래로 나눴어요. 카드의 '자세히 보기'를 누르면 과정이 펼쳐져요.</p>
+</div></div><div class="wrap">
   <div class="pgroup cat-mkt">
     <div class="pgh"><div><h3><span class="sno">3.1</span>마케팅 제안</h3><p>하나돈까스의 채널 진단부터 가맹 랜딩 퍼널과 측정 설계까지 진행했어요</p><ul class="pdone"><li><a href="#p-hanadon"><b>3.1.1</b>SNS 채널 진단 → 26p 제안서 · 쇼츠 2편</a></li><li><a href="#p-franchise"><b>3.1.2</b>가맹 랜딩 퍼널 설계 · GA4 측정 구조</a></li><li><a href="#p-academy"><b>3.1.3</b>교육 신청 리드 퍼널 컨셉 설계</a></li></ul></div></div>
     <div class="pgrid one">
@@ -965,10 +1015,10 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   </div>
 </div></section>
 
-<section id="approach"><div class="wrap">
-  <div class="label"><span class="ch-no">04</span>HOW I WORK</div>
-  <h2>그로스 마케팅을 하는 방식</h2>
-  <p class="sub">프로젝트를 하며 실제로 지킨 원칙이에요.</p>
+<section id="approach"><div class="chead"><div class="wrap">
+  <div class="chead-row"><span class="ch-no">04</span><span class="ch-en">HOW I WORK</span><h2>그로스 마케팅을 하는 방식</h2></div>
+  <p class="chead-sub">프로젝트를 하며 실제로 지킨 원칙이에요.</p>
+</div></div><div class="wrap">
   <div class="principles">
     <div class="pr"><h3><span class="sno">4.1</span>숫자부터 센다</h3><p>"중구난방 같다"는 느낌 대신 게시물 63개를 직접 분류해 점주 대상이 9% · 7%라는 걸 확인했어요.</p></div>
     <div class="pr"><h3><span class="sno">4.2</span>근거 없는 제안은 하지 않는다</h3><p>제안서의 모든 수치에 출처와 기준일을 달고, 데이터가 없던 외주안은 스스로 뺐어요.</p></div>
@@ -977,10 +1027,10 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
   </div>
 </div></section>
 
-<section id="about"><div class="wrap">
-  <div class="label"><span class="ch-no">05</span>ABOUT</div>
-  <h2>비전공자에서 그로스 마케팅으로</h2>
-  <p class="sub">비전공으로 시작해, 학원에서 데이터와 마케팅을 배우며 직접 만들고 있어요.</p>
+<section id="about"><div class="chead"><div class="wrap">
+  <div class="chead-row"><span class="ch-no">05</span><span class="ch-en">ABOUT</span><h2>비전공자에서 그로스 마케팅으로</h2></div>
+  <p class="chead-sub">비전공으로 시작해, 학원에서 데이터와 마케팅을 배우며 직접 만들고 있어요.</p>
+</div></div><div class="wrap">
   <h3 class="sub-h"><span class="sno">5.1</span>성장 과정</h3>
   <div class="path" role="tablist" id="path"></div>
   <div class="acard" id="acard"></div>
@@ -993,8 +1043,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
 
 <section id="contact"><div class="wrap">
   <div class="contact">
-    <div class="label"><span class="ch-no">06</span>CONTACT</div>
-    <h2>같이 키울 브랜드를 찾고 있어요.</h2>
+    <div class="chead-row"><span class="ch-no">06</span><span class="ch-en">CONTACT</span><h2>같이 키울 브랜드를 찾고 있어요.</h2></div>
     <p>그로스 마케터 채용·협업 제안 모두 환영해요.</p>
     <a class="btn" href="mailto:rlaxhxh0309@gmail.com">rlaxhxh0309@gmail.com ↗</a>
     <a class="btn" href="https://github.com/rlaxhxh0309-cpu" target="_blank" rel="noopener" style="background:transparent;border-color:rgba(255,255,255,.4)">GitHub ↗</a>
