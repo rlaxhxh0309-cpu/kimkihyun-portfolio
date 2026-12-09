@@ -1387,6 +1387,8 @@ html body .pc .real-m{display:inline-block;font-size:12.5px;font-weight:800;colo
 html body .hv picture{display:block;width:100%;height:100%}
 @media(max-width:900px){html body .hero-sum .stat .w-ill{display:none !important}html body .hero-sum .stat{padding-top:18px !important}}
 @media(max-width:360px){html body #explore .tabs{grid-template-columns:repeat(2,minmax(0,1fr)) !important}html body #explore .tabs .tab{white-space:nowrap !important;font-size:13px !important;padding:9px 8px !important;justify-content:center}html body #explore .tabs .tab svg{display:none !important}}
+@media(max-width:760px){html body #p-tattoo .cover{aspect-ratio:auto !important;max-height:none !important;height:auto !important}html body #p-tattoo .cover picture{display:block;height:auto}html body #p-tattoo .cover img{height:auto !important;aspect-ratio:auto !important;object-fit:contain !important}}
+html body #p-tattoo .cover>picture{display:block;width:100%;height:100%}
 </style>
 <script>/* 애니메이션: 동작 줄이기를 켠 사람과 오래된 브라우저에는 적용하지 않아요 */
 if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim')}</script>
@@ -1571,7 +1573,7 @@ if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: red
     <div class="pgh"><div><h3><span class="sno">3.2</span>서비스 기획</h3><p>시장 변화를 보고 직접 서비스를 기획·개발하고 있어요</p></div></div>
     <div class="pgrid one">
     <article class="pc cat-svc" id="p-tattoo" data-cat="svc">
-      <a class="cover" href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener"><img src="img/tattoo_map.jpg" alt="타투 패션 업체 찾기 화면: 서울 신사동 업체 카드와 지도 위치 표시" style="object-fit:cover;object-position:center"></a>
+      <a class="cover" href="https://tattoo-fashion.vercel.app/" target="_blank" rel="noopener"><picture><source media="(max-width:760px)" srcset="img/tattoo_map_m.jpg"><img src="img/tattoo_map.jpg" alt="타투 패션 업체 찾기 화면: 서울 신사동 업체 카드와 지도 위치 표시" style="object-fit:cover;object-position:center"></picture></a>
       <div class="pcb">
         <div class="phd"><div class="pmeta"><span class="ptag">서비스 기획</span><span class="badge">직접 기획·개발</span><span class="badge dev">개발 중 · 샘플 데이터</span></div>
         <h3>타투 패션 — 스타일별 타투 업소 플랫폼</h3></div>
